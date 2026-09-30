@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import { DESTINATIONS } from './lib/destinations';
 
 // Old static-site URLs (and the live site's page names) → new routes
 const legacyPages: Record<string, string> = {
@@ -13,6 +14,7 @@ const legacyPages: Record<string, string> = {
   'CompanyProfile.html': '/company-profile',
   'gallery.html': '/gallery',
   'contactus.html': '/contact',
+  ...Object.fromEntries(DESTINATIONS.map(d => [d.legacyPage, `/destinations/${d.slug}`])),
 };
 
 const nextConfig: NextConfig = {

@@ -1,5 +1,5 @@
 .tabs{margin:44px 0 36px}
-.panel{display:grid;grid-template-columns:1fr 1.3fr;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;scroll-margin-top:110px}
+.panel{display:grid;grid-template-columns:1fr 1.3fr;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
 .visual{position:relative;min-height:360px;background:var(--teal) center/cover no-repeat}
 .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,52,64,.85),rgba(10,52,64,.1))}
 .visual div{position:absolute;left:32px;bottom:28px;right:32px;z-index:1;color:#fff}
@@ -12,6 +12,8 @@
 .cities a::after{content:"→";color:var(--saffron);transition:.2s}
 .cities a:hover{border-color:var(--teal);background:var(--paper)}
 .cities a:hover::after{transform:translateX(4px)}
+.all{display:inline-block;margin-top:22px;font-weight:600;font-size:.92rem;color:var(--teal)}
+.all:hover{color:var(--saffron)}
 
 @media (max-width:900px){
   .panel{grid-template-columns:1fr}

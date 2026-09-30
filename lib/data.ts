@@ -1,5 +1,7 @@
 // Site content. Pages and components read from here — edit copy in one place.
 
+import type { RegionKey } from './destinations';
+
 export const LIVE_SITE = 'https://www.himalayanholidays.com.pk/';
 
 export const CONTACT = {
@@ -10,84 +12,30 @@ export const CONTACT = {
   altEmail: 'holidays@apollo.net.pk',
 };
 
-// `anchor` links are plain <a> hash links into the home page (region tabs listen for hash changes)
-export const NAV: { href: string; label: string; anchor?: boolean }[] = [
+export const NAV: { href: string; label: string }[] = [
   { href: '/why-us', label: 'Why Us' },
   { href: '/programs', label: 'Programs' },
   { href: '/services', label: 'Services' },
   { href: '/about-pakistan', label: 'About Pakistan' },
-  { href: '/#regions', label: 'Maps', anchor: true },
+  { href: '/destinations', label: 'Destinations' },
   { href: '/gallery', label: 'Photo Gallery' },
   { href: '/contact', label: 'Contact Us' },
 ];
 
 /* ------------------------------------------------------------------ Regions */
 
-export type Region = {
-  key: string;
-  name: string;
-  tagline: string;
-  image: string;
-  cities: { name: string; page: string }[];
-};
+export type Region = { key: RegionKey; name: string; tagline: string; image: string };
 
+// Each region's destinations live in lib/destinations.ts
 export const REGIONS: Region[] = [
-  {
-    key: 'northern', name: 'Northern Areas', tagline: 'Karakoram, Himalaya & Hindukush', image: 'hh-005.jpg',
-    cities: [
-      { name: 'Skardu Valley', page: 'northern_skarduvalley.html' },
-      { name: 'Gilgit Valley', page: 'northern_gilgitvalley.html' },
-      { name: 'Hunza Valley', page: 'northern_hunzavalley.html' },
-      { name: 'Karakoram Highway', page: 'northern_karakorumh.html' },
-      { name: 'Indus & Karakoram Highway', page: 'northern_IndusKarakorumHighway.html' },
-      { name: 'Kaghan Valley', page: 'northern_kaghanvalley.html' },
-    ],
-  },
-  {
-    key: 'nwfp', name: 'NWFP', tagline: 'Valleys, passes & the Kalash', image: 'hh-006.jpg',
-    cities: [
-      { name: 'Peshawar', page: 'nwfp_peshawar.html' },
-      { name: 'Khyber Pass', page: 'nwfp_khyberpass.html' },
-      { name: 'Swat Valley', page: 'nwfp_swatvalley.html' },
-      { name: 'Chitral – Kafir Kalash', page: 'nwfp_chitral_kafir.html' },
-    ],
-  },
-  {
-    key: 'punjab', name: 'Punjab', tagline: 'Historic cities & the Cholistan desert', image: 'hh-062.jpg',
-    cities: [
-      { name: 'Lahore', page: 'punjab_lahore.html' },
-      { name: 'Multan', page: 'punjab_multan.html' },
-      { name: 'Bahawalpur', page: 'punjab_bahawalpur.html' },
-      { name: 'Cholistan', page: 'punjab_cholistan.html' },
-      { name: 'Sialkot', page: 'punjab_sialkot.html' },
-      { name: 'Faisalabad', page: 'punjab_faisalabad.html' },
-      { name: 'Gujranwala', page: 'punjab_gujranwala.html' },
-      { name: 'Chiniot', page: 'punjab_chiniot.html' },
-    ],
-  },
-  {
-    key: 'sindh', name: 'Sindh', tagline: 'The Indus civilization & the Thar', image: 'hh-022.jpg',
-    cities: [
-      { name: 'Karachi', page: 'sindh_karachi.html' },
-      { name: 'Hyderabad', page: 'sindh_hyderabad.html' },
-      { name: 'Moenjodaro', page: 'sindh_moenjodaro.html' },
-      { name: 'Sukkur', page: 'sindh_sukkur.html' },
-      { name: 'Thar', page: 'sindh_thar.html' },
-      { name: 'Rohri', page: 'sindh_rohri.html' },
-    ],
-  },
-  {
-    key: 'baluchistan', name: 'Baluchistan', tagline: 'Mountain passes & the Makran coast', image: 'hh-003.jpg',
-    cities: [
-      { name: 'Quetta', page: 'baluchistan_quetta.html' },
-      { name: 'Ziarat', page: 'baluchistan_ziarat.html' },
-      { name: 'Bolan Pass', page: 'baluchistan_bolanpass.html' },
-      { name: 'Sibi', page: 'baluchistan_sibi.html' },
-      { name: 'Taftan', page: 'baluchistan_taftan.html' },
-      { name: 'The Makran Coast', page: 'baluchistan_makrancoast.html' },
-    ],
-  },
+  { key: 'northern', name: 'Northern Areas', tagline: 'Karakoram, Himalaya & Hindukush', image: 'hh-005.jpg' },
+  { key: 'nwfp', name: 'NWFP', tagline: 'Valleys, passes & the Kalash', image: 'hh-006.jpg' },
+  { key: 'punjab', name: 'Punjab', tagline: 'Historic cities & the Cholistan desert', image: 'hh-062.jpg' },
+  { key: 'sindh', name: 'Sindh', tagline: 'The Indus civilization & the Thar', image: 'hh-022.jpg' },
+  { key: 'baluchistan', name: 'Baluchistan', tagline: 'Mountain passes & the Makran coast', image: 'hh-003.jpg' },
 ];
+
+export const findRegion = (key: RegionKey) => REGIONS.find(r => r.key === key)!;
 
 /* ----------------------------------------------------------------- Programs */
 

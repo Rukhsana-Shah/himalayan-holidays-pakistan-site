@@ -8,8 +8,11 @@ import s from './ContactForm.module.css';
 const PROGRAM_OPTIONS = [...PROGRAMS.map(p => p.name), 'Corporate Event'];
 
 export default function ContactForm() {
-  const wanted = useSearchParams().get('program');
+  const params = useSearchParams();
+  const wanted = params.get('program');
   const initialProgram = wanted && PROGRAM_OPTIONS.includes(wanted) ? wanted : '';
+  const destination = params.get('destination');
+  const initialMessage = destination ? `I'm interested in a trip to ${destination}.` : '';
 
   // No backend yet: hand the enquiry to the visitor's email app, pre-filled
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -54,7 +57,7 @@ export default function ContactForm() {
         <Field id="group" label="Group size"><input id="group" name="group" type="number" min={1} placeholder="2" /></Field>
       </div>
       <Field id="message" label="Message">
-        <textarea id="message" name="message" placeholder="Tell us about your plans, interests and budget" />
+        <textarea id="message" name="message" placeholder="Tell us about your plans, interests and budget" defaultValue={initialMessage} key={initialMessage} />
       </Field>
       <button className="btn btn-gold" type="submit">Send Enquiry →</button>
       <p className={s.note}>Submitting opens your email app with the enquiry filled in, addressed to {CONTACT.email}.</p>

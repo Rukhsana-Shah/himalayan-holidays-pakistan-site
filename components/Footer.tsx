@@ -28,7 +28,7 @@ export default function Footer() {
             <h4>Regions</h4>
             <ul>
               {REGIONS.map(r => (
-                <li key={r.key}><a href={`/#region-${r.key}`}>{r.name}</a></li>
+                <li key={r.key}><Link href={`/destinations#${r.key}`}>{r.name}</Link></li>
               ))}
             </ul>
           </div>

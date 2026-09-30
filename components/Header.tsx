@@ -18,23 +18,25 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const isActive = (href: string) => href !== '/' && !href.includes('#') && pathname.startsWith(href);
+  const isActive = (href: string) => pathname.startsWith(href);
 
   return (
     <header id="header" className={scrolled ? 'scrolled' : undefined}>
       <div className="container nav">
         <Logo />
         <ul className={`nav-links${open ? ' open' : ''}`} id="navLinks">
-          {NAV.map(({ href, label, anchor }) => {
+          {NAV.map(({ href, label }) => {
             const active = isActive(href);
-            const props = {
-              className: active ? 'active' : undefined,
-              'aria-current': active ? ('page' as const) : undefined,
-              onClick: () => setOpen(false),
-            };
             return (
               <li key={href}>
-                {anchor ? <a href={href} {...props}>{label}</a> : <Link href={href} {...props}>{label}</Link>}
+                <Link
+                  href={href}
+                  className={active ? 'active' : undefined}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => setOpen(false)}
+                >
+                  {label}
+                </Link>
               </li>
             );
           })}

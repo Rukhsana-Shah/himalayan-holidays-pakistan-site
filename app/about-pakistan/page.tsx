@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import type { CSSProperties } from 'react';
+import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
 import { REGIONS, img } from '@/lib/data';
@@ -157,9 +158,9 @@ export default function AboutPakistan() {
           </div>
           <div className={s.regions}>
             {REGIONS.map(r => (
-              <a key={r.key} href={`/#region-${r.key}`} style={{ '--bg': `url('${img(r.image)}')` } as CSSProperties}>
+              <Link key={r.key} href={`/destinations#${r.key}`} style={{ '--bg': `url('${img(r.image)}')` } as CSSProperties}>
                 <b>{r.name}</b><span>{r.tagline}</span>
-              </a>
+              </Link>
             ))}
           </div>
         </div>
