@@ -15,8 +15,9 @@ npm start
 
 | Path | What |
 |---|---|
-| `lib/data.ts` | All site content — programs, regions, services, photos, contact details |
-| `app/` | Routes: `/`, `/why-us`, `/programs`, `/programs/[slug]`, `/services`, `/about-pakistan`, `/company-profile`, `/gallery`, `/contact` |
+| `lib/data.ts` | Site content — programs, regions, services, photos, contact details |
+| `lib/destinations.ts` | The 30 destination guides (Skardu, Hunza, Lahore, Quetta…) |
+| `app/` | Routes: `/`, `/why-us`, `/programs`, `/programs/[slug]`, `/destinations`, `/destinations/[slug]`, `/services`, `/about-pakistan`, `/company-profile`, `/gallery`, `/contact` |
 | `app/globals.css` | Shared styles (header, footer, buttons, cards, page hero) |
 | `*.module.css` | Page/component-specific styles |
 | `components/` | Header, Footer, PageHero, Cta and the interactive client components (region tabs, program filter, gallery lightbox, contact form) |
@@ -26,5 +27,6 @@ npm start
 ## Common edits
 
 - **Add a program page:** add an entry to `PROGRAM_DETAILS` in `lib/data.ts` and give the program a matching `slug` in `PROGRAMS`. The page at `/programs/<slug>` is generated automatically.
-- **Old URLs:** `next.config.ts` permanently redirects the old `.html` page names (e.g. `/programs.html`) to the new routes.
+- **Add or edit a destination:** edit `DESTINATIONS` in `lib/destinations.ts`. Set `image` to give it its own photo (otherwise the region's photo is used), and `programs` to list related programs.
+- **Old URLs:** `next.config.ts` permanently redirects the old `.html` page names (e.g. `/programs.html`, `/northern_skarduvalley.html`) to the new routes.
 - **Contact form:** there is no backend yet — submitting opens the visitor's email app with the enquiry pre-filled.
