@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Cta from '@/components/Cta';
+import FactBar from '@/components/FactBar';
 import PageHero from '@/components/PageHero';
 import { PROGRAMS, PROGRAM_DETAILS, enquiryHref } from '@/lib/data';
 import s from './page.module.css';
@@ -42,11 +43,7 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
         crumbs={[{ label: 'Programs', href: '/programs' }, { label: program.name }]}
       />
 
-      <section className={s.factbar}>
-        <div className={`container ${s.factGrid}`}>
-          {detail.facts.map(f => <div key={f.label}><strong>{f.value}</strong><span>{f.label}</span></div>)}
-        </div>
-      </section>
+      <FactBar facts={detail.facts} />
 
       <section>
         <div className={`container ${s.detail}`}>
