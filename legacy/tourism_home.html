@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Holidays Pakistan — Tourism</title>
+<meta name="description" content="Himalayan Holidays Pakistan — tours, treks, mountaineering expeditions and corporate outdoor events across Punjab, Sindh, NWFP, Baluchistan and the Northern Areas since 1999.">
+<meta name="keywords" content="himalayan holidays, K2, trekking in Pakistan, mountaineering in Pakistan, Hunza, Skardu, Cholistan desert safari, Moenjodaro, Swat, Chitral Kalash, Karakoram Highway, corporate events Pakistan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  /* Hero */
+  .hero{position:relative;min-height:min(100vh,860px);display:flex;align-items:flex-end;padding:160px 0 110px;color:#fff;
+    background:linear-gradient(180deg,rgba(10,52,64,.35) 0%,rgba(10,52,64,.55) 55%,rgba(10,52,64,.92) 100%),url('images/himalayan/hh-004.jpg') center/cover no-repeat}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,6vw,4.4rem);max-width:820px;margin-bottom:22px}
+  .hero h1 em{font-style:italic;color:var(--saffron)}
+  .hero p{max-width:620px;font-size:1.1rem;opacity:.92;margin-bottom:36px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* Stats */
+  .stats{background:var(--teal);color:#fff;padding:0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:34px 24px;border-right:1px solid rgba(255,255,255,.12)}
+  .stat:last-child{border-right:none}
+  .stat strong{display:block;font-family:'Fraunces',serif;font-size:2.2rem;color:var(--saffron);line-height:1.1}
+  .stat span{font-size:.9rem;opacity:.85}
+
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:56px}
+  .service{background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .service img{height:280px;width:100%;object-fit:cover}
+  .service-body{padding:32px}
+  .service h3{font-size:1.5rem;margin-bottom:10px}
+  .service ul{list-style:none;margin-top:18px;display:grid;gap:8px}
+  .service li{padding-left:24px;position:relative;font-size:.95rem}
+  .service li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:2px;background:var(--saffron)}
+
+  /* Regions */
+  .regions{background:var(--paper)}
+  .region-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:44px 0 36px}
+  .region-tab{font:600 .92rem 'Inter',sans-serif;padding:11px 22px;border-radius:50px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.2s}
+  .region-tab:hover{border-color:var(--teal)}
+  .region-tab.active{background:var(--teal);border-color:var(--teal);color:#fff}
+  .region-panel{display:none;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;grid-template-columns:1fr 1.3fr}
+  .region-panel.active{display:grid}
+  .region-panel{scroll-margin-top:110px}
+  .region-visual{position:relative;min-height:360px;background:var(--teal) center/cover no-repeat}
+  .region-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,52,64,.85),rgba(10,52,64,.1))}
+  .region-visual div{position:absolute;left:32px;bottom:28px;right:32px;z-index:1;color:#fff}
+  .region-visual h3{color:#fff;font-size:2rem}
+  .region-visual p{opacity:.85;font-size:.95rem}
+  .region-body{padding:40px}
+  .region-body h4{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text);margin-bottom:18px}
+  .city-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .city-list a{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border:1px solid var(--line);border-radius:10px;font-weight:600;color:var(--ink);transition:.2s}
+  .city-list a::after{content:"→";color:var(--saffron);transition:.2s}
+  .city-list a:hover{border-color:var(--teal);background:var(--paper)}
+  .city-list a:hover::after{transform:translateX(4px)}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .about-media{position:relative}
+  .about-media img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+  .about-media .small{position:absolute;width:52%;right:-24px;bottom:-40px;border:6px solid #fff}
+  .about-copy p+p{margin-top:16px}
+  .quote{margin-top:28px;padding:20px 24px;border-left:3px solid var(--saffron);background:var(--paper);border-radius:0 10px 10px 0;font-family:'Fraunces',serif;font-size:1.1rem;color:var(--ink)}
+
+  /* Seasons */
+  .seasons{background:var(--teal-dark);color:#dfe9ec}
+  .seasons .title{color:#fff}
+  .season-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+  .season{border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:36px;background:rgba(255,255,255,.03)}
+  .season h3{color:#fff;font-size:1.6rem;margin-bottom:6px}
+  .season .when{color:var(--saffron);font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+  .season .chips{margin-top:22px}
+
+  /* Gallery */
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px;margin-top:48px}
+  .gallery-grid a{border-radius:10px;overflow:hidden;position:relative}
+  .gallery-grid a.wide{grid-column:span 2;grid-row:span 2}
+  .gallery-grid a.span2{grid-column:span 2}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .gallery-grid a:hover img{transform:scale(1.06)}
+
+  /* Expos */
+  .expos{background:var(--paper);padding:72px 0}
+  .expo-list{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:28px;font-family:'Fraunces',serif;font-size:1.15rem;color:var(--teal)}
+
+  /* Responsive */
+  @media (max-width:900px){
+    .services-grid,.about-grid,.season-grid{grid-template-columns:1fr}
+    .region-panel.active{grid-template-columns:1fr}
+    .region-visual{min-height:240px}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .stat:nth-child(2){border-right:none}
+    .stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+    .gallery-grid a.span2{grid-column:auto}
+    .gallery-grid a:nth-child(odd):last-child{grid-column:span 2}
+    .about-media .small{right:12px;bottom:-30px}
+    .about-grid{gap:72px}
+  }
+  @media (max-width:560px){
+    .city-list{grid-template-columns:1fr}
+    .region-body,.service-body,.season{padding:26px}
+    .hero{padding-bottom:80px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header id="header">
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="Himalayan Holidays Pakistan">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+      <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="whyus.html">Why Us</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about_pakistan.html">About Pakistan</a></li>
+      <li><a href="#regions">Maps</a></li>
+      <li><a href="gallery.html">Photo Gallery</a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <span class="eyebrow">Tours · Treks · Expeditions · Corporate Events</span>
+    <h1>Discover Pakistan, from the <em>Karakoram</em> to the Cholistan desert</h1>
+    <p>Himalayan Holidays specializes in two types of services in unique locations in Pakistan — corporate events for businesses, and mountaineering expeditions, tours and treks for holidays.</p>
+    <div class="hero-actions">
+      <a href="#regions" class="btn btn-gold">Explore Regions →</a>
+      <a href="#about" class="btn btn-ghost">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><strong>1999</strong><span>Started with 5 tents and one jeep</span></div>
+    <div class="stat"><strong>2 – 1200</strong><span>Guests — from private treks to large events</span></div>
+    <div class="stat"><strong>5</strong><span>Regions of Pakistan covered</span></div>
+    <div class="stat"><strong>11+</strong><span>International tourist expos attended</span></div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">What We Do</span>
+      <h2 class="title">Two specialities, one personal touch</h2>
+      <p class="lead">Whether it is for a corporate event or for a holiday excursion, we will work with you to develop a package that is best suited to your needs, interests and budget.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service">
+        <img src="images/himalayan/hh-040.jpg" alt="Participant rappelling during an outdoor team building activity" loading="lazy">
+        <div class="service-body">
+          <h3>Corporate Events</h3>
+          <p>Team building retreats and outdoor sales conferences for large national and multinational corporations — in luxury tents for up to 1200 people.</p>
+          <ul>
+            <li>Team building retreats</li>
+            <li>Outdoor sales conferences</li>
+            <li>Outdoor shoots for advertising, film productions and documentaries</li>
+          </ul>
+        </div>
+      </article>
+      <article class="service">
+        <img src="images/himalayan/hh-007.jpg" alt="Trekking tents pitched at a mountain camp" loading="lazy">
+        <div class="service-body">
+          <h3>Tours, Treks &amp; Expeditions</h3>
+          <p>Unique trekking excursions to remote areas of Pakistan for as few as 2 people, plus mountaineering expeditions to the northern areas.</p>
+          <ul>
+            <li>Trekking &amp; mountaineering — K2, Nanga Parbat base camp</li>
+            <li>Jeep and camel safaris</li>
+            <li>Cultural and historical tours</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Regions -->
+<section class="regions" id="regions">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">About Pakistan</span>
+      <h2 class="title">Explore by region</h2>
+      <p class="lead">Five regions, each with its own landscapes, history and culture. Pick one to see its destinations.</p>
+    </div>
+
+    <div class="region-tabs" role="tablist">
+      <button class="region-tab active" data-region="northern">Northern Areas</button>
+      <button class="region-tab" data-region="nwfp">NWFP</button>
+      <button class="region-tab" data-region="punjab">Punjab</button>
+      <button class="region-tab" data-region="sindh">Sindh</button>
+      <button class="region-tab" data-region="baluchistan">Baluchistan</button>
+    </div>
+
+    <div class="region-panel active" id="region-northern">
+      <div class="region-visual" style="background-image:url('images/himalayan/hh-005.jpg')"><div><h3>Northern Areas</h3><p>Karakoram, Himalaya &amp; Hindukush</p></div></div>
+      <div class="region-body">
+        <h4>Destinations</h4>
+        <div class="city-list">
+          <a href="https://www.himalayanholidays.com.pk/northern_skarduvalley.html">Skardu Valley</a>
+          <a href="https://www.himalayanholidays.com.pk/northern_gilgitvalley.html">Gilgit Valley</a>
+          <a href="https://www.himalayanholidays.com.pk/northern_hunzavalley.html">Hunza Valley</a>
+          <a href="https://www.himalayanholidays.com.pk/northern_karakorumh.html">Karakoram Highway</a>
+          <a href="https://www.himalayanholidays.com.pk/northern_IndusKarakorumHighway.html">Indus &amp; Karakoram Highway</a>
+          <a href="https://www.himalayanholidays.com.pk/northern_kaghanvalley.html">Kaghan Valley</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="region-panel" id="region-nwfp">
+      <div class="region-visual" style="background-image:url('images/himalayan/hh-006.jpg')"><div><h3>NWFP</h3><p>Valleys, passes &amp; the Kalash</p></div></div>
+      <div class="region-body">
+        <h4>Destinations</h4>
+        <div class="city-list">
+          <a href="https://www.himalayanholidays.com.pk/nwfp_peshawar.html">Peshawar</a>
+          <a href="https://www.himalayanholidays.com.pk/nwfp_khyberpass.html">Khyber Pass</a>
+          <a href="https://www.himalayanholidays.com.pk/nwfp_swatvalley.html">Swat Valley</a>
+          <a href="https://www.himalayanholidays.com.pk/nwfp_chitral_kafir.html">Chitral – Kafir Kalash</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="region-panel" id="region-punjab">
+      <div class="region-visual" style="background-image:url('images/himalayan/hh-062.jpg')"><div><h3>Punjab</h3><p>Historic cities &amp; the Cholistan desert</p></div></div>
+      <div class="region-body">
+        <h4>Destinations</h4>
+        <div class="city-list">
+          <a href="https://www.himalayanholidays.com.pk/punjab_lahore.html">Lahore</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_multan.html">Multan</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_bahawalpur.html">Bahawalpur</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_cholistan.html">Cholistan</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_sialkot.html">Sialkot</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_faisalabad.html">Faisalabad</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_gujranwala.html">Gujranwala</a>
+          <a href="https://www.himalayanholidays.com.pk/punjab_chiniot.html">Chiniot</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="region-panel" id="region-sindh">
+      <div class="region-visual" style="background-image:url('images/himalayan/hh-022.jpg')"><div><h3>Sindh</h3><p>The Indus civilization &amp; the Thar</p></div></div>
+      <div class="region-body">
+        <h4>Destinations</h4>
+        <div class="city-list">
+          <a href="https://www.himalayanholidays.com.pk/sindh_karachi.html">Karachi</a>
+          <a href="https://www.himalayanholidays.com.pk/sindh_hyderabad.html">Hyderabad</a>
+          <a href="https://www.himalayanholidays.com.pk/sindh_moenjodaro.html">Moenjodaro</a>
+          <a href="https://www.himalayanholidays.com.pk/sindh_sukkur.html">Sukkur</a>
+          <a href="https://www.himalayanholidays.com.pk/sindh_thar.html">Thar</a>
+          <a href="https://www.himalayanholidays.com.pk/sindh_rohri.html">Rohri</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="region-panel" id="region-baluchistan">
+      <div class="region-visual" style="background-image:url('images/himalayan/hh-003.jpg')"><div><h3>Baluchistan</h3><p>Mountain passes &amp; the Makran coast</p></div></div>
+      <div class="region-body">
+        <h4>Destinations</h4>
+        <div class="city-list">
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_quetta.html">Quetta</a>
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_ziarat.html">Ziarat</a>
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_bolanpass.html">Bolan Pass</a>
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_sibi.html">Sibi</a>
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_taftan.html">Taftan</a>
+          <a href="https://www.himalayanholidays.com.pk/baluchistan_makrancoast.html">The Makran Coast</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-media">
+      <img src="images/himalayan/hh-002.jpg" alt="Himalayan Holidays luxury event tents set in the hills" loading="lazy">
+      <img class="small" src="images/himalayan/hh-019.jpg" alt="Dinner setup inside an event tent" loading="lazy">
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow">History of Himalayan Holidays</span>
+      <h2 class="title">From five tents and one jeep to Pakistan’s leading tour operator</h2>
+      <p>From a 5 tent, one jeep beginning in 1999, Himalayan Holidays (Pvt) Ltd has become Pakistan’s leading tour operator. The services we provide range from organizing a unique trekking excursion to remote areas of Pakistan for as little as 2 people to undertaking an outdoor corporate event that can accommodate 1200 people in luxury tents.</p>
+      <p>Himalayan Holidays has made its mark as a highly innovative, flexible, market-led operation, which has never lost its personal touch and approach. The company offers quality events and tours, value for money, and holidays to a broad and unique range of destinations within Pakistan.</p>
+      <div class="quote">An ability to adapt to changing trends and a simple yet effective business philosophy is at the heart of our ideology.</div>
+      <p style="margin-top:28px"><a class="btn btn-teal" href="company_profile.html">Company Profile →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Seasons -->
+<section class="seasons">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">When to Travel</span>
+      <h2 class="title">A destination for every season</h2>
+      <p class="lead" style="color:#b9ccd2">Since 1999, we have been organizing tours and treks to the beautiful northern areas of Pakistan as well as other destinations.</p>
+    </div>
+    <div class="season-grid">
+      <div class="season">
+        <span class="when">Summer</span>
+        <h3>The Northern Areas</h3>
+        <div class="chips">
+          <span>Kaghan Naran</span><span>Gilgit</span><span>Hunza</span><span>Fairy Meadows</span><span>Skardu</span><span>Deosai Plains</span><span>Chitral Kalash</span><span>Shandur</span><span>K2</span><span>Nanga Parbat Base Camp</span>
+        </div>
+      </div>
+      <div class="season">
+        <span class="when">Winter</span>
+        <h3>Deserts, history &amp; festivals</h3>
+        <div class="chips">
+          <span>Cholistan Desert</span><span>Mohenjodaro</span><span>Wildlife Safaris</span><span>Cultural Festivals</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Photo Gallery</span>
+      <h2 class="title">Moments from our camps &amp; events</h2>
+    </div>
+    <div class="gallery-grid" data-lightbox>
+      <a href="images/himalayan/hh-004.jpg" class="wide"><img src="images/himalayan/hh-004.jpg" alt="Event camp in the hills at sunset" loading="lazy"></a>
+      <a href="images/himalayan/hh-001.jpg"><img src="images/himalayan/hh-001.jpg" alt="Traditional seating laid out at camp" loading="lazy"></a>
+      <a href="images/himalayan/hh-040.jpg"><img src="images/himalayan/hh-040.jpg" alt="Rappelling during a team building activity" loading="lazy"></a>
+      <a href="images/himalayan/hh-028.jpg"><img src="images/himalayan/hh-028.jpg" alt="Corporate conference audience in a tent" loading="lazy"></a>
+      <a href="images/himalayan/hh-022.jpg"><img src="images/himalayan/hh-022.jpg" alt="Bonfire at night camp" loading="lazy"></a>
+      <a href="images/himalayan/hh-007.jpg"><img src="images/himalayan/hh-007.jpg" alt="Trekking tents" loading="lazy"></a>
+      <a href="images/himalayan/hh-019.jpg"><img src="images/himalayan/hh-019.jpg" alt="Event dining tent" loading="lazy"></a>
+      <a href="images/himalayan/hh-025.jpg" class="span2"><img src="images/himalayan/hh-025.jpg" alt="Live band performing at an evening event" loading="lazy"></a>
+    </div>
+    <p class="center" style="margin-top:36px"><a class="btn btn-teal" href="gallery.html">View Full Gallery →</a></p>
+  </div>
+</section>
+
+<!-- Expos -->
+<section class="expos">
+  <div class="container center">
+    <span class="eyebrow">International Tourist Expos</span>
+    <h2 class="title">Trusted by travellers worldwide</h2>
+    <p class="lead">We have participated in all major tourist expos and built strong alliances with expedition and safari operators in southern and eastern Africa and Central Asia.</p>
+    <div class="expo-list">
+      <span>ITB Berlin</span><span>WTM London</span><span>Spain</span><span>France</span><span>Thailand</span><span>New Zealand</span><span>Hong Kong</span><span>Dubai</span><span>South Africa</span><span>Sri Lanka</span><span>China</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="container">
+    <span class="eyebrow">Plan Your Trip</span>
+    <h2 class="title">Let’s build your package together</h2>
+    <p>Tell us about your event or holiday and we will design a program that fits your needs, interests and budget.</p>
+    <a href="contactus.html" class="btn btn-gold">Contact Us →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+          <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+        </a>
+        <p>Tours, treks, mountaineering expeditions and corporate outdoor events in unique locations across Pakistan since 1999.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="company_profile.html">Company Profile</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Regions</h4>
+        <ul>
+          <li><a href="#regions" data-jump="northern">Northern Areas</a></li>
+          <li><a href="#regions" data-jump="nwfp">NWFP</a></li>
+          <li><a href="#regions" data-jump="punjab">Punjab</a></li>
+          <li><a href="#regions" data-jump="sindh">Sindh</a></li>
+          <li><a href="#regions" data-jump="baluchistan">Baluchistan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about_pakistan.html">About Pakistan</a></li>
+          <li><a href="gallery.html">Photo Gallery</a></li>
+          <li><a href="whyus.html">Why Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© Copyright 2006 – Himalayan Holidays Pakistan. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><button aria-label="Close">×</button><img alt=""></div>
+
+<script src="js/site.js"></script>
+<script>
+  const tabs = document.querySelectorAll('.region-tab');
+  const showRegion = key => {
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.region === key));
+    document.querySelectorAll('.region-panel').forEach(p => p.classList.toggle('active', p.id === 'region-' + key));
+  };
+  tabs.forEach(t => t.addEventListener('click', () => showRegion(t.dataset.region)));
+  document.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', () => showRegion(a.dataset.jump)));
+  const fromHash = location.hash.match(/^#region-(\w+)/);
+  if (fromHash) showRegion(fromHash[1]);
+</script>
+</body>
+</html>

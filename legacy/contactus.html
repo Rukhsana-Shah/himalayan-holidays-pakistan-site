@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Himalayan Holidays Pakistan</title>
+<meta name="description" content="Contact Himalayan Holidays Pakistan — 203 Musawat Building, Zero Point, Islamabad. Phone +92-51-2202886, mobile +92-300-8509816.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .contact{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start}
+  .info{display:grid;gap:18px}
+  .info .card{padding:24px 26px}
+  .info h3{font-family:'Inter',sans-serif;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron);margin-bottom:6px}
+  .info p,.info a{color:var(--ink);font-weight:500}
+  .info a:hover{color:var(--teal)}
+  .map{border:0;width:100%;height:260px;border-radius:var(--radius);box-shadow:var(--shadow)}
+  form.card{padding:40px}
+  form h2{font-size:1.7rem;margin-bottom:6px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .field{display:grid;gap:6px;margin-top:18px}
+  .field label{font-size:.85rem;font-weight:600;color:var(--ink)}
+  .field input,.field select,.field textarea{font:inherit;font-size:.95rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,76,92,.12)}
+  .field textarea{min-height:130px;resize:vertical}
+  form .btn{margin-top:26px}
+  .note{font-size:.85rem;margin-top:12px}
+  @media (max-width:900px){ .contact{grid-template-columns:1fr} }
+  @media (max-width:560px){ .row{grid-template-columns:1fr;gap:0} form.card{padding:26px} }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header id="header">
+  <div class="container nav">
+    <a href="tourism_home.html" class="logo" aria-label="Himalayan Holidays Pakistan — Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+      <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="whyus.html">Why Us</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about_pakistan.html">About Pakistan</a></li>
+      <li><a href="tourism_home.html#regions">Maps</a></li>
+      <li><a href="gallery.html">Photo Gallery</a></li>
+      <li><a href="contactus.html" class="active" aria-current="page">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Page hero -->
+<section class="page-hero" style="--hero:url('images/himalayan/hh-022.jpg')">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="tourism_home.html">Home</a> <span aria-hidden="true">/</span> <span>Contact Us</span></nav>
+    <span class="eyebrow">Contact Us</span>
+    <h1>Let’s plan your <em>next journey</em></h1>
+    <p>Tell us what you have in mind — a trek, an expedition, a family holiday or a corporate event — and we will get back to you with a program.</p>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="container contact">
+    <div class="info">
+      <div class="card"><h3>Office</h3><p>203, Musawat Building, Zero Point<br>G.P.O. Box No. 3067, Islamabad, Pakistan</p></div>
+      <div class="card"><h3>Phone</h3><p><a href="tel:+92512202886">+92-51-2202886</a></p></div>
+      <div class="card"><h3>Mobile</h3><p><a href="tel:+923008509816">+92-300-8509816</a></p></div>
+      <div class="card"><h3>Email</h3><p><a href="mailto:najeeb@himalayanholidays.com.pk">najeeb@himalayanholidays.com.pk</a><br><a href="mailto:holidays@apollo.net.pk">holidays@apollo.net.pk</a></p></div>
+      <iframe class="map" title="Map of Zero Point, Islamabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Zero+Point,+Islamabad,+Pakistan&amp;output=embed"></iframe>
+    </div>
+
+    <form class="card" id="enquiry">
+      <h2>Send an enquiry</h2>
+      <p>We usually reply within one or two working days.</p>
+      <div class="row">
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="phone">Phone <small>(optional)</small></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="country">Country</label><input id="country" name="country" autocomplete="country-name"></div>
+      </div>
+      <div class="field">
+        <label for="program">Program of interest</label>
+        <select id="program" name="program">
+            <option value="">Not sure yet — help me choose</option>
+            <option>K-2 Base Camp Trek</option>
+            <option>Leadership Wilderness Expeditions</option>
+            <option>Karakoram Highway</option>
+            <option>Circling The Nangaparbat</option>
+            <option>Deosai &amp; Fairy Meadows</option>
+            <option>Thale La &amp; Mashabrum Trek</option>
+            <option>Rakaposhi Hunza Base Camp</option>
+            <option>Upper Hunza Trek</option>
+            <option>Shimshal, Chapchingol Pass Trek &amp; Sonia Peak</option>
+            <option>Nanga Parbat Rupal Face Trek</option>
+            <option>The Ancient Wakhan Corridor</option>
+            <option>Pony Trek on the Gujar Trails</option>
+            <option>Children Outdoor Education</option>
+            <option>Bushfire Awareness</option>
+            <option>School Holidays</option>
+            <option>Soon and Sakesar</option>
+            <option>White Water Rafting</option>
+            <option>Day Trip to Khewra Salt Mines</option>
+            <option>Cholistan Desert Camel Safari</option>
+            <option>Indus River Boat Safari</option>
+            <option>Environmental Education</option>
+            <option>Gilgit Baltistan Naran Tour</option>
+            <option>Kaghan-Naran Valley One Week Tour</option>
+            <option>Indus Harappa Civilization</option>
+            <option>Bhir Mound Taxila</option>
+            <option>Snow Leopard Photo Safari</option>
+            <option>Endangered Species</option>
+            <option>Wildlife Photo Hunting</option>
+            <option>Mountain Biking</option>
+            <option>Bird Watching</option>
+            <option>Winter Ski Tours</option>
+            <option>Trip Organization</option>
+            <option>Corporate VIP Airport Meet &amp; Greet — Islamabad</option>
+            <option>Logistical Services for Expeditions</option>
+            <option>Corporate Event</option>
+        </select>
+      </div>
+      <div class="row">
+        <div class="field"><label for="dates">Preferred travel dates</label><input id="dates" name="dates" placeholder="e.g. June 2027"></div>
+        <div class="field"><label for="group">Group size</label><input id="group" name="group" type="number" min="1" placeholder="2"></div>
+      </div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your plans, interests and budget"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send Enquiry →</button>
+      <p class="note">Submitting opens your email app with the enquiry filled in, addressed to najeeb@himalayanholidays.com.pk.</p>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="tourism_home.html" class="logo">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+          <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+        </a>
+        <p>Tours, treks, mountaineering expeditions and corporate outdoor events in unique locations across Pakistan since 1999.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="company_profile.html">Company Profile</a></li>
+          <li><a href="whyus.html">Why Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Regions</h4>
+        <ul>
+          <li><a href="tourism_home.html#region-northern">Northern Areas</a></li>
+          <li><a href="tourism_home.html#region-nwfp">NWFP</a></li>
+          <li><a href="tourism_home.html#region-punjab">Punjab</a></li>
+          <li><a href="tourism_home.html#region-sindh">Sindh</a></li>
+          <li><a href="tourism_home.html#region-baluchistan">Baluchistan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>203, Musawat Building, Zero Point, Islamabad</li>
+          <li><a href="tel:+92512202886">+92-51-2202886</a></li>
+          <li><a href="tel:+923008509816">+92-300-8509816</a></li>
+          <li><a href="mailto:najeeb@himalayanholidays.com.pk">najeeb@himalayanholidays.com.pk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© Copyright 2006 – Himalayan Holidays Pakistan. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script>
+  const form = document.getElementById('enquiry');
+  const programSel = document.getElementById('program');
+  const wanted = new URLSearchParams(location.search).get('program');
+  if (wanted) {
+    const match = [...programSel.options].find(o => o.text === wanted);
+    if (match) programSel.value = match.value;
+  }
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(form);
+    const program = f.get('program') || 'General enquiry';
+    const body = [
+      'Name: ' + f.get('name'),
+      'Email: ' + f.get('email'),
+      'Phone: ' + (f.get('phone') || '-'),
+      'Country: ' + (f.get('country') || '-'),
+      'Program: ' + program,
+      'Travel dates: ' + (f.get('dates') || '-'),
+      'Group size: ' + (f.get('group') || '-'),
+      '',
+      f.get('message') || ''
+    ].join('\n');
+    location.href = 'mailto:najeeb@himalayanholidays.com.pk?subject=' + encodeURIComponent('Enquiry: ' + program) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>

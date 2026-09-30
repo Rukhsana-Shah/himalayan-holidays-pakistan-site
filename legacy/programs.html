@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programs — Himalayan Holidays Pakistan</title>
+<meta name="description" content="Treks, expeditions, family holidays and special interest tours in Pakistan — K2 Base Camp, Nanga Parbat, Hunza, Deosai, Cholistan camel safari, Taxila and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .featured{display:grid;grid-template-columns:1.1fr 1fr;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-lg);overflow:hidden}
+  .featured img{width:100%;height:100%;min-height:320px;object-fit:cover}
+  .featured-body{padding:44px}
+  .featured-body h2{font-size:2rem;margin-bottom:12px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:20px 0 28px;font-size:.92rem}
+  .facts b{display:block;color:var(--ink);font-size:1rem}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:56px 0 36px}
+  .filter{font:600 .92rem 'Inter',sans-serif;padding:11px 22px;border-radius:50px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.2s}
+  .filter:hover{border-color:var(--teal)}
+  .filter.active{background:var(--teal);border-color:var(--teal);color:#fff}
+  .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .prog{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 26px;transition:.2s}
+  .prog:hover{border-color:var(--teal);box-shadow:var(--shadow);transform:translateY(-3px)}
+  .prog[hidden]{display:none}
+  .prog .cat{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
+  .prog h3{font-size:1.2rem;flex:1}
+  .prog .meta{font-size:.88rem}
+  .prog .more{font-size:.88rem;font-weight:600;color:var(--teal);margin-top:8px}
+  @media (max-width:900px){
+    .featured{grid-template-columns:1fr}
+    .featured img{min-height:240px}
+    .prog-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .featured-body{padding:28px}
+    .prog-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header id="header">
+  <div class="container nav">
+    <a href="tourism_home.html" class="logo" aria-label="Himalayan Holidays Pakistan — Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+      <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="whyus.html">Why Us</a></li>
+      <li><a href="programs.html" class="active" aria-current="page">Programs</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about_pakistan.html">About Pakistan</a></li>
+      <li><a href="tourism_home.html#regions">Maps</a></li>
+      <li><a href="gallery.html">Photo Gallery</a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Page hero -->
+<section class="page-hero" style="--hero:url('images/himalayan/hh-005.jpg')">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="tourism_home.html">Home</a> <span aria-hidden="true">/</span> <span>Programs</span></nav>
+    <span class="eyebrow">Programs</span>
+    <h1>Treks, expeditions &amp; <em>holidays</em> across Pakistan</h1>
+    <p>From the glaciers of the Karakoram to the dunes of Cholistan — choose a program below, or ask us to tailor one for your group.</p>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="container">
+    <!-- Featured -->
+    <article class="featured">
+      <img src="images/himalayan/hh-007.jpg" alt="Trekking tents pitched at a mountain camp" loading="lazy">
+      <div class="featured-body">
+        <span class="eyebrow">Featured Expedition</span>
+        <h2>K-2 Base Camp Trek</h2>
+        <p>Walk the 55&nbsp;km Baltoro glacier through the most heavily glaciated region outside the polar regions, to Concordia and the foot of the world’s second-highest mountain.</p>
+        <div class="facts">
+          <span><b>22 days</b>Duration</span>
+          <span><b>Strenuous</b>Grade</span>
+          <span><b>3,000 – 5,200 m</b>Altitude</span>
+          <span><b>May – Sep</b>Season</span>
+        </div>
+        <a class="btn btn-teal" href="k2_base_camp.html">View Itinerary →</a>
+      </div>
+    </article>
+
+    <!-- All programs -->
+    <div class="filters" role="group" aria-label="Filter programs">
+      <button class="filter active" data-filter="all">All Programs</button>
+      <button class="filter" data-filter="trek">Expedition / Trekking</button>
+      <button class="filter" data-filter="family">Family Holidays</button>
+      <button class="filter" data-filter="special">Special Interest</button>
+      <button class="filter" data-filter="logistics">Trip Organization</button>
+    </div>
+    <div class="prog-grid" id="progGrid">
+      <a class="prog" data-cat="trek" href="k2_base_camp.html"><span class="cat">Expedition / Trekking</span><h3>K-2 Base Camp Trek</h3><span class="meta">22 days · Strenuous</span><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/LeadershipWildernessExpeditions.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Leadership Wilderness Expeditions</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/KarakoramHighway.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Karakoram Highway</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/CirclingNangaparbat.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Circling The Nangaparbat</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/deosai_fairymeadows.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Deosai &amp; Fairy Meadows</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/ThaleLahAndMashabrumTrek.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Thale La &amp; Mashabrum Trek</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/RakaposhiHunzaBaseCamp.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Rakaposhi Hunza Base Camp</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/UpperHunzaTrek.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Upper Hunza Trek</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/ShimshalChapchingolPassTrekAndSoniaPeak.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Shimshal, Chapchingol Pass Trek &amp; Sonia Peak</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/NangaParbatRupalFaceTrek.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Nanga Parbat Rupal Face Trek</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/ancient_wakhan_corridor.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>The Ancient Wakhan Corridor</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="trek" href="https://www.himalayanholidays.com.pk/ponytrek_gujar_trail.html" target="_blank" rel="noopener"><span class="cat">Expedition / Trekking</span><h3>Pony Trek on the Gujar Trails</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/ChildrenOutdoorEducation.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Children Outdoor Education</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/BushfireAwareness.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Bushfire Awareness</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/SchoolHolidays.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>School Holidays</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/SoonAndSakesar.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Soon and Sakesar</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/WhiteWaterRafting.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>White Water Rafting</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/KhewraSaltMines.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Day Trip to Khewra Salt Mines</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/CholistanDesertCamelSafari.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Cholistan Desert Camel Safari</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/IndusRiverBoatSafari.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Indus River Boat Safari</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/EnvironmentalEducation.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Environmental Education</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/GilgitBaltistanNaranTour.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Gilgit Baltistan Naran Tour</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="family" href="https://www.himalayanholidays.com.pk/KaghanNaranValleyOneWeekTour.html" target="_blank" rel="noopener"><span class="cat">Family Holidays</span><h3>Kaghan-Naran Valley One Week Tour</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="https://www.himalayanholidays.com.pk/Indus_Harrapa_Civilization.html" target="_blank" rel="noopener"><span class="cat">Special Interest</span><h3>Indus Harappa Civilization</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="https://www.himalayanholidays.com.pk/Bhir_Mound_Taxila.html" target="_blank" rel="noopener"><span class="cat">Special Interest</span><h3>Bhir Mound Taxila</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="https://www.himalayanholidays.com.pk/snowleopardphotosafari.html" target="_blank" rel="noopener"><span class="cat">Special Interest</span><h3>Snow Leopard Photo Safari</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="https://www.himalayanholidays.com.pk/EndangeredSpecies.html" target="_blank" rel="noopener"><span class="cat">Special Interest</span><h3>Endangered Species</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="https://www.himalayanholidays.com.pk/WildlifePhotoHunting.html" target="_blank" rel="noopener"><span class="cat">Special Interest</span><h3>Wildlife Photo Hunting</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="special" href="contactus.html?program=Mountain%20Biking"><span class="cat">Special Interest</span><h3>Mountain Biking</h3><span class="more">Enquire →</span></a>
+      <a class="prog" data-cat="special" href="contactus.html?program=Bird%20Watching"><span class="cat">Special Interest</span><h3>Bird Watching</h3><span class="more">Enquire →</span></a>
+      <a class="prog" data-cat="special" href="contactus.html?program=Winter%20Ski%20Tours"><span class="cat">Special Interest</span><h3>Winter Ski Tours</h3><span class="more">Enquire →</span></a>
+      <a class="prog" data-cat="logistics" href="https://www.himalayanholidays.com.pk/trip.html" target="_blank" rel="noopener"><span class="cat">Trip Organization</span><h3>Trip Organization</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="logistics" href="https://www.himalayanholidays.com.pk/CorporateVIPAirportService.html" target="_blank" rel="noopener"><span class="cat">Trip Organization</span><h3>Corporate VIP Airport Meet &amp; Greet — Islamabad</h3><span class="more">View program →</span></a>
+      <a class="prog" data-cat="logistics" href="https://www.himalayanholidays.com.pk/LogisticalServicesforExpeditions.html" target="_blank" rel="noopener"><span class="cat">Trip Organization</span><h3>Logistical Services for Expeditions</h3><span class="more">View program →</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <span class="eyebrow">Plan Your Trip</span>
+    <h2 class="title">Let’s build your package together</h2>
+    <p>Tell us about your event or holiday and we will design a program that fits your needs, interests and budget.</p>
+    <a href="contactus.html" class="btn btn-gold">Contact Us →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="tourism_home.html" class="logo">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+          <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+        </a>
+        <p>Tours, treks, mountaineering expeditions and corporate outdoor events in unique locations across Pakistan since 1999.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="company_profile.html">Company Profile</a></li>
+          <li><a href="whyus.html">Why Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Regions</h4>
+        <ul>
+          <li><a href="tourism_home.html#region-northern">Northern Areas</a></li>
+          <li><a href="tourism_home.html#region-nwfp">NWFP</a></li>
+          <li><a href="tourism_home.html#region-punjab">Punjab</a></li>
+          <li><a href="tourism_home.html#region-sindh">Sindh</a></li>
+          <li><a href="tourism_home.html#region-baluchistan">Baluchistan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>203, Musawat Building, Zero Point, Islamabad</li>
+          <li><a href="tel:+92512202886">+92-51-2202886</a></li>
+          <li><a href="tel:+923008509816">+92-300-8509816</a></li>
+          <li><a href="mailto:najeeb@himalayanholidays.com.pk">najeeb@himalayanholidays.com.pk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© Copyright 2006 – Himalayan Holidays Pakistan. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script>
+  const filters = document.querySelectorAll('.filter');
+  const progs = document.querySelectorAll('.prog');
+  const applyFilter = key => {
+    filters.forEach(f => f.classList.toggle('active', f.dataset.filter === key));
+    progs.forEach(p => p.hidden = key !== 'all' && p.dataset.cat !== key);
+  };
+  filters.forEach(f => f.addEventListener('click', () => applyFilter(f.dataset.filter)));
+</script>
+</body>
+</html>

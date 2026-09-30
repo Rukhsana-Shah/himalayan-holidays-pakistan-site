@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery — Himalayan Holidays Pakistan</title>
+<meta name="description" content="Photo gallery from Himalayan Holidays camps, corporate events, team building activities and treks across Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:40px}
+  .filter{font:600 .92rem 'Inter',sans-serif;padding:11px 22px;border-radius:50px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.2s}
+  .filter:hover{border-color:var(--teal)}
+  .filter.active{background:var(--teal);border-color:var(--teal);color:#fff}
+  .masonry{columns:3 280px;column-gap:16px}
+  .masonry a{display:block;break-inside:avoid;margin-bottom:16px;border-radius:10px;overflow:hidden;position:relative}
+  .masonry a[hidden]{display:none}
+  .masonry img{width:100%;transition:transform .5s}
+  .masonry a:hover img{transform:scale(1.05)}
+  .masonry span{position:absolute;inset:auto 0 0;padding:28px 16px 14px;color:#fff;font-size:.88rem;background:linear-gradient(0deg,rgba(10,52,64,.85),transparent);opacity:0;transition:.3s}
+  .masonry a:hover span,.masonry a:focus-visible span{opacity:1}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header id="header">
+  <div class="container nav">
+    <a href="tourism_home.html" class="logo" aria-label="Himalayan Holidays Pakistan — Home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+      <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="whyus.html">Why Us</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about_pakistan.html">About Pakistan</a></li>
+      <li><a href="tourism_home.html#regions">Maps</a></li>
+      <li><a href="gallery.html" class="active" aria-current="page">Photo Gallery</a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Page hero -->
+<section class="page-hero" style="--hero:url('images/himalayan/hh-004.jpg')">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="tourism_home.html">Home</a> <span aria-hidden="true">/</span> <span>Photo Gallery</span></nav>
+    <span class="eyebrow">Photo Gallery</span>
+    <h1>Moments from our <em>camps &amp; events</em></h1>
+    <p>Luxury event camps, team building in the hills, and nights around the fire.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="events">Corporate Events</button>
+      <button class="filter" data-filter="camps">Camps</button>
+      <button class="filter" data-filter="adventure">Activities</button>
+    </div>
+    <div class="masonry" data-lightbox>
+      <a href="images/himalayan/hh-004.jpg" data-cat="events"><img src="images/himalayan/hh-004.jpg" alt="Event camp in the hills at sunset" loading="lazy"><span>Event camp in the hills at sunset</span></a>
+      <a href="images/himalayan/hh-005.jpg" data-cat="events"><img src="images/himalayan/hh-005.jpg" alt="Event tents and camp laid out below pine-covered hills" loading="lazy"><span>Event tents and camp laid out below pine-covered hills</span></a>
+      <a href="images/himalayan/hh-007.jpg" data-cat="camps"><img src="images/himalayan/hh-007.jpg" alt="Trekking tents pitched at a mountain camp" loading="lazy"><span>Trekking tents pitched at a mountain camp</span></a>
+      <a href="images/himalayan/hh-040.jpg" data-cat="adventure"><img src="images/himalayan/hh-040.jpg" alt="Rappelling during a team building activity" loading="lazy"><span>Rappelling during a team building activity</span></a>
+      <a href="images/himalayan/hh-003.jpg" data-cat="events"><img src="images/himalayan/hh-003.jpg" alt="Camp site with event marquees and trekking tents" loading="lazy"><span>Camp site with event marquees and trekking tents</span></a>
+      <a href="images/himalayan/hh-028.jpg" data-cat="events"><img src="images/himalayan/hh-028.jpg" alt="Corporate conference audience in a tent" loading="lazy"><span>Corporate conference audience in a tent</span></a>
+      <a href="images/himalayan/hh-001.jpg" data-cat="camps"><img src="images/himalayan/hh-001.jpg" alt="Traditional seating laid out at camp" loading="lazy"><span>Traditional seating laid out at camp</span></a>
+      <a href="images/himalayan/hh-022.jpg" data-cat="camps"><img src="images/himalayan/hh-022.jpg" alt="Bonfire at night camp" loading="lazy"><span>Bonfire at night camp</span></a>
+      <a href="images/himalayan/hh-006.jpg" data-cat="events"><img src="images/himalayan/hh-006.jpg" alt="Luxury marquees with traditional floor seating" loading="lazy"><span>Luxury marquees with traditional floor seating</span></a>
+      <a href="images/himalayan/hh-062.jpg" data-cat="camps"><img src="images/himalayan/hh-062.jpg" alt="Camping tent at a desert campsite" loading="lazy"><span>Camping tent at a desert campsite</span></a>
+      <a href="images/himalayan/hh-002.jpg" data-cat="events"><img src="images/himalayan/hh-002.jpg" alt="Luxury event tents set in the hills" loading="lazy"><span>Luxury event tents set in the hills</span></a>
+      <a href="images/himalayan/hh-019.jpg" data-cat="events"><img src="images/himalayan/hh-019.jpg" alt="Dining setup inside an event tent" loading="lazy"><span>Dining setup inside an event tent</span></a>
+      <a href="images/himalayan/hh-025.jpg" data-cat="adventure"><img src="images/himalayan/hh-025.jpg" alt="Live band performing at an evening event" loading="lazy"><span>Live band performing at an evening event</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <span class="eyebrow">Plan Your Trip</span>
+    <h2 class="title">Let’s build your package together</h2>
+    <p>Tell us about your event or holiday and we will design a program that fits your needs, interests and budget.</p>
+    <a href="contactus.html" class="btn btn-gold">Contact Us →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="tourism_home.html" class="logo">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 38 L17 18 L23 26 L30 12 L45 38"/><path d="M26 20 L30 24 L34 20"/><path d="M8 42 H40"/></svg>
+          <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
+        </a>
+        <p>Tours, treks, mountaineering expeditions and corporate outdoor events in unique locations across Pakistan since 1999.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="company_profile.html">Company Profile</a></li>
+          <li><a href="whyus.html">Why Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Regions</h4>
+        <ul>
+          <li><a href="tourism_home.html#region-northern">Northern Areas</a></li>
+          <li><a href="tourism_home.html#region-nwfp">NWFP</a></li>
+          <li><a href="tourism_home.html#region-punjab">Punjab</a></li>
+          <li><a href="tourism_home.html#region-sindh">Sindh</a></li>
+          <li><a href="tourism_home.html#region-baluchistan">Baluchistan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>203, Musawat Building, Zero Point, Islamabad</li>
+          <li><a href="tel:+92512202886">+92-51-2202886</a></li>
+          <li><a href="tel:+923008509816">+92-300-8509816</a></li>
+          <li><a href="mailto:najeeb@himalayanholidays.com.pk">najeeb@himalayanholidays.com.pk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© Copyright 2006 – Himalayan Holidays Pakistan. All rights reserved.</div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox"><button aria-label="Close">×</button><img alt=""></div>
+
+<script src="js/site.js"></script>
+<script>
+  const filters = document.querySelectorAll('.filter');
+  filters.forEach(f => f.addEventListener('click', () => {
+    filters.forEach(x => x.classList.toggle('active', x === f));
+    document.querySelectorAll('.masonry a').forEach(a => a.hidden = f.dataset.filter !== 'all' && a.dataset.cat !== f.dataset.filter);
+  }));
+</script>
+</body>
+</html>
