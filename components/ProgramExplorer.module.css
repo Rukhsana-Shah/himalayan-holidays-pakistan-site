@@ -1,0 +1,15 @@
+.filters{margin:56px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 26px;transition:.2s}
+.card:hover{border-color:var(--teal);box-shadow:var(--shadow);transform:translateY(-3px)}
+.card h3{font-size:1.2rem;flex:1}
+.cat{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
+.meta{font-size:.88rem}
+.more{font-size:.88rem;font-weight:600;color:var(--teal);margin-top:8px}
+
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+}

@@ -1,0 +1,14 @@
+import Link from 'next/link';
+
+export default function Cta({ id }: { id?: string }) {
+  return (
+    <section className="cta" id={id}>
+      <div className="container">
+        <span className="eyebrow">Plan Your Trip</span>
+        <h2 className="title">Let’s build your package together</h2>
+        <p>Tell us about your event or holiday and we will design a program that fits your needs, interests and budget.</p>
+        <Link href="/contact" className="btn btn-gold">Contact Us →</Link>
+      </div>
+    </section>
+  );
+}

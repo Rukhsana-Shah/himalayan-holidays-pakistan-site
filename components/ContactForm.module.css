@@ -1,0 +1,15 @@
+.form{padding:40px}
+.form h2{font-size:1.7rem;margin-bottom:6px}
+.form :global(.btn){margin-top:26px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:grid;gap:6px;margin-top:18px}
+.field label{font-size:.85rem;font-weight:600;color:var(--ink)}
+.field input,.field select,.field textarea{font:inherit;font-size:.95rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,76,92,.12)}
+.field textarea{min-height:130px;resize:vertical}
+.note{font-size:.85rem;margin-top:12px}
+
+@media (max-width:560px){
+  .row{grid-template-columns:1fr;gap:0}
+  .form{padding:26px}
+}
