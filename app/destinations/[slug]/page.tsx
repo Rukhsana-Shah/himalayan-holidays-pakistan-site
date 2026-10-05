@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Cta from '@/components/Cta';
 import FactBar from '@/components/FactBar';
+import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
 import { PROGRAMS, findRegion, programHref } from '@/lib/data';
 import { DESTINATIONS, destinationsIn, findDestination } from '@/lib/destinations';
@@ -145,6 +146,7 @@ export default async function DestinationPage({ params }: { params: Promise<Para
       </nav>
 
       <Cta />
+      <MobileEnquireBar href={`/contact?destination=${encodeURIComponent(d.name)}`} label={`Plan a Trip to ${d.name} →`} />
     </>
   );
 }

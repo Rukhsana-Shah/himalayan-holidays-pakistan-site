@@ -15,5 +15,5 @@
 }
 @media (max-width:560px){
   .grid{grid-template-columns:1fr}
-  .card{min-height:220px}
+  .card{min-height:190px;padding:20px 22px}
 }

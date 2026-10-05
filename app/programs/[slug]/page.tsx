@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Cta from '@/components/Cta';
 import FactBar from '@/components/FactBar';
+import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
 import PhotoCredits from '@/components/PhotoCredits';
 import { PROGRAMS, PROGRAM_DETAILS, enquiryHref } from '@/lib/data';
@@ -110,6 +111,7 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
       </section>
 
       <Cta />
+      <MobileEnquireBar href={enquiryHref(program.name)} label={`Enquire About This ${detail.noun[0].toUpperCase() + detail.noun.slice(1)} →`} />
     </>
   );
 }
