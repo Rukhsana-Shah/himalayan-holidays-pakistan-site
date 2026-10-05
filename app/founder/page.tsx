@@ -12,6 +12,8 @@ import s from './page.module.css';
 const PAGE_URL = 'https://www.himalayanholidays.com.pk/founder';
 // …and public/founder/whatsapp-qr.* opens a WhatsApp chat with this number
 const WHATSAPP = { label: '+92 300 8509816', url: 'https://wa.me/923008509816' };
+// The profile QR is hidden until the domain serves this site; set to true to show it again
+const SHOW_PROFILE_QR = false;
 
 export const metadata: Metadata = {
   title: 'Najeeb Ahmed Khan — Founder & CEO, Chairman PATO',
@@ -58,15 +60,17 @@ export default function Founder() {
           </div>
 
           <div className={s.qrs}>
-            <aside className={`card ${s.qr}`}>
-              <Image src="/founder/founder-qr.png" alt={`QR code linking to ${PAGE_URL}`} width={984} height={984} sizes="240px" />
-              <h3>Scan to open this profile</h3>
-              <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
-              <div className={s.downloads}>
-                <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">Download PNG</a>
-                <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">Download SVG</a>
-              </div>
-            </aside>
+            {SHOW_PROFILE_QR && (
+              <aside className={`card ${s.qr}`}>
+                <Image src="/founder/founder-qr.png" alt={`QR code linking to ${PAGE_URL}`} width={984} height={984} sizes="240px" />
+                <h3>Scan to open this profile</h3>
+                <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
+                <div className={s.downloads}>
+                  <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">Download PNG</a>
+                  <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">Download SVG</a>
+                </div>
+              </aside>
+            )}
 
             <aside className={`card ${s.qr}`}>
               <Image src="/founder/whatsapp-qr.png" alt={`QR code to chat on WhatsApp with ${WHATSAPP.label}`} width={888} height={888} sizes="240px" />
