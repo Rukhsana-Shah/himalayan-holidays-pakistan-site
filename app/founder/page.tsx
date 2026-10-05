@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 import AwardSection from '@/components/AwardSection';
+import BusinessCard from '@/components/BusinessCard';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
 import PhotoCredits from '@/components/PhotoCredits';
@@ -33,32 +33,28 @@ export default function Founder() {
       />
 
       <section className="tint">
-        <div className={`container ${s.profile}`}>
-          <div className={`card ${s.card}`}>
-            <Image className={s.portrait} src="/founder/najeeb-ahmed-khan-portrait.jpg" alt="Najeeb Ahmed Khan" width={400} height={600} sizes="200px" priority />
-            <div className={s.identity}>
-              <h2>Najeeb Ahmed Khan</h2>
-              <p className={s.role}>CEO, Himalayan Holidays (Pvt) Ltd Pakistan</p>
-              <p className={s.role}>Chairman, <a href="https://www.pato.org.pk/" target="_blank" rel="noopener">Pakistan Association of Tour Operators (PATO)</a></p>
-              <span className={s.badge}>Winner of the World Responsible Tourism Award 2011</span>
-
-              <dl className={s.contact}>
-                <div><dt>Office</dt><dd><a href={`tel:${CONTACT.phone.tel}`}>{CONTACT.phone.label}</a></dd></div>
-                <div><dt>Mobile</dt><dd><a href={`tel:${CONTACT.mobile.tel}`}>{CONTACT.mobile.label}</a></dd></div>
-                <div><dt>WhatsApp</dt><dd><a href={WHATSAPP.url} target="_blank" rel="noopener">{WHATSAPP.label}</a></dd></div>
-                <div><dt>Email</dt><dd><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></dd></div>
-                <div><dt>Web</dt><dd><Link href="/">www.himalayanholidays.com.pk</Link></dd></div>
-                <div><dt>Address</dt><dd>{CONTACT.address[0]}, Islamabad</dd></div>
-              </dl>
-
-              <div className={s.actions}>
-                <a className="btn btn-gold" href="/founder/najeeb-ahmed-khan.vcf" download>Save Contact</a>
-                <a className={`btn ${s.whatsapp}`} href={WHATSAPP.url} target="_blank" rel="noopener">WhatsApp</a>
-                <a className="btn btn-teal" href={`mailto:${CONTACT.email}`}>Email Najeeb →</a>
-              </div>
-            </div>
+        <div className="container">
+          <BusinessCard />
+          <div className={s.actions}>
+            <a className="btn btn-gold" href="/founder/najeeb-ahmed-khan.vcf" download>Save Contact</a>
+            <a className={`btn ${s.whatsapp}`} href={WHATSAPP.url} target="_blank" rel="noopener">WhatsApp {WHATSAPP.label}</a>
+            <a className="btn btn-teal" href={`mailto:${CONTACT.email}`}>Email Najeeb →</a>
           </div>
+        </div>
+      </section>
 
+      <section>
+        <div className={`container ${s.about}`}>
+          <Image className={s.portrait} src="/founder/najeeb-ahmed-khan-portrait.jpg" alt="Najeeb Ahmed Khan" width={400} height={600} sizes="(max-width: 640px) 160px, 200px" />
+          <div className={s.bio}>
+            <span className="eyebrow">Profile</span>
+            <h2 className="title">From five tents and one jeep</h2>
+            <p>Najeeb Ahmed Khan founded Himalayan Holidays in 1999 with five tents and a single jeep. Under his leadership it has grown into one of Pakistan’s leading tour operators — organizing everything from trekking expeditions to remote valleys for as few as two people, to outdoor corporate events for 1,200 guests in luxury tents.</p>
+            <p>He is Chairman of the <a href="https://www.pato.org.pk/" target="_blank" rel="noopener">Pakistan Association of Tour Operators (PATO)</a>, the national body representing Pakistan’s tour operators.</p>
+            <p>Under his leadership the company has taken part in major international tourist expos, including ITB Berlin and World Travel Market London, and built alliances with expedition and safari operators in Africa and Central Asia.</p>
+            <p>In 2011 he accepted the Virgin Holidays World Responsible Tourism Award at World Travel Market, London, on behalf of Himalayan Holidays — winner of the Best in a Mountain Environment category, chosen from 1,200 entries in 51 countries.</p>
+            <PhotoCredits files={['dest-hunza-valley.jpg']} />
+          </div>
           <div className={s.qrs}>
             {SHOW_PROFILE_QR && (
               <aside className={`card ${s.qr}`}>
@@ -66,8 +62,9 @@ export default function Founder() {
                 <h3>Scan to open this profile</h3>
                 <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
                 <div className={s.downloads}>
-                  <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">Download PNG</a>
-                  <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">Download SVG</a>
+                  <span>Download</span>
+                  <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">PNG</a>
+                  <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">SVG</a>
                 </div>
               </aside>
             )}
@@ -77,23 +74,12 @@ export default function Founder() {
               <h3>Scan to chat on WhatsApp</h3>
               <p className={s.url}>{WHATSAPP.label}</p>
               <div className={s.downloads}>
-                <a href="/founder/whatsapp-qr.png" download="najeeb-ahmed-khan-whatsapp-qr.png">Download PNG</a>
-                <a href="/founder/whatsapp-qr.svg" download="najeeb-ahmed-khan-whatsapp-qr.svg">Download SVG</a>
+                <span>Download</span>
+                <a href="/founder/whatsapp-qr.png" download="najeeb-ahmed-khan-whatsapp-qr.png">PNG</a>
+                <a href="/founder/whatsapp-qr.svg" download="najeeb-ahmed-khan-whatsapp-qr.svg">SVG</a>
               </div>
             </aside>
           </div>
-        </div>
-      </section>
-
-      <section>
-        <div className={`container ${s.bio}`}>
-          <span className="eyebrow">Profile</span>
-          <h2 className="title">From five tents and one jeep</h2>
-          <p>Najeeb Ahmed Khan founded Himalayan Holidays in 1999 with five tents and a single jeep. Under his leadership it has grown into one of Pakistan’s leading tour operators — organizing everything from trekking expeditions to remote valleys for as few as two people, to outdoor corporate events for 1,200 guests in luxury tents.</p>
-          <p>He is Chairman of the <a href="https://www.pato.org.pk/" target="_blank" rel="noopener">Pakistan Association of Tour Operators (PATO)</a>, the national body representing Pakistan’s tour operators.</p>
-          <p>Under his leadership the company has taken part in major international tourist expos, including ITB Berlin and World Travel Market London, and built alliances with expedition and safari operators in Africa and Central Asia.</p>
-          <p>In 2011 he accepted the Virgin Holidays World Responsible Tourism Award at World Travel Market, London, on behalf of Himalayan Holidays — winner of the Best in a Mountain Environment category, chosen from 1,200 entries in 51 countries.</p>
-          <PhotoCredits files={['dest-hunza-valley.jpg']} />
         </div>
       </section>
 
