@@ -10,6 +10,8 @@ import s from './page.module.css';
 
 // The QR code in public/founder points here; regenerate it if this URL changes
 const PAGE_URL = 'https://www.himalayanholidays.com.pk/founder';
+// …and public/founder/whatsapp-qr.* opens a WhatsApp chat with this number
+const WHATSAPP = { label: '+92 300 8509816', url: 'https://wa.me/923008509816' };
 
 export const metadata: Metadata = {
   title: 'Najeeb Ahmed Khan — Founder & CEO, Chairman PATO',
@@ -41,6 +43,7 @@ export default function Founder() {
               <dl className={s.contact}>
                 <div><dt>Office</dt><dd><a href={`tel:${CONTACT.phone.tel}`}>{CONTACT.phone.label}</a></dd></div>
                 <div><dt>Mobile</dt><dd><a href={`tel:${CONTACT.mobile.tel}`}>{CONTACT.mobile.label}</a></dd></div>
+                <div><dt>WhatsApp</dt><dd><a href={WHATSAPP.url} target="_blank" rel="noopener">{WHATSAPP.label}</a></dd></div>
                 <div><dt>Email</dt><dd><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></dd></div>
                 <div><dt>Web</dt><dd><Link href="/">www.himalayanholidays.com.pk</Link></dd></div>
                 <div><dt>Address</dt><dd>{CONTACT.address[0]}, Islamabad</dd></div>
@@ -48,20 +51,33 @@ export default function Founder() {
 
               <div className={s.actions}>
                 <a className="btn btn-gold" href="/founder/najeeb-ahmed-khan.vcf" download>Save Contact</a>
+                <a className={`btn ${s.whatsapp}`} href={WHATSAPP.url} target="_blank" rel="noopener">WhatsApp</a>
                 <a className="btn btn-teal" href={`mailto:${CONTACT.email}`}>Email Najeeb →</a>
               </div>
             </div>
           </div>
 
-          <aside className={`card ${s.qr}`}>
-            <Image src="/founder/founder-qr.png" alt={`QR code linking to ${PAGE_URL}`} width={984} height={984} sizes="240px" />
-            <h3>Scan to open this profile</h3>
-            <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
-            <div className={s.downloads}>
-              <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">Download PNG</a>
-              <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">Download SVG</a>
-            </div>
-          </aside>
+          <div className={s.qrs}>
+            <aside className={`card ${s.qr}`}>
+              <Image src="/founder/founder-qr.png" alt={`QR code linking to ${PAGE_URL}`} width={984} height={984} sizes="240px" />
+              <h3>Scan to open this profile</h3>
+              <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
+              <div className={s.downloads}>
+                <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">Download PNG</a>
+                <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">Download SVG</a>
+              </div>
+            </aside>
+
+            <aside className={`card ${s.qr}`}>
+              <Image src="/founder/whatsapp-qr.png" alt={`QR code to chat on WhatsApp with ${WHATSAPP.label}`} width={888} height={888} sizes="240px" />
+              <h3>Scan to chat on WhatsApp</h3>
+              <p className={s.url}>{WHATSAPP.label}</p>
+              <div className={s.downloads}>
+                <a href="/founder/whatsapp-qr.png" download="najeeb-ahmed-khan-whatsapp-qr.png">Download PNG</a>
+                <a href="/founder/whatsapp-qr.svg" download="najeeb-ahmed-khan-whatsapp-qr.svg">Download SVG</a>
+              </div>
+            </aside>
+          </div>
         </div>
       </section>
 

@@ -7,7 +7,7 @@
 .badge{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:50px;background:rgba(227,163,59,.15);color:#8a5a0f;font-size:.82rem;font-weight:600}
 
 .contact{display:grid;gap:10px;margin:24px 0 28px;font-size:.95rem}
-.contact div{display:grid;grid-template-columns:72px 1fr;gap:12px}
+.contact div{display:grid;grid-template-columns:84px 1fr;gap:12px}
 .contact dt{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);padding-top:3px}
 .contact dd{color:var(--ink);overflow-wrap:anywhere}
 .contact a:hover{color:var(--teal);text-decoration:underline}
@@ -26,7 +26,7 @@
 
 @media (max-width:1000px){
   .profile{grid-template-columns:1fr}
-  .qr{max-width:360px;justify-self:center;width:100%}
+  .qrs{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 }
 @media (max-width:640px){
   .card{grid-template-columns:1fr;gap:24px}
@@ -34,3 +34,6 @@
   .contact div{grid-template-columns:1fr;gap:0}
 }
 .role a,.bio a{color:var(--teal);text-decoration:underline}
+.qrs{display:grid;gap:20px}
+.whatsapp{background:#25d366;color:#fff}
+.whatsapp:hover{background:#1ebe5b}
