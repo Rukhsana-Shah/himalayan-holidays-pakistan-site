@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import Cta from '@/components/Cta';
 import FactBar from '@/components/FactBar';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 import { PROGRAMS, PROGRAM_DETAILS, enquiryHref } from '@/lib/data';
 import s from './page.module.css';
 
@@ -61,7 +62,7 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
 
             {detail.formats && (
               <div className={s.block}>
-                <h2 className="title">Course formats</h2>
+                <h2 className="title">{detail.formatsTitle ?? 'Course formats'}</h2>
                 <div className={s.formats}>
                   {detail.formats.map(f => (
                     <div key={f.name} className={s.format}>
@@ -95,6 +96,8 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
                 {detail.closing.quote && <blockquote className="quote">“{detail.closing.quote}”</blockquote>}
               </div>
             )}
+
+            <PhotoCredits files={[detail.hero]} />
           </div>
 
           <aside className={`card ${s.aside}`}>
