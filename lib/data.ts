@@ -60,7 +60,7 @@ export type Program = {
 
 export const PROGRAMS: Program[] = [
   { name: 'K-2 Base Camp Trek', category: 'trek', slug: 'k2-base-camp', meta: '22 days · Strenuous' },
-  { name: 'Leadership Wilderness Expeditions', category: 'trek', livePage: 'LeadershipWildernessExpeditions.html' },
+  { name: 'Leadership Wilderness Expeditions', category: 'trek', slug: 'leadership-wilderness-expeditions', meta: '1 – 7 days · Schools & youth' },
   { name: 'Karakoram Highway', category: 'trek', livePage: 'KarakoramHighway.html' },
   { name: 'Circling The Nangaparbat', category: 'trek', livePage: 'CirclingNangaparbat.html' },
   { name: 'Deosai & Fairy Meadows', category: 'trek', livePage: 'deosai_fairymeadows.html' },
@@ -113,8 +113,17 @@ export type ProgramDetail = {
   hero: string;
   facts: { value: string; label: string }[];
   overviewTitle: string;
-  overview: string;
-  itinerary: { day: string; title: string; text: string }[];
+  overview: string[];
+  /** Extra prose sections after the overview */
+  sections?: { title: string; text: string[] }[];
+  /** Course formats, shown as cards */
+  formats?: { name: string; length: string; text: string[] }[];
+  itinerary?: { day: string; title: string; text: string }[];
+  /** Closing section, e.g. safety, with an optional pull quote */
+  closing?: { title: string; text: string[]; quote?: string };
+  /** What the program is called in the sidebar — "trek", "program"… */
+  noun: string;
+  servicesTitle: string;
   services: string[];
 };
 
@@ -130,7 +139,7 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
       { value: 'May – September', label: 'Best season' },
     ],
     overviewTitle: 'The Baltoro to Concordia',
-    overview: 'This expedition crosses the Karakoram to K-2 Base Camp, traversing more than 55 km of the Baltoro glacier. Along the way the trail passes some of the most dramatic mountain scenery on earth — Trango Tower, Gasherbrum IV, Broad Peak — before reaching Concordia, where four of the world’s fourteen 8,000 m peaks come into view.',
+    overview: ['This expedition crosses the Karakoram to K-2 Base Camp, traversing more than 55 km of the Baltoro glacier. Along the way the trail passes some of the most dramatic mountain scenery on earth — Trango Tower, Gasherbrum IV, Broad Peak — before reaching Concordia, where four of the world’s fourteen 8,000 m peaks come into view.'],
     itinerary: [
       { day: 'Days 1 – 2', title: 'Islamabad & flight to Skardu', text: 'Arrive in Islamabad, rest and acclimatize, then take the spectacular flight along the Indus to Skardu.' },
       { day: 'Days 3 – 4', title: 'Jeep to Askoli, trek to Korofon', text: 'Four-wheel-drive jeep to Askoli, the last village, followed by the first day of trekking to Korofon.' },
@@ -142,6 +151,8 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
       { day: 'Days 19 – 21', title: 'Skardu & Islamabad', text: 'Jeep back to Skardu, fly to Islamabad and enjoy a day at leisure.' },
       { day: 'Day 22', title: 'Departure', text: 'Transfer to the airport for your onward flight.' },
     ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
     services: [
       'Meet & assist at Islamabad airport',
       'Hotel bookings in Islamabad & Skardu',
@@ -150,6 +161,69 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
       'Local guides, porters & camp crew',
       'Tents, kitchen & camping equipment',
       'Emergency evacuation arrangements',
+    ],
+  },
+  'leadership-wilderness-expeditions': {
+    eyebrow: 'Outdoor Education',
+    intro: 'Day programs and five- to seven-day expeditions that take students into the mountains to build confidence, teamwork and leadership.',
+    hero: 'hh-040.jpg',
+    facts: [
+      { value: '1 – 7 days', label: 'Duration' },
+      { value: 'Schools & youth', label: 'For' },
+      { value: 'Kaghan · Sharda · Fairy Meadows', label: 'Where' },
+      { value: 'Spring & autumn', label: 'Season' },
+    ],
+    overviewTitle: 'A challenge for body, mind and spirit',
+    overview: [
+      'Our staff are dedicated to making each course as educational and successful as it can be. You do not have to be an athlete or highly trained to join — but you do have to be physically capable, active, and motivated to meet a physical and mental challenge.',
+      'Our courses are demanding. It takes strength and fitness to paddle a boat for six or eight hours a day, carry a 20 kg pack for 8 km, climb a steep trail, scale a rock wall, or work your way over a rocky ridge and down into a deep valley — and that is exactly what you will be doing. If you are not already on a regular fitness program, now is the time to start. Every hour you put in will pay off in enjoyment, comfort and fun as your course progresses.',
+    ],
+    sections: [
+      {
+        title: 'What to expect',
+        text: [
+          'Try to avoid precise expectations about how you will perform. There are many kinds of strength, and strong muscles are only one of the things you will need. Others are a strong heart, a strong mind and a willing spirit. Bring them all.',
+          'Count on being challenged in many ways — and be assured that your group will be made up of people very much like yourself. Each member brings something special, has accepted a personal challenge, and is setting out on a unique adventure.',
+          'Self-confidence and self-discovery are not enough on their own as preparation for adult life. They need to be tempered with compassion and tolerance, a sense of humanity and concern for others — which is why every course places great emphasis on service to others.',
+        ],
+      },
+    ],
+    formats: [
+      {
+        name: 'Insight Day Programs',
+        length: '1 day',
+        text: [
+          'Participants spend the day on problem-solving exercises, challenging themselves and each other on high ropes or a 12-metre climbing wall. As they tackle their fears they build self-confidence and a sense of trust and teamwork.',
+          'Teams from schools work together to bring what they have learned back to their school community, through follow-up sessions, continued contact and community projects.',
+        ],
+      },
+      {
+        name: 'Peer Leadership Wilderness Expeditions',
+        length: '5 or 7 days',
+        text: [
+          'Backpacking in the Kaghan Valley or Sharda, rafting on the Kunhar river, or trekking at Fairy Meadows. Offered to middle and high schools in the spring and autumn terms, these expeditions engage students with their peers in challenging environments to develop leadership and personal skills for everyday life at home and school.',
+          'One or two educators from each participating school accompany their students on the course.',
+        ],
+      },
+    ],
+    closing: {
+      title: 'Safety',
+      text: [
+        'Our commitment to delivering high-quality programs is equal to our commitment to safety. Instructors are trained in the outdoor activities and environments encountered on our courses, and most are certified as Wilderness First Responders, Emergency Medical Technicians or equivalent. Programs are reviewed by outdoor professionals to keep standards and practices current.',
+        'Risk is a platform for meaningful growth, physical fitness and leadership. To venture forth, seek adventure and try your best — even when you are not certain you will succeed — is the heart of the experience.',
+      ],
+      quote: 'The influence of the ideas these students take home goes far and deep into their lives — and, through them, to others.',
+    },
+    noun: 'program',
+    servicesTitle: 'Every course includes',
+    services: [
+      'Leave No Trace principles',
+      'Camping & equipment set-up',
+      'Safety standards and briefings',
+      'Navigation with map & compass',
+      'Journaling & personal reflection',
+      'Trained, first-aid certified instructors',
+      'Follow-up sessions back at school',
     ],
   },
 };

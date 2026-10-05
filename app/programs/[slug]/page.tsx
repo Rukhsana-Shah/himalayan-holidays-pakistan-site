@@ -50,23 +50,57 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
           <div>
             <span className="eyebrow">Overview</span>
             <h2 className="title">{detail.overviewTitle}</h2>
-            <p>{detail.overview}</p>
+            <div className={s.prose}>{detail.overview.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
 
-            <h2 className="title" style={{ marginTop: 56 }}>Day-by-day itinerary</h2>
-            <ol className={s.itin}>
-              {detail.itinerary.map(d => (
-                <li key={d.day}>
-                  <span className={s.day}>{d.day}</span>
-                  <div><h3>{d.title}</h3><p>{d.text}</p></div>
-                </li>
-              ))}
-            </ol>
+            {detail.sections?.map(sec => (
+              <div key={sec.title} className={s.block}>
+                <h2 className="title">{sec.title}</h2>
+                <div className={s.prose}>{sec.text.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
+              </div>
+            ))}
+
+            {detail.formats && (
+              <div className={s.block}>
+                <h2 className="title">Course formats</h2>
+                <div className={s.formats}>
+                  {detail.formats.map(f => (
+                    <div key={f.name} className={s.format}>
+                      <span className={s.day}>{f.length}</span>
+                      <h3>{f.name}</h3>
+                      {f.text.map(p => <p key={p.slice(0, 40)}>{p}</p>)}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {detail.itinerary && (
+              <div className={s.block}>
+                <h2 className="title">Day-by-day itinerary</h2>
+                <ol className={s.itin}>
+                  {detail.itinerary.map(d => (
+                    <li key={d.day}>
+                      <span className={s.day}>{d.day}</span>
+                      <div><h3>{d.title}</h3><p>{d.text}</p></div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            {detail.closing && (
+              <div className={s.block}>
+                <h2 className="title">{detail.closing.title}</h2>
+                <div className={s.prose}>{detail.closing.text.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
+                {detail.closing.quote && <blockquote className="quote">“{detail.closing.quote}”</blockquote>}
+              </div>
+            )}
           </div>
 
           <aside className={`card ${s.aside}`}>
-            <h3>Services on this trek</h3>
+            <h3>{detail.servicesTitle}</h3>
             <ul className="dash-list">{detail.services.map(x => <li key={x}>{x}</li>)}</ul>
-            <Link className="btn btn-gold" href={enquiryHref(program.name)}>Enquire About This Trek →</Link>
+            <Link className="btn btn-gold" href={enquiryHref(program.name)}>Enquire About This {detail.noun[0].toUpperCase() + detail.noun.slice(1)} →</Link>
             <p className={s.note}>Prices depend on group size and dates — contact us for a quote.</p>
           </aside>
         </div>

@@ -8,6 +8,7 @@ const legacyPages: Record<string, string> = {
   'whyus.html': '/why-us',
   'programs.html': '/programs',
   'k2_base_camp.html': '/programs/k2-base-camp',
+  'LeadershipWildernessExpeditions.html': '/programs/leadership-wilderness-expeditions',
   'services.html': '/services',
   'about_pakistan.html': '/about-pakistan',
   'company_profile.html': '/company-profile',
