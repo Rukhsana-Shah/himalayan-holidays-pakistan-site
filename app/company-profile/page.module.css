@@ -5,3 +5,23 @@
 @media (max-width:900px){
   .scope{grid-template-columns:1fr}
 }
+
+.award p{color:#b9ccd2}
+.award p+p{margin-top:14px}
+.awardGrid{display:grid;grid-template-columns:minmax(0,500px) 1fr auto;gap:48px;align-items:center}
+.photo img{width:100%;height:auto;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.photo figcaption{margin-top:12px;font-size:.85rem;color:#8fa9b1}
+.award .winner{font-size:1.05rem;color:#fff;margin-bottom:16px}
+.winner b{color:var(--saffron)}
+.awardFacts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:24px;font-size:.88rem;color:#8fa9b1}
+.awardFacts b{display:block;font-family:var(--font-serif),serif;font-size:1.6rem;color:#fff;line-height:1.2}
+.tag{width:146px;height:auto;align-self:start;transform:rotate(4deg);filter:drop-shadow(0 12px 24px rgba(0,0,0,.35))}
+
+@media (max-width:1100px){
+  .awardGrid{grid-template-columns:1fr auto}
+  .photo{grid-column:1 / -1;max-width:560px}
+}
+@media (max-width:560px){
+  .awardGrid{grid-template-columns:1fr;gap:32px}
+  .tag{justify-self:center;width:120px}
+}
