@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import { PROGRAMS, PROGRAM_CATEGORIES, programHref, type ProgramCategory } from '@/lib/data';
+import { PROGRAMS, PROGRAM_CATEGORIES, img, programHref, type ProgramCategory } from '@/lib/data';
 import s from './ProgramExplorer.module.css';
 
 type Filter = 'all' | ProgramCategory;
@@ -32,9 +32,10 @@ export default function ProgramExplorer() {
               <span className={s.more}>{cta} →</span>
             </>
           );
+          const style = { '--bg': `url('${img(p.image)}')` } as React.CSSProperties;
           return external
-            ? <a key={p.name} className={s.card} href={href} target="_blank" rel="noopener">{body}</a>
-            : <Link key={p.name} className={s.card} href={href}>{body}</Link>;
+            ? <a key={p.name} className={s.card} style={style} href={href} target="_blank" rel="noopener">{body}</a>
+            : <Link key={p.name} className={s.card} style={style} href={href}>{body}</Link>;
         })}
       </div>
     </>

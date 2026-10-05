@@ -129,3 +129,7 @@ footer .logo{color:#fff;margin-bottom:16px}
   .card{padding:26px}
   .footer-grid{grid-template-columns:1fr}
 }
+
+/* Photo attribution */
+.photo-credits{margin-top:40px;font-size:.75rem;line-height:1.6;opacity:.75}
+.photo-credits a{text-decoration:underline}

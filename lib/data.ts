@@ -51,6 +51,8 @@ export const PROGRAM_CATEGORIES: Record<ProgramCategory, string> = {
 export type Program = {
   name: string;
   category: ProgramCategory;
+  /** Card background photo, in public/images/himalayan */
+  image: string;
   /** Local detail page under /programs/[slug] (see PROGRAM_DETAILS) */
   slug?: string;
   /** Page on the live site, until a local detail page exists */
@@ -59,43 +61,43 @@ export type Program = {
 };
 
 export const PROGRAMS: Program[] = [
-  { name: 'K-2 Base Camp Trek', category: 'trek', slug: 'k2-base-camp', meta: '22 days · Strenuous' },
-  { name: 'Leadership Wilderness Expeditions', category: 'trek', slug: 'leadership-wilderness-expeditions', meta: '1 – 7 days · Schools & youth' },
-  { name: 'Karakoram Highway', category: 'trek', livePage: 'KarakoramHighway.html' },
-  { name: 'Circling The Nangaparbat', category: 'trek', livePage: 'CirclingNangaparbat.html' },
-  { name: 'Deosai & Fairy Meadows', category: 'trek', livePage: 'deosai_fairymeadows.html' },
-  { name: 'Thale La & Mashabrum Trek', category: 'trek', livePage: 'ThaleLahAndMashabrumTrek.html' },
-  { name: 'Rakaposhi Hunza Base Camp', category: 'trek', livePage: 'RakaposhiHunzaBaseCamp.html' },
-  { name: 'Upper Hunza Trek', category: 'trek', livePage: 'UpperHunzaTrek.html' },
-  { name: 'Shimshal, Chapchingol Pass Trek & Sonia Peak', category: 'trek', livePage: 'ShimshalChapchingolPassTrekAndSoniaPeak.html' },
-  { name: 'Nanga Parbat Rupal Face Trek', category: 'trek', livePage: 'NangaParbatRupalFaceTrek.html' },
-  { name: 'The Ancient Wakhan Corridor', category: 'trek', livePage: 'ancient_wakhan_corridor.html' },
-  { name: 'Pony Trek on the Gujar Trails', category: 'trek', livePage: 'ponytrek_gujar_trail.html' },
+  { name: 'K-2 Base Camp Trek', image: 'prog-k2.jpg', category: 'trek', slug: 'k2-base-camp', meta: '22 days · Strenuous' },
+  { name: 'Leadership Wilderness Expeditions', image: 'hh-040.jpg', category: 'trek', slug: 'leadership-wilderness-expeditions', meta: '1 – 7 days · Schools & youth' },
+  { name: 'Karakoram Highway', image: 'dest-karakoram-highway.jpg', category: 'trek', livePage: 'KarakoramHighway.html' },
+  { name: 'Circling The Nangaparbat', image: 'prog-nanga.jpg', category: 'trek', livePage: 'CirclingNangaparbat.html' },
+  { name: 'Deosai & Fairy Meadows', image: 'prog-fairy.jpg', category: 'trek', livePage: 'deosai_fairymeadows.html' },
+  { name: 'Thale La & Mashabrum Trek', image: 'prog-masherbrum.jpg', category: 'trek', livePage: 'ThaleLahAndMashabrumTrek.html' },
+  { name: 'Rakaposhi Hunza Base Camp', image: 'prog-rakaposhi.jpg', category: 'trek', livePage: 'RakaposhiHunzaBaseCamp.html' },
+  { name: 'Upper Hunza Trek', image: 'prog-upperhunza.jpg', category: 'trek', livePage: 'UpperHunzaTrek.html' },
+  { name: 'Shimshal, Chapchingol Pass Trek & Sonia Peak', image: 'prog-shimshal.jpg', category: 'trek', livePage: 'ShimshalChapchingolPassTrekAndSoniaPeak.html' },
+  { name: 'Nanga Parbat Rupal Face Trek', image: 'prog-rupal.jpg', category: 'trek', livePage: 'NangaParbatRupalFaceTrek.html' },
+  { name: 'The Ancient Wakhan Corridor', image: 'prog-wakhan.jpg', category: 'trek', livePage: 'ancient_wakhan_corridor.html' },
+  { name: 'Pony Trek on the Gujar Trails', image: 'prog-gujar.jpg', category: 'trek', livePage: 'ponytrek_gujar_trail.html' },
 
-  { name: 'Children Outdoor Education', category: 'family', livePage: 'ChildrenOutdoorEducation.html' },
-  { name: 'Bushfire Awareness', category: 'family', livePage: 'BushfireAwareness.html' },
-  { name: 'School Holidays', category: 'family', livePage: 'SchoolHolidays.html' },
-  { name: 'Soon and Sakesar', category: 'family', livePage: 'SoonAndSakesar.html' },
-  { name: 'White Water Rafting', category: 'family', livePage: 'WhiteWaterRafting.html' },
-  { name: 'Day Trip to Khewra Salt Mines', category: 'family', livePage: 'KhewraSaltMines.html' },
-  { name: 'Cholistan Desert Camel Safari', category: 'family', livePage: 'CholistanDesertCamelSafari.html' },
-  { name: 'Indus River Boat Safari', category: 'family', livePage: 'IndusRiverBoatSafari.html' },
-  { name: 'Environmental Education', category: 'family', livePage: 'EnvironmentalEducation.html' },
-  { name: 'Gilgit Baltistan Naran Tour', category: 'family', livePage: 'GilgitBaltistanNaranTour.html' },
-  { name: 'Kaghan-Naran Valley One Week Tour', category: 'family', livePage: 'KaghanNaranValleyOneWeekTour.html' },
+  { name: 'Children Outdoor Education', image: 'hh-004.jpg', category: 'family', livePage: 'ChildrenOutdoorEducation.html' },
+  { name: 'Bushfire Awareness', image: 'hh-022.jpg', category: 'family', livePage: 'BushfireAwareness.html' },
+  { name: 'School Holidays', image: 'hh-007.jpg', category: 'family', livePage: 'SchoolHolidays.html' },
+  { name: 'Soon and Sakesar', image: 'prog-soon.jpg', category: 'family', livePage: 'SoonAndSakesar.html' },
+  { name: 'White Water Rafting', image: 'prog-rafting.jpg', category: 'family', livePage: 'WhiteWaterRafting.html' },
+  { name: 'Day Trip to Khewra Salt Mines', image: 'prog-khewra.jpg', category: 'family', livePage: 'KhewraSaltMines.html' },
+  { name: 'Cholistan Desert Camel Safari', image: 'dest-cholistan.jpg', category: 'family', livePage: 'CholistanDesertCamelSafari.html' },
+  { name: 'Indus River Boat Safari', image: 'prog-indus.jpg', category: 'family', livePage: 'IndusRiverBoatSafari.html' },
+  { name: 'Environmental Education', image: 'hh-005.jpg', category: 'family', livePage: 'EnvironmentalEducation.html' },
+  { name: 'Gilgit Baltistan Naran Tour', image: 'dest-gilgit-valley.jpg', category: 'family', livePage: 'GilgitBaltistanNaranTour.html' },
+  { name: 'Kaghan-Naran Valley One Week Tour', image: 'dest-kaghan-valley.jpg', category: 'family', livePage: 'KaghanNaranValleyOneWeekTour.html' },
 
-  { name: 'Indus Harappa Civilization', category: 'special', livePage: 'Indus_Harrapa_Civilization.html' },
-  { name: 'Bhir Mound Taxila', category: 'special', livePage: 'Bhir_Mound_Taxila.html' },
-  { name: 'Snow Leopard Photo Safari', category: 'special', livePage: 'snowleopardphotosafari.html' },
-  { name: 'Endangered Species', category: 'special', livePage: 'EndangeredSpecies.html' },
-  { name: 'Wildlife Photo Hunting', category: 'special', livePage: 'WildlifePhotoHunting.html' },
-  { name: 'Mountain Biking', category: 'special' },
-  { name: 'Bird Watching', category: 'special' },
-  { name: 'Winter Ski Tours', category: 'special' },
+  { name: 'Indus Harappa Civilization', image: 'prog-harappa.jpg', category: 'special', livePage: 'Indus_Harrapa_Civilization.html' },
+  { name: 'Bhir Mound Taxila', image: 'prog-bhir.jpg', category: 'special', livePage: 'Bhir_Mound_Taxila.html' },
+  { name: 'Snow Leopard Photo Safari', image: 'prog-leopard.jpg', category: 'special', livePage: 'snowleopardphotosafari.html' },
+  { name: 'Endangered Species', image: 'prog-markhor.jpg', category: 'special', livePage: 'EndangeredSpecies.html' },
+  { name: 'Wildlife Photo Hunting', image: 'prog-bear.jpg', category: 'special', livePage: 'WildlifePhotoHunting.html' },
+  { name: 'Mountain Biking', image: 'prog-mtb.jpg', category: 'special' },
+  { name: 'Bird Watching', image: 'prog-birds.jpg', category: 'special' },
+  { name: 'Winter Ski Tours', image: 'prog-ski.jpg', category: 'special' },
 
-  { name: 'Trip Organization', category: 'logistics', livePage: 'trip.html' },
-  { name: 'Corporate VIP Airport Meet & Greet — Islamabad', category: 'logistics', livePage: 'CorporateVIPAirportService.html' },
-  { name: 'Logistical Services for Expeditions', category: 'logistics', livePage: 'LogisticalServicesforExpeditions.html' },
+  { name: 'Trip Organization', image: 'hh-003.jpg', category: 'logistics', livePage: 'trip.html' },
+  { name: 'Corporate VIP Airport Meet & Greet — Islamabad', image: 'prog-airport.jpg', category: 'logistics', livePage: 'CorporateVIPAirportService.html' },
+  { name: 'Logistical Services for Expeditions', image: 'prog-baltoro.jpg', category: 'logistics', livePage: 'LogisticalServicesforExpeditions.html' },
 ];
 
 export const enquiryHref = (program: string) => `/contact?program=${encodeURIComponent(program)}`;

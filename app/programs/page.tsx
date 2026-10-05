@@ -3,8 +3,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 import ProgramExplorer from '@/components/ProgramExplorer';
-import { IMG_H, IMG_W, PROGRAM_DETAILS, img } from '@/lib/data';
+import { PROGRAMS, PROGRAM_DETAILS, img } from '@/lib/data';
 import s from './page.module.css';
 
 export const metadata: Metadata = {
@@ -28,7 +29,7 @@ export default function Programs() {
       <section className="tint">
         <div className="container">
           <article className={s.featured}>
-            <Image src={img('hh-007.jpg')} alt="Trekking tents pitched at a mountain camp" width={IMG_W} height={IMG_H} sizes="(max-width: 900px) 100vw, 55vw" priority />
+            <Image src={img('prog-k2.jpg')} alt="K2, the world’s second-highest mountain" width={1280} height={960} sizes="(max-width: 900px) 100vw, 55vw" priority />
             <div className={s.featuredBody}>
               <span className="eyebrow">Featured Expedition</span>
               <h2>K-2 Base Camp Trek</h2>
@@ -41,6 +42,7 @@ export default function Programs() {
           </article>
 
           <ProgramExplorer />
+          <PhotoCredits files={PROGRAMS.map(p => p.image)} />
         </div>
       </section>
 
