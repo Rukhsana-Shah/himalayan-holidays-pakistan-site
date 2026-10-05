@@ -40,7 +40,7 @@ export default function Destinations() {
             </div>
             <div className={s.grid}>
               {destinationsIn(r.key).map(d => (
-                <Link key={d.slug} href={`/destinations/${d.slug}`} className={s.card}>
+                <Link key={d.slug} href={`/destinations/${d.slug}`} className={s.card} style={{ '--bg': `url('${img(d.image ?? r.image)}')` } as React.CSSProperties}>
                   <h3>{d.name}</h3>
                   <p>{d.summary}</p>
                   <span className={s.more}>Explore →</span>

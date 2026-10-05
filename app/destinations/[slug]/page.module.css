@@ -54,3 +54,6 @@
   .pager > div{grid-template-columns:1fr 1fr}
   .pager .all{grid-column:1 / -1;grid-row:2;justify-self:center}
 }
+
+.credit{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:.8rem;opacity:.85}
+.credit a{text-decoration:underline}

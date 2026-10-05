@@ -83,6 +83,12 @@ export default async function DestinationPage({ params }: { params: Promise<Para
                 </dl>
               </>
             )}
+
+            {d.photo && (
+              <p className={s.credit}>
+                Header photo: {d.photo.caption} — <a href={d.photo.source} target="_blank" rel="noopener">{d.photo.author}</a>, {d.photo.license}, via Wikimedia Commons
+              </p>
+            )}
           </article>
 
           <aside className={s.aside}>

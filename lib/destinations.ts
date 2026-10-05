@@ -14,6 +14,8 @@ export type Destination = {
   summary: string;
   /** Optional photo; falls back to the region's image */
   image?: string;
+  /** Credit for `image` (Wikimedia Commons photos need attribution) */
+  photo?: { caption: string; author: string; license: string; source: string };
   facts?: { label: string; value: string }[];
   intro: string[];
   /** Places to see; `text` may be omitted for name-only listings */
@@ -28,6 +30,8 @@ export const DESTINATIONS: Destination[] = [
   /* ------------------------------------------------------------ Northern Areas */
   {
     slug: 'skardu-valley', region: 'northern', name: 'Skardu Valley', legacyPage: 'northern_skarduvalley.html',
+    image: 'dest-skardu-valley.jpg',
+    photo: { caption: 'Skardu and the Indus in autumn', author: 'Vasiq Eqbal', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:An_autumnal_view_of_Skardu%27s_skyline.jpg' },
     summary: 'Capital of Baltistan — “Little Tibet” — set against the great peaks of the Karakoram.',
     facts: [
       { label: 'Altitude', value: '2,438 m' },
@@ -56,6 +60,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'gilgit-valley', region: 'northern', name: 'Gilgit Valley', legacyPage: 'northern_gilgitvalley.html',
+    image: 'dest-gilgit-valley.jpg',
+    photo: { caption: 'The Gilgit river and Gilgit city', author: 'Ahmed Zohair', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:River_Gilgit_and_the_Gilgit_City.jpg' },
     summary: 'A town of spectacular scenery, trout streams and free-style polo at the heart of the Northern Areas.',
     facts: [
       { label: 'Altitude', value: '1,454 m' },
@@ -85,6 +91,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'hunza-valley', region: 'northern', name: 'Hunza Valley', legacyPage: 'northern_hunzavalley.html',
+    image: 'dest-hunza-valley.jpg',
+    photo: { caption: 'The Hunza valley', author: 'FaizanAhmad', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Hunza_Valley_HDR.jpg' },
     summary: 'Poplar-lined fields and fairy-tale forts beneath the snows of Rakaposhi.',
     facts: [
       { label: 'Altitude', value: '2,438 m' },
@@ -108,6 +116,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'karakoram-highway', region: 'northern', name: 'Karakoram Highway', legacyPage: 'northern_karakorumh.html',
+    image: 'dest-karakoram-highway.jpg',
+    photo: { caption: 'The Karakoram Highway', author: 'Saadzafar91', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:The_beautiful_Karakoram_Highway.jpg' },
     summary: 'The “Eighth Wonder of the World” — 805 km from the plains to the Chinese frontier.',
     facts: [
       { label: 'Length', value: '805 km' },
@@ -125,6 +135,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'indus-karakoram-highway', region: 'northern', name: 'Indus & Karakoram Highway', legacyPage: 'northern_IndusKarakorumHighway.html',
+    image: 'dest-indus-karakoram-highway.jpg',
+    photo: { caption: 'The Indus near Chilas', author: 'Ahmedomair', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Indus_River_near_Chilas_in_Gilgit-Baltistan.jpg' },
     summary: 'Along the great river that gave the subcontinent its name — and much of its history.',
     intro: [
       'It roared and spread itself, but it never hurt! If time were called upon to tell a story, it would perhaps choose the banks of the river Indus to do so. Here the history of the subcontinent can be traced, both chronologically and historically.',
@@ -139,6 +151,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'kaghan-valley', region: 'northern', name: 'Kaghan Valley', legacyPage: 'northern_kaghanvalley.html',
+    image: 'dest-kaghan-valley.jpg',
+    photo: { caption: 'Lulusar Lake, near Naran', author: 'irfan muhammad', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Lulusar_Lake,_Naran,_KPK,_Pakistan.JPG' },
     summary: 'A pristine Himalayan hideaway of lakes, waterfalls and glaciers, rising to the Babusar Pass.',
     facts: [
       { label: 'Length', value: '155 km' },
@@ -166,6 +180,8 @@ export const DESTINATIONS: Destination[] = [
   /* ---------------------------------------------------------------------- NWFP */
   {
     slug: 'peshawar', region: 'nwfp', name: 'Peshawar', legacyPage: 'nwfp_peshawar.html',
+    image: 'dest-peshawar.jpg',
+    photo: { caption: 'Old houses in Qissa Khwani Bazaar', author: 'franek2', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio_-_franek2.jpg' },
     summary: 'The “city of flowers” — a frontier town on the crossroads of history.',
     intro: [
       'Peshawar takes its name from the Sanskrit “Pushpapura”, meaning the city of flowers — its flowers were mentioned even in the memoirs of the Mughal Emperor Babur.',
@@ -188,6 +204,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'khyber-pass', region: 'nwfp', name: 'Khyber Pass', legacyPage: 'nwfp_khyberpass.html',
+    image: 'dest-khyber-pass.jpg',
+    photo: { caption: 'Bab-e-Khyber, gateway to the Khyber Pass', author: 'Muhammad Imran Saeed', license: 'CC BY 2.5', source: 'https://commons.wikimedia.org/wiki/File:Bab-e-Khyber.jpg' },
     summary: 'The legendary gateway through the Sulaiman Hills to Afghanistan.',
     facts: [
       { label: 'Starts', value: 'Jamrud Fort, 18 km from Peshawar' },
@@ -210,6 +228,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'swat-valley', region: 'nwfp', name: 'Swat Valley', legacyPage: 'nwfp_swatvalley.html',
+    image: 'dest-swat-valley.jpg',
+    photo: { caption: 'Kalam, Swat in winter', author: 'M. Hamza Shahab', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:9_Kalam_Valley,_Swat.jpg' },
     summary: 'The ancient “garden” — rushing rivers, orchards and the cradle of Gandhara Buddhism.',
     facts: [
       { label: 'Area', value: '10,360 sq km' },
@@ -227,6 +247,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'chitral-kalash', region: 'nwfp', name: 'Chitral – Kafir Kalash', legacyPage: 'nwfp_chitral_kafir.html',
+    image: 'dest-chitral-kalash.jpg',
+    photo: { caption: 'The Kalash valleys', author: 'Akhtar Hassan', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Kalasha_Valleys_Pakistan.jpg' },
     summary: 'Beneath Tirich Mir, the valleys of the Kalash people and their ancient traditions.',
     facts: [
       { label: 'Tirich Mir', value: '7,705 m' },
@@ -251,6 +273,8 @@ export const DESTINATIONS: Destination[] = [
   /* -------------------------------------------------------------------- Punjab */
   {
     slug: 'lahore', region: 'punjab', name: 'Lahore', legacyPage: 'punjab_lahore.html',
+    image: 'dest-lahore.jpg',
+    photo: { caption: 'Badshahi Mosque', author: 'Fassifarooq', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_Lahore,_Pakistan_1.jpg' },
     summary: 'The Mughal “show-window” of Pakistan and its cultural heart.',
     facts: [
       { label: 'Age', value: '≈ 2,000 years' },
@@ -281,6 +305,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'multan', region: 'punjab', name: 'Multan', legacyPage: 'punjab_multan.html',
+    image: 'dest-multan.jpg',
+    photo: { caption: 'Tomb of Shah Rukn-e-Alam', author: 'Junaidali88z', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Shah_Rukn-e-Alam_Tomb.jpg' },
     summary: 'The city of saints — shrines, blue tile work and 2,500 years of history.',
     intro: [
       'A famous Persian couplet speaks of Multan’s four “gifts” — dust, heat, beggars and graveyards. That has changed: the city and its district have been transformed into a green, fertile and increasingly industrial area, with its own charm, culture and crafts.',
@@ -301,6 +327,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'bahawalpur', region: 'punjab', name: 'Bahawalpur', legacyPage: 'punjab_bahawalpur.html',
+    image: 'dest-bahawalpur.jpg',
+    photo: { caption: 'Noor Mahal', author: 'Noman Ilahi', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Noor_Mahal,_Bahwalpur.jpg' },
     summary: 'The former princely state of the Abbasi Nawabs, on the edge of the Cholistan desert.',
     facts: [
       { label: 'Abbasi rule', value: '1748 – 1954' },
@@ -324,6 +352,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'cholistan', region: 'punjab', name: 'Cholistan', legacyPage: 'punjab_cholistan.html',
+    image: 'dest-cholistan.jpg',
+    photo: { caption: 'Derawar Fort', author: 'Fassifarooq', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Derawar_Fort,_Bahawalpur_I.jpg' },
     summary: 'The “Rohi” — a vast desert of dunes and forts, best explored by camel.',
     facts: [
       { label: 'Area', value: '16,000 sq km' },
@@ -339,6 +369,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'sialkot', region: 'punjab', name: 'Sialkot', legacyPage: 'punjab_sialkot.html',
+    image: 'dest-sialkot.jpg',
+    photo: { caption: 'The clock tower', author: 'PakGuru99', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Clock_Tower,_Sialkot_21.jpg' },
     summary: 'The city known worldwide for sports goods and surgical instruments.',
     facts: [{ label: 'From Lahore', value: '130 km north-east' }],
     intro: [
@@ -347,6 +379,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'faisalabad', region: 'punjab', name: 'Faisalabad', legacyPage: 'punjab_faisalabad.html',
+    image: 'dest-faisalabad.jpg',
+    photo: { caption: 'The clock tower at night', author: 'Usman Nadeem', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Clock_Tower_Faisalabad_by_Usman_Nadeem.jpg' },
     summary: 'The “Manchester of Pakistan”, center of the textile industry.',
     facts: [{ label: 'From Lahore', value: '140 km west' }],
     intro: [
@@ -355,6 +389,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'gujranwala', region: 'punjab', name: 'Gujranwala', legacyPage: 'punjab_gujranwala.html',
+    image: 'dest-gujranwala.jpg',
+    photo: { caption: 'The Baradari, Sheranwala Bagh', author: 'Noorrathore', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Baradari_-_Sheranwala_Bagh,_Gujranwala.jpg' },
     summary: 'An industrial city on the historic Grand Trunk Road.',
     facts: [{ label: 'From Lahore', value: '65 km north' }],
     intro: [
@@ -363,6 +399,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'chiniot', region: 'punjab', name: 'Chiniot', legacyPage: 'punjab_chiniot.html',
+    image: 'dest-chiniot.jpg',
+    photo: { caption: 'Inside the Shahi Masjid', author: 'Murtaza Syed', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Chiniot%E2%80%99s_Shahi_Masjid_(Badshahi_Mosque).jpg' },
     summary: 'Famous for its master woodcarvers and furniture makers.',
     facts: [{ label: 'From Lahore', value: '160 km west' }],
     intro: [
@@ -373,6 +411,8 @@ export const DESTINATIONS: Destination[] = [
   /* --------------------------------------------------------------------- Sindh */
   {
     slug: 'karachi', region: 'sindh', name: 'Karachi', legacyPage: 'sindh_karachi.html',
+    image: 'dest-karachi.jpg',
+    photo: { caption: 'Mazar-e-Quaid', author: 'MunawarAhmed7', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Mausoleum_of_the_Quaid-e-Azam_Muhammad_Ali_Jinnah_medium_View.JPG' },
     summary: 'Pakistan’s largest city and port — beaches, bazaars and a colorful mix of old and new.',
     intro: [
       'Karachi, the largest city in Pakistan, presents an interesting and colorful combination of the old and new. The narrow, twisting lanes of the old city throb with life alongside wide roads and elegant modern buildings, and talented artisans still produce handicrafts of exquisite beauty.',
@@ -394,6 +434,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'hyderabad', region: 'sindh', name: 'Hyderabad', legacyPage: 'sindh_hyderabad.html',
+    image: 'dest-hyderabad.jpg',
+    photo: { caption: 'Hyderabad Fort (Pacco Qillo)', author: 'MUrad Ali Shah Bukerai', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Hyderabad_Fort_(Pacco_Qillo)_02.JPG' },
     summary: 'Former capital of Sindh and one of the oldest cities of the subcontinent.',
     intro: [
       'Hyderabad, once the capital of Sindh, is one of the oldest cities of the subcontinent. Its history dates back to pre-Islamic times, when the nearby hilly tract of Ganjo Takar was a place of worship.',
@@ -411,6 +453,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'moenjodaro', region: 'sindh', name: 'Moenjodaro', legacyPage: 'sindh_moenjodaro.html',
+    image: 'dest-moenjodaro.jpg',
+    photo: { caption: 'The stupa mound', author: 'Saqib Qayyum', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG' },
     summary: 'The “Mound of the Dead” — one of the world’s earliest and greatest cities.',
     facts: [
       { label: 'Flourished', value: 'c. 3rd – 2nd millennium B.C.' },
@@ -431,6 +475,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'sukkur', region: 'sindh', name: 'Sukkur', legacyPage: 'sindh_sukkur.html',
+    image: 'dest-sukkur.jpg',
+    photo: { caption: 'Sukkur along the Indus', author: 'Nomi887', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Sukkur_Skyline_along_the_shores_of_the_River_Indus.jpg' },
     summary: 'The river port of upper Sindh, twinned with Rohri across the Indus.',
     intro: [
       'Sukkur is the most important town in upper Sindh. More than 2,000 years ago the town stood at Aror, 9 km east of the present site, but it moved in 962 A.D. when an earthquake diverted the Indus into its present channel.',
@@ -442,6 +488,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'thar', region: 'sindh', name: 'Thar', legacyPage: 'sindh_thar.html',
+    image: 'dest-thar.jpg',
+    photo: { caption: 'Herders in Tharparkar', author: 'Baig Aamir', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Herders_in_Tharparkar.jpg' },
     summary: 'A desert of distinctive folklore, crafts, flora and fauna.',
     facts: [
       { label: 'Area', value: '28,170 sq km' },
@@ -460,6 +508,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'rohri', region: 'sindh', name: 'Rohri', legacyPage: 'sindh_rohri.html',
+    image: 'dest-rohri.jpg',
+    photo: { caption: 'Rohri from Bukkur island', author: 'Ayaz Ali Laghari', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:View_of_Rohri_from_Bakhar_island.jpg' },
     summary: 'An old town on the Indus, opposite Sukkur, near the ruins of ancient Aror.',
     intro: [
       'This old town lies on the other side of the Indus, opposite Sukkur. The ancient city of Aror is a few miles to the east, its ruins on the edge of a low limestone range; little of its historic past remains.',
@@ -474,6 +524,8 @@ export const DESTINATIONS: Destination[] = [
   /* --------------------------------------------------------------- Baluchistan */
   {
     slug: 'quetta', region: 'baluchistan', name: 'Quetta', legacyPage: 'baluchistan_quetta.html',
+    image: 'dest-quetta.jpg',
+    photo: { caption: 'Hanna Lake', author: 'Aysafaran', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Hanna_Lake_Quetta.jpg' },
     summary: 'The fruit basket of Pakistan, ringed by mountains at the mouth of the Bolan Pass.',
     facts: [
       { label: 'Altitude', value: '1,692 m' },
@@ -501,6 +553,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'ziarat', region: 'baluchistan', name: 'Ziarat', legacyPage: 'baluchistan_ziarat.html',
+    image: 'dest-ziarat.jpg',
+    photo: { caption: 'The Ziarat valley', author: 'Faiqah Abdul Jabbar', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Ziarat_Valley_Balochistan,_Pakistan.jpg' },
     summary: 'A hill resort amid one of the oldest juniper forests in the world.',
     facts: [
       { label: 'Altitude', value: '2,449 m' },
@@ -525,6 +579,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'bolan-pass', region: 'baluchistan', name: 'Bolan Pass', legacyPage: 'baluchistan_bolanpass.html',
+    image: 'dest-bolan-pass.jpg',
+    photo: { caption: 'The Bolan river', author: 'Najamuddin Shahwani', license: 'CC BY 3.0', source: 'https://commons.wikimedia.org/wiki/File:Bolan_-_panoramio_(6).jpg' },
     summary: 'The ancient gateway from Central Asia to the plains of the subcontinent.',
     facts: [
       { label: 'Railway tunnels', value: '21' },
@@ -544,6 +600,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'sibi', region: 'baluchistan', name: 'Sibi', legacyPage: 'baluchistan_sibi.html',
+    image: 'dest-sibi.jpg',
+    photo: { caption: 'Mehrgarh, near Sibi', author: 'mhtoori', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Mehrgarh_Site_1.jpg' },
     summary: 'Gateway to 9,000-year-old Mehrgarh and home of the famous February festival.',
     facts: [
       { label: 'From Quetta', value: '163 km' },
@@ -562,6 +620,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'taftan', region: 'baluchistan', name: 'Taftan', legacyPage: 'baluchistan_taftan.html',
+    image: 'dest-taftan.jpg',
+    photo: { caption: 'Saindak Lake, Chagai District', author: 'laibaimran003', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Saindak_Lake.jpg' },
     summary: 'The long desert road from Quetta to the Iranian border.',
     facts: [
       { label: 'From Quetta', value: '608 km' },
@@ -582,6 +642,8 @@ export const DESTINATIONS: Destination[] = [
   },
   {
     slug: 'makran-coast', region: 'baluchistan', name: 'The Makran Coast', legacyPage: 'baluchistan_makrancoast.html',
+    image: 'dest-makran-coast.jpg',
+    photo: { caption: 'The Makran Coastal Highway', author: 'Furqanlw', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Makran_Coastal_Highway,_Balochistan.jpg' },
     summary: 'Balochistan’s 754 km southern shore of sandy beaches, cliffs and tidal creeks.',
     facts: [
       { label: 'Coastline', value: '754 km' },
