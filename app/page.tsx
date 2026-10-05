@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PhotoGrid from '@/components/PhotoGrid';
+import AwardSection from '@/components/AwardSection';
 import RegionTabs from '@/components/RegionTabs';
 import { EXPOS, IMG_H, IMG_W, img } from '@/lib/data';
 import s from './home.module.css';
@@ -147,6 +148,9 @@ export default function Home() {
           <p className="center" style={{ marginTop: 36 }}><Link className="btn btn-teal" href="/gallery">View Full Gallery →</Link></p>
         </div>
       </section>
+
+      {/* Award */}
+      <AwardSection more />
 
       {/* Expos */}
       <section className={`tint ${s.expos}`}>
