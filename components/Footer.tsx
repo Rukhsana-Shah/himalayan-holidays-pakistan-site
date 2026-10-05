@@ -18,6 +18,7 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/company-profile">Company Profile</Link></li>
+              <li><Link href="/founder">Our Founder</Link></li>
               <li><Link href="/why-us">Why Us</Link></li>
               <li><Link href="/programs">Programs</Link></li>
               <li><Link href="/services">Services</Link></li>

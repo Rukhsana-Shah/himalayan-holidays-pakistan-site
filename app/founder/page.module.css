@@ -1,0 +1,35 @@
+.profile{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+
+.card{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start}
+.portrait{width:200px;height:auto;border-radius:var(--radius);box-shadow:var(--shadow)}
+.identity h2{font-size:clamp(1.7rem,3vw,2.2rem)}
+.role{margin-top:4px;font-size:1.02rem;color:var(--ink)}
+.badge{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:50px;background:rgba(227,163,59,.15);color:#8a5a0f;font-size:.82rem;font-weight:600}
+
+.contact{display:grid;gap:10px;margin:24px 0 28px;font-size:.95rem}
+.contact div{display:grid;grid-template-columns:72px 1fr;gap:12px}
+.contact dt{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);padding-top:3px}
+.contact dd{color:var(--ink);overflow-wrap:anywhere}
+.contact a:hover{color:var(--teal);text-decoration:underline}
+
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.qr{text-align:center}
+.qr img{width:240px;height:auto;margin:0 auto 16px}
+.qr h3{font-size:1.15rem}
+.url{font-size:.78rem;margin-top:4px;white-space:nowrap}
+.downloads{display:flex;justify-content:center;gap:18px;margin-top:16px;font-size:.88rem;font-weight:600}
+.downloads a{color:var(--teal);text-decoration:underline}
+
+.bio{max-width:820px}
+.bio p+p{margin-top:16px}
+
+@media (max-width:1000px){
+  .profile{grid-template-columns:1fr}
+  .qr{max-width:360px;justify-self:center;width:100%}
+}
+@media (max-width:640px){
+  .card{grid-template-columns:1fr;gap:24px}
+  .portrait{width:160px}
+  .contact div{grid-template-columns:1fr;gap:0}
+}

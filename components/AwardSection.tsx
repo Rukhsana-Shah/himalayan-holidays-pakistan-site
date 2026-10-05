@@ -8,8 +8,8 @@ export default function AwardSection({ more = false }: { more?: boolean }) {
     <section className={`dark ${s.award}`} id="award">
       <div className={`container ${s.awardGrid}`}>
         <figure className={s.photo}>
-          <Image src="/images/awards/responsible-tourism-award-2011.jpg" alt="Najeeb Ahmad Khan holding the Responsible Tourism Award on stage at World Travel Market, London" width={500} height={333} sizes="(max-width: 900px) 100vw, 500px" />
-          <figcaption>Najeeb Ahmad Khan receives the award at World Travel Market, London</figcaption>
+          <Image src="/images/awards/responsible-tourism-award-2011.jpg" alt="Najeeb Ahmed Khan holding the Responsible Tourism Award on stage at World Travel Market, London" width={500} height={333} sizes="(max-width: 900px) 100vw, 500px" />
+          <figcaption>Najeeb Ahmed Khan receives the award at World Travel Market, London</figcaption>
         </figure>
         <div>
           <span className="eyebrow">Awards</span>
