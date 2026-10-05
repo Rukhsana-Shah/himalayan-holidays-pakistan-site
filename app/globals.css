@@ -38,13 +38,13 @@ section{padding:96px 0}
 header{position:fixed;inset:0 0 auto;z-index:100;padding:18px 0;transition:.3s}
 header.scrolled{background:rgba(255,255,255,.97);box-shadow:var(--shadow);padding:10px 0}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;flex:none}
 .logo svg{width:40px;height:40px;flex:none}
 .logo strong{display:block;font-family:var(--font-serif),serif;font-size:1.25rem;line-height:1.05}
 .logo small{display:block;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
 header.scrolled .logo{color:var(--teal)}
 .nav-links{display:flex;gap:26px;list-style:none}
-.nav-links a{color:#fff;font-size:.9rem;font-weight:500;opacity:.92;transition:.2s;position:relative}
+.nav-links a{color:#fff;font-size:.9rem;font-weight:500;opacity:.92;transition:.2s;position:relative;white-space:nowrap}
 .nav-links a:hover,.nav-links a.active{color:var(--saffron);opacity:1}
 .nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--saffron);border-radius:2px}
 header.scrolled .nav-links a{color:var(--ink)}
@@ -110,17 +110,20 @@ footer .logo{color:#fff;margin-bottom:16px}
 .copyright{border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding-top:24px;text-align:center;font-size:.85rem}
 
 /* Responsive */
-@media (max-width:1024px){
-  .nav-links{gap:18px}
-  .footer-grid{grid-template-columns:1fr 1fr}
-}
-@media (max-width:900px){
+/* Eight nav links need ~1180px on one line; below that, use the slide-out menu */
+@media (max-width:1180px){
   .hamburger{display:flex;position:relative;z-index:101}
   .nav-links{position:fixed;top:0;right:0;width:78%;max-width:320px;height:100vh;background:#fff;flex-direction:column;padding:96px 32px;gap:22px;box-shadow:var(--shadow-lg);transition:transform .3s,visibility .3s;transform:translateX(100%);visibility:hidden}
   .nav-links.open{transform:none;visibility:visible}
+  .hamburger[aria-expanded="true"] span{background:var(--ink)}
   .nav-links a{color:var(--ink)!important}
   .nav-links a.active{color:var(--saffron)!important}
   .nav-links a.active::after{display:none}
+}
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
   .page-hero{padding:150px 0 70px}
   .split{grid-template-columns:1fr;gap:40px}
 }

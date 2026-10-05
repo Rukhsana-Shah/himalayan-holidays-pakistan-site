@@ -17,6 +17,7 @@ export const CONTACT = {
 
 export const NAV: { href: string; label: string }[] = [
   { href: '/why-us', label: 'Why Us' },
+  { href: '/founder', label: 'Founder' },
   { href: '/programs', label: 'Programs' },
   { href: '/services', label: 'Services' },
   { href: '/about-pakistan', label: 'About Pakistan' },
