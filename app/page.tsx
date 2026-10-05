@@ -3,8 +3,9 @@ import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PhotoGrid from '@/components/PhotoGrid';
 import AwardSection from '@/components/AwardSection';
+import PhotoCredits from '@/components/PhotoCredits';
 import RegionTabs from '@/components/RegionTabs';
-import { EXPOS, IMG_H, IMG_W, img } from '@/lib/data';
+import { EXPOS, IMG_H, IMG_W, REGIONS, img } from '@/lib/data';
 import s from './home.module.css';
 
 const HOME_PHOTOS = [
@@ -93,6 +94,7 @@ export default function Home() {
             <p className="lead">Five regions, each with its own landscapes, history and culture. Pick one to see its destinations.</p>
           </div>
           <RegionTabs />
+          <PhotoCredits files={REGIONS.map(r => r.image)} />
         </div>
       </section>
 

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 import { REGIONS, img } from '@/lib/data';
 import { DESTINATIONS, destinationsIn } from '@/lib/destinations';
 import s from './page.module.css';
@@ -38,6 +39,7 @@ export default function Destinations() {
                 <p>{r.tagline}</p>
               </div>
             </div>
+            <p className={s.regionIntro}>{r.intro}</p>
             <div className={s.grid}>
               {destinationsIn(r.key).map(d => (
                 <Link key={d.slug} href={`/destinations/${d.slug}`} className={s.card} style={{ '--bg': `url('${img(d.image ?? r.image)}')` } as React.CSSProperties}>
@@ -50,6 +52,10 @@ export default function Destinations() {
           </div>
         </section>
       ))}
+
+      <div className="container">
+        <PhotoCredits files={DESTINATIONS.map(d => d.image ?? '')} />
+      </div>
 
       <Cta />
     </>

@@ -27,15 +27,30 @@ export const NAV: { href: string; label: string }[] = [
 
 /* ------------------------------------------------------------------ Regions */
 
-export type Region = { key: RegionKey; name: string; tagline: string; image: string };
+export type Region = { key: RegionKey; name: string; tagline: string; image: string; /** Shown on the destinations index */ intro: string };
 
 // Each region's destinations live in lib/destinations.ts
 export const REGIONS: Region[] = [
-  { key: 'northern', name: 'Northern Areas', tagline: 'Karakoram, Himalaya & Hindukush', image: 'hh-005.jpg' },
-  { key: 'nwfp', name: 'NWFP', tagline: 'Valleys, passes & the Kalash', image: 'hh-006.jpg' },
-  { key: 'punjab', name: 'Punjab', tagline: 'Historic cities & the Cholistan desert', image: 'hh-062.jpg' },
-  { key: 'sindh', name: 'Sindh', tagline: 'The Indus civilization & the Thar', image: 'hh-022.jpg' },
-  { key: 'baluchistan', name: 'Baluchistan', tagline: 'Mountain passes & the Makran coast', image: 'hh-003.jpg' },
+  {
+    key: 'northern', name: 'Northern Areas', tagline: 'Karakoram, Himalaya & Hindukush', image: 'dest-hunza-valley.jpg',
+    intro: 'Where three of the world’s great ranges meet — home to K-2, Nanga Parbat and more peaks over 7,000 m than anywhere else. Fertile valleys, ancient forts and the Karakoram Highway make it Pakistan’s trekking and mountaineering heartland. Best from April to October.',
+  },
+  {
+    key: 'nwfp', name: 'NWFP', tagline: 'Valleys, passes & the Kalash', image: 'dest-chitral-kalash.jpg',
+    intro: 'The frontier province of Khyber Pakhtunkhwa — from the old bazaars of Peshawar and the historic Khyber Pass to the green valleys of Swat and the Kalash people of Chitral, beneath the peaks of the Hindukush.',
+  },
+  {
+    key: 'punjab', name: 'Punjab', tagline: 'Historic cities & the Cholistan desert', image: 'dest-lahore.jpg',
+    intro: 'The land of five rivers and Pakistan’s cultural heart — Mughal Lahore, the Sufi shrines of Multan, the palaces of Bahawalpur and the forts of the Cholistan desert, along with busy craft and industrial cities. Best from October to March.',
+  },
+  {
+    key: 'sindh', name: 'Sindh', tagline: 'The Indus civilization & the Thar', image: 'dest-moenjodaro.jpg',
+    intro: 'The lower Indus valley, cradle of one of the world’s first urban civilizations at Moenjodaro — with the port city of Karachi, the barrages and shrines of Sukkur and Rohri, and the colourful villages of the Thar desert. Visit in the cooler months, November to February.',
+  },
+  {
+    key: 'baluchistan', name: 'Baluchistan', tagline: 'Mountain passes & the Makran coast', image: 'dest-makran-coast.jpg',
+    intro: 'Pakistan’s largest and least visited province — a land of high plateaus, juniper forests and historic passes, from Quetta and Ziarat to 9,000-year-old Mehrgarh and the wild beaches of the Makran coast.',
+  },
 ];
 
 export const findRegion = (key: RegionKey) => REGIONS.find(r => r.key === key)!;

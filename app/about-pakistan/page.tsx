@@ -170,6 +170,7 @@ export default function AboutPakistan() {
               </Link>
             ))}
           </div>
+          <PhotoCredits files={REGIONS.map(r => r.image)} />
         </div>
       </section>
 
