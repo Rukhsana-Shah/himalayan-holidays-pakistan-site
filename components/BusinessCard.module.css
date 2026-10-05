@@ -22,20 +22,14 @@
 .contact div{display:flex;gap:6px;flex-wrap:wrap}
 .contact dd{overflow-wrap:anywhere}
 
-.side{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:18px;text-align:center}
-.pato{display:flex;flex-direction:column;align-items:center;text-decoration:none!important}
-.pato img{width:110px;height:auto}
-.pato strong{font:700 2.6rem/1 Arial,Helvetica,sans-serif;color:#1f4f2a;margin-top:6px;letter-spacing:.02em}
-.pato span{font-weight:700;font-size:1.02rem;line-height:1.2;margin-top:4px}
+.side{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .qr{display:flex;flex-direction:column;align-items:center;text-decoration:none!important}
-.qr img{width:150px;height:auto;border-radius:4px}
+.qr img{width:180px;height:auto;border-radius:4px}
 .qr b{margin-top:8px;font-size:.82rem;letter-spacing:.02em;text-transform:uppercase}
 .qr small{font-size:.66rem;margin-top:2px;overflow-wrap:anywhere}
 
 @media (max-width:760px){
   .card{grid-template-columns:1fr;padding:28px 22px;gap:28px}
-  .side{flex-direction:row;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:28px;padding-top:24px;border-top:1px solid rgba(0,0,0,.08)}
-  .pato img{width:90px}
-  .pato strong{font-size:2.1rem}
-  .qr img{width:130px}
+  .side{padding-top:24px;border-top:1px solid rgba(0,0,0,.08)}
+  .qr img{width:150px}
 }

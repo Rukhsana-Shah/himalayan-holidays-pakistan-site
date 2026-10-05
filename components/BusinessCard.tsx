@@ -48,11 +48,6 @@ export default function BusinessCard() {
       </div>
 
       <div className={s.side}>
-        <a className={s.pato} href="https://www.pato.org.pk/" target="_blank" rel="noopener">
-          <Image src="/founder/pato-emblem.png" alt="" width={360} height={330} sizes="110px" />
-          <strong>PATO</strong>
-          <span>Pakistan Association<br />of Tour Operators</span>
-        </a>
         <a className={s.qr} href={PATO_URL} target="_blank" rel="noopener">
           <Image src="/founder/pato-qr.png" alt={`QR code linking to ${PATO_URL}`} width={660} height={660} sizes="150px" />
           <b>Scan for PATO details</b>
