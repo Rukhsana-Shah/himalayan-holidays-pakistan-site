@@ -7,7 +7,7 @@
 .prose p+p{margin-top:16px}
 
 .seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.seasons div{background:var(--teal);color:#dfe9ec;border-radius:12px;padding:20px;text-align:center}
+.seasons div{display:flex;flex-direction:column;justify-content:flex-end;min-height:180px;color:#e8f0f2;border-radius:12px;padding:20px;text-align:center;background:linear-gradient(180deg,rgba(10,52,64,.1) 0%,rgba(10,52,64,.5) 50%,rgba(8,32,40,.9) 100%),var(--bg) center/cover}
 .seasons b{display:block;font-family:var(--font-serif),serif;color:#fff;font-size:1.2rem}
 
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}

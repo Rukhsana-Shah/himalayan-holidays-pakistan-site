@@ -3,6 +3,7 @@ import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 import { REGIONS, img } from '@/lib/data';
 import s from './page.module.css';
 
@@ -17,7 +18,10 @@ const TOC = [
 ];
 
 const SEASONS = [
-  ['Winter', 'December – February'], ['Spring', 'March – April'], ['Summer', 'May – September'], ['Autumn', 'October – November'],
+  ['Winter', 'December – February', 'dest-swat-valley.jpg'],
+  ['Spring', 'March – April', 'prog-masherbrum.jpg'],
+  ['Summer', 'May – September', 'dest-kaghan-valley.jpg'],
+  ['Autumn', 'October – November', 'dest-skardu-valley.jpg'],
 ];
 
 const FACTS: [string, React.ReactNode][] = [
@@ -97,8 +101,11 @@ export default function AboutPakistan() {
           <h2 className="title">From the world’s highest peaks to the Arabian Sea</h2>
           <p>Lying between latitudes 24° and 37° N and longitudes 62° and 75° E, Pakistan borders Iran, Afghanistan, China and India, with a coastline on the Arabian Sea. The north is dominated by the Himalaya, Karakoram and Hindukush ranges; Punjab spreads across fertile alluvial plains; Sindh holds desert; and Baluchistan is an arid plateau.</p>
           <div className={s.seasons}>
-            {SEASONS.map(([n, m]) => <div key={n}><b>{n}</b>{m}</div>)}
+            {SEASONS.map(([n, m, photo]) => (
+              <div key={n} style={{ '--bg': `url('${img(photo)}')` } as CSSProperties}><b>{n}</b>{m}</div>
+            ))}
           </div>
+          <PhotoCredits files={SEASONS.map(x => x[2])} />
         </div>
       </section>
 
