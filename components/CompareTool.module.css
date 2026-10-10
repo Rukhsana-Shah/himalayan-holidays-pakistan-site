@@ -1,0 +1,40 @@
+.tool{display:grid;gap:32px}
+
+.pickers{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.picker{display:grid;gap:8px}
+.picker span{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron)}
+.picker select{font:inherit;font-size:1.05rem;font-weight:600;color:var(--ink);padding:14px 18px;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+.picker select:focus{outline:none;border-color:var(--teal)}
+
+.verdict{background:#fff;border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:22px 26px;box-shadow:var(--shadow)}
+.verdict h2{font-size:1.2rem;margin-bottom:6px}
+
+.tableWrap{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.94rem}
+.table th,.table td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.table tr:last-child th,.table tr:last-child td{border-bottom:none}
+.table thead th{font-family:var(--font-serif),serif;font-size:1.25rem;color:var(--ink);background:var(--paper)}
+.table thead th a:hover{color:var(--teal)}
+.table thead td{background:var(--paper);width:180px}
+.table tbody th{width:180px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
+.list{list-style:none;display:grid;gap:4px}
+.list li{padding-left:16px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:2px;background:var(--saffron)}
+.list a{color:var(--teal);font-weight:500}
+.list a:hover{color:var(--saffron)}
+.na{font-style:italic;opacity:.7}
+
+.next{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:24px 28px;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow)}
+.next p{max-width:520px}
+
+/* Phones: stack each row, labelling every cell with its destination */
+@media (max-width:700px){
+  .pickers{grid-template-columns:1fr}
+  .table,.table tbody,.table tr,.table th,.table td{display:block;width:auto}
+  .table thead{display:none}
+  .table tbody tr{border-bottom:1px solid var(--line);padding:14px 18px}
+  .table tbody th{width:auto;padding:0 0 8px;border:none}
+  .table tbody td{padding:6px 0;border:none}
+  .table tbody td::before{content:attr(data-label);display:block;font-weight:700;color:var(--ink);font-size:.85rem}
+  .next :global(.btn){width:100%;justify-content:center}
+}
