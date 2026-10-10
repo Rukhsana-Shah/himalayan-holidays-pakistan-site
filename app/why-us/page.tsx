@@ -32,7 +32,7 @@ const CARE = [
   {
     title: 'When plans have to change',
     text: 'Mountain flights are grounded by bad weather and roads close after landslides or snow. If a flight north is cancelled on one of our treks we continue by road, and for emergencies we arrange medical treatment, evacuation and helicopter rescue.',
-    link: { href: '/travel-guide#getting-around', label: 'Flights and travel times' },
+    link: { href: '/travel-guide/transport', label: 'Flights and travel times' },
   },
   {
     title: 'Travelling responsibly',

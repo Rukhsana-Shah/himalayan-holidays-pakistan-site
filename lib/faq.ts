@@ -11,7 +11,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'When is the best time to visit Pakistan?',
         a: 'It depends where you are going. The northern mountains are best from May to October, with blossom in spring and golden autumn colour in October. The plains, deserts and Sindh are best in the cool months from November to February, when the summer heat has gone.',
-        links: [{ label: 'Month-by-month chart', href: '/travel-guide#when' }],
+        links: [{ label: 'Month-by-month chart', href: '/travel-guide/when-to-visit' }],
       },
       {
         q: 'How many days do I need?',
@@ -43,7 +43,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'How long do journeys take?',
         a: 'Longer than the distances suggest — mountain roads are slow, and landslides or snow can add hours. Our travel guide lists typical times for the main routes.',
-        links: [{ label: 'Typical travel times', href: '/travel-guide#getting-around' }],
+        links: [{ label: 'Typical travel times', href: '/travel-guide/transport' }],
       },
       {
         q: 'What vehicles do you use?',
@@ -63,7 +63,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'Is it safe to travel in Pakistan?',
         a: 'Advice differs from area to area and changes over time, so read your own government’s travel advice before you book and again before you travel. Some border areas are closed to visitors. If anything concerns you, ask us about the current situation on your route.',
-        links: [{ label: 'Official travel advisories', href: '/travel-guide#safety' }],
+        links: [{ label: 'Official travel advisories', href: '/travel-guide/safety' }],
       },
       {
         q: 'Do I need travel insurance?',
@@ -72,7 +72,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'What about altitude sickness?',
         a: 'Above about 2,500 m the body needs time to adjust. Our treks climb slowly to allow acclimatization, and our first-aid trained guides watch for symptoms. The only cure is to descend, and your guide may ask you to go down if symptoms persist.',
-        links: [{ label: 'Altitude and trek grades', href: '/travel-guide#altitude' }],
+        links: [{ label: 'Altitude and trek grades', href: '/travel-guide/altitude-and-packing' }],
       },
       {
         q: 'What emergency support is available?',
@@ -95,7 +95,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'Why are there no fixed prices on the website?',
         a: 'Every trip is priced for your group, dates and choices — group size, season, hotel standard, flights or road, and the number of days all make a difference.',
-        links: [{ label: 'What shapes the price', href: '/travel-guide#costs' }],
+        links: [{ label: 'What shapes the price', href: '/travel-guide/trip-costs' }],
       },
       {
         q: 'How much is the deposit, and what are the cancellation terms?',
@@ -132,7 +132,7 @@ export const FAQ: FaqTopic[] = [
       {
         q: 'Can you help with visas and permits?',
         a: 'We assist with visa requirements and process trekking, mountaineering and filming permits. Visa applications themselves are made online through the Government of Pakistan’s official visa system.',
-        links: [{ label: 'Visas and arrival', href: '/travel-guide#visas' }],
+        links: [{ label: 'Visas and arrival', href: '/travel-guide/visas-and-arrival' }],
       },
       {
         q: 'Who will look after me during the tour?',

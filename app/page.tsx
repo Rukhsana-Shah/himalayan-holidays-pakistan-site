@@ -150,7 +150,7 @@ export default function Home() {
             <span className="eyebrow">When to Travel</span>
             <h2 className="title">A destination for every season</h2>
             <p className="lead">Since 1999, we have been organizing tours and treks to the beautiful northern areas of Pakistan as well as other destinations.</p>
-            <p style={{ marginTop: 20 }}><Link className={s.seasonLink} href="/travel-guide#when">See the month-by-month guide →</Link></p>
+            <p style={{ marginTop: 20 }}><Link className={s.seasonLink} href="/travel-guide/when-to-visit">See the month-by-month guide →</Link></p>
           </div>
           <div className={s.seasonGrid}>
             <div className={s.season}>
