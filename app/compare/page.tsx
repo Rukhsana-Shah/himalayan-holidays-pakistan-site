@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import CompareTool from '@/components/CompareTool';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 
 export const metadata: Metadata = {
   title: 'Compare Destinations',
@@ -26,6 +27,7 @@ export default function Compare() {
           <Suspense>
             <CompareTool />
           </Suspense>
+          <PhotoCredits files={['dest-skardu-valley.jpg']} />
         </div>
       </section>
 

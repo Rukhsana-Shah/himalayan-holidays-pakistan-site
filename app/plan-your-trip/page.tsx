@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import PhotoCredits from '@/components/PhotoCredits';
 import TripFinder from '@/components/TripFinder';
 
 export const metadata: Metadata = {
@@ -22,6 +23,7 @@ export default function PlanYourTrip() {
       <section className="tint">
         <div className="container">
           <TripFinder />
+          <PhotoCredits files={['dest-hunza-valley.jpg']} />
         </div>
       </section>
 
