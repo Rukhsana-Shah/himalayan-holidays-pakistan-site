@@ -1,0 +1,20 @@
+.faq{max-width:860px;margin:0 auto;display:grid;gap:44px}
+
+.controls{display:grid;gap:20px}
+.search input{width:100%;font:inherit;font-size:1rem;padding:15px 20px;border:1.5px solid var(--line);border-radius:50px;background:#fff;color:var(--ink)}
+.search input:focus{outline:none;border-color:var(--teal)}
+
+.topic h2{font-size:clamp(1.35rem,2.4vw,1.7rem);margin-bottom:14px}
+.item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.item summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 22px;font-weight:600;color:var(--ink)}
+.item summary::-webkit-details-marker{display:none}
+.item summary::after{content:"+";flex:none;font-size:1.3rem;line-height:1;color:var(--saffron);transition:transform .2s}
+.item[open] summary::after{transform:rotate(45deg)}
+.item summary:hover{color:var(--teal)}
+.answer{padding:0 22px 20px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px}
+.links a{font-weight:600;font-size:.92rem;color:var(--teal)}
+.links a:hover{color:var(--saffron)}
+
+.empty{text-align:center}
+.empty p{margin-bottom:20px}
