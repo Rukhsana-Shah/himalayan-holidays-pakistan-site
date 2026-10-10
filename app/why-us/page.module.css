@@ -18,3 +18,13 @@
   .timeline li{grid-template-columns:1fr;gap:4px;padding-left:34px}
   .timeline li::before{left:0}
 }
+
+.care{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.care :global(.card){display:flex;flex-direction:column}
+.care h3{font-size:1.25rem;margin-bottom:10px}
+.care p{margin-bottom:18px}
+.careLink{margin-top:auto;font-weight:600;color:var(--teal)}
+.careLink:hover{color:var(--saffron)}
+@media (max-width:900px){
+  .care{grid-template-columns:1fr}
+}

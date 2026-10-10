@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
 import { IMG_H, IMG_W, img } from '@/lib/data';
@@ -14,6 +15,30 @@ const REASONS = [
   { title: 'Tailor-made packages', text: 'Choose the destinations, pace and activities you want — we handle the planning, permits and logistics.' },
   { title: 'Experience since 1999', text: 'From five tents and one jeep to Pakistan’s leading tour operator, supporting international expeditions along the way.' },
   { title: 'End-to-end support', text: 'Airport meet and assist, transport, camping gear, local guides, safety equipment and emergency evacuation.' },
+];
+
+// What we actually do on the ground — keep to arrangements we can stand behind
+const CARE = [
+  {
+    title: 'Ground operations, end to end',
+    text: 'We meet you at the airport and arrange hotels, meals and transport throughout — cars and coaches on the main roads, four-wheel-drive jeeps in the mountains — along with permits, local guides and camping equipment.',
+    link: { href: '/services', label: 'Everything we arrange' },
+  },
+  {
+    title: 'A team that travels with you',
+    text: 'Local guides stay with you for the whole tour. Treks are led by experienced Himalayan Holidays mountain guides with first-aid training, supported by a cook, kitchen crew and porters, after a full briefing in Rawalpindi.',
+    link: { href: '/programs/trip-organization', label: 'A day on trek' },
+  },
+  {
+    title: 'When plans have to change',
+    text: 'Mountain flights are grounded by bad weather and roads close after landslides or snow. If a flight north is cancelled on one of our treks we continue by road, and for emergencies we arrange medical treatment, evacuation and helicopter rescue.',
+    link: { href: '/travel-guide#getting-around', label: 'Flights and travel times' },
+  },
+  {
+    title: 'Travelling responsibly',
+    text: 'We follow Leave No Trace principles in camp, hunt wildlife with cameras only, and run environmental education programs for schools and families.',
+    link: { href: '/programs/environmental-education', label: 'Environmental education' },
+  },
 ];
 
 const REACH = ['China', 'Uzbekistan', 'Turkmenistan', 'Iran', 'Afghanistan', 'Sri Lanka', 'India', 'Nepal', 'Maldives', 'Dubai', 'South Africa', 'Kenya', 'Botswana', 'Tanzania', 'Mozambique'];
@@ -57,6 +82,25 @@ export default function WhyUs() {
       </section>
 
       <section className="tint">
+        <div className="container">
+          <div className="center">
+            <span className="eyebrow">How We Look After You</span>
+            <h2 className="title">What happens behind every trip</h2>
+            <p className="lead">The practical side of travelling with us — who looks after you, and what we do when things do not go to plan.</p>
+          </div>
+          <div className={s.care}>
+            {CARE.map(c => (
+              <div className="card" key={c.title}>
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+                <Link href={c.link.href} className={s.careLink}>{c.link.label} →</Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section>
         <div className="container split">
           <Image src={img('hh-007.jpg')} alt="Trekking tents pitched at a mountain camp" width={IMG_W} height={IMG_H} sizes="(max-width: 900px) 100vw, 50vw" />
           <div>
