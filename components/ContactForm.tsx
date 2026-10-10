@@ -12,7 +12,7 @@ export default function ContactForm() {
   const wanted = params.get('program');
   const initialProgram = wanted && PROGRAM_OPTIONS.includes(wanted) ? wanted : '';
   const destination = params.get('destination');
-  const initialMessage = destination ? `I'm interested in a trip to ${destination}.` : '';
+  const initialMessage = params.get('message') ?? (destination ? `I'm interested in a trip to ${destination}.` : '');
 
   // No backend yet: hand the enquiry to the visitor's email app, pre-filled
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
