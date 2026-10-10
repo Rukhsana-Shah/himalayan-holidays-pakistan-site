@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import Logo from './Logo';
-import { NAV } from '@/lib/data';
+import { NAV, PLAN_TRIP } from '@/lib/data';
 
 export default function Header() {
   const pathname = usePathname();
@@ -40,6 +40,16 @@ export default function Header() {
               </li>
             );
           })}
+          <li className="nav-cta">
+            <Link
+              href={PLAN_TRIP.href}
+              className="btn btn-gold"
+              aria-current={isActive(PLAN_TRIP.href) ? 'page' : undefined}
+              onClick={() => setOpen(false)}
+            >
+              {PLAN_TRIP.label}
+            </Link>
+          </li>
         </ul>
         <button
           className="hamburger"

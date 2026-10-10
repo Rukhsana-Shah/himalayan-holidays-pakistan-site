@@ -15,16 +15,19 @@ export const CONTACT = {
   altEmail: 'holidays@apollo.net.pk',
 };
 
+// About Pakistan, Services, Compare and FAQ are linked from the footer and the travel guide
 export const NAV: { href: string; label: string }[] = [
+  { href: '/destinations', label: 'Destinations' },
+  { href: '/programs', label: 'Programs' },
+  { href: '/travel-guide', label: 'Travel Guide' },
   { href: '/why-us', label: 'Why Us' },
   { href: '/founder', label: 'Founder' },
-  { href: '/programs', label: 'Programs' },
-  { href: '/services', label: 'Services' },
-  { href: '/about-pakistan', label: 'About Pakistan' },
-  { href: '/destinations', label: 'Destinations' },
-  { href: '/gallery', label: 'Photo Gallery' },
-  { href: '/contact', label: 'Contact Us' },
+  { href: '/gallery', label: 'Gallery' },
+  { href: '/contact', label: 'Contact' },
 ];
+
+/** The main call to action, pinned in the header on every page */
+export const PLAN_TRIP = { href: '/plan-your-trip', label: 'Plan Your Trip' };
 
 /* ------------------------------------------------------------------ Regions */
 

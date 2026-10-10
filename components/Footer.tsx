@@ -26,6 +26,16 @@ export default function Footer() {
             </ul>
           </div>
           <div>
+            <h4>Plan Your Trip</h4>
+            <ul>
+              <li><Link href="/plan-your-trip">Trip Finder</Link></li>
+              <li><Link href="/travel-guide">Pakistan Travel Guide</Link></li>
+              <li><Link href="/compare">Compare Destinations</Link></li>
+              <li><Link href="/faq">FAQ</Link></li>
+              <li><Link href="/about-pakistan">About Pakistan</Link></li>
+            </ul>
+          </div>
+          <div>
             <h4>Regions</h4>
             <ul>
               {REGIONS.map(r => (

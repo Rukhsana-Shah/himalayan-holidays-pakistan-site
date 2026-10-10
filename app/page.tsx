@@ -19,6 +19,13 @@ const HOME_PHOTOS = [
   { file: 'hh-025.jpg', alt: 'Live band performing at an evening event', className: s.span2 },
 ];
 
+const PLANNING = [
+  { href: '/plan-your-trip', title: 'Find your trip', text: 'Four quick questions about your interests, time and pace — and the programs that fit.', cta: 'Start the trip finder' },
+  { href: '/travel-guide', title: 'Pakistan travel guide', text: 'When to visit each region, realistic travel times, safety, visas, altitude and costs.', cta: 'Know before you go' },
+  { href: '/compare', title: 'Compare destinations', text: 'Hunza or Skardu? Lahore or Peshawar? See two places side by side.', cta: 'Compare' },
+  { href: '/faq', title: 'Questions answered', text: 'Flights, payments, accommodation, emergencies — searchable by topic.', cta: 'Read the FAQ' },
+];
+
 const SUMMER = ['Kaghan Naran', 'Gilgit', 'Hunza', 'Fairy Meadows', 'Skardu', 'Deosai Plains', 'Chitral Kalash', 'Shandur', 'K2', 'Nanga Parbat Base Camp'];
 const WINTER = ['Cholistan Desert', 'Mohenjodaro', 'Wildlife Safaris', 'Cultural Festivals'];
 
@@ -32,8 +39,8 @@ export default function Home() {
           <h1>Discover Pakistan, from the <em>Karakoram</em> to the Cholistan desert</h1>
           <p>Himalayan Holidays specializes in two types of services in unique locations in Pakistan — corporate events for businesses, and mountaineering expeditions, tours and treks for holidays.</p>
           <div className={s.heroActions}>
-            <a href="#regions" className="btn btn-gold">Explore Regions →</a>
-            <a href="#about" className="btn btn-ghost">Read More</a>
+            <Link href="/plan-your-trip" className="btn btn-gold">Plan Your Trip →</Link>
+            <a href="#regions" className="btn btn-ghost">Explore Regions</a>
           </div>
         </div>
       </section>
@@ -98,6 +105,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Planning tools */}
+      <section id="plan">
+        <div className="container">
+          <div className="center">
+            <span className="eyebrow">Start Planning</span>
+            <h2 className="title">Everything you need to choose with confidence</h2>
+            <p className="lead">Honest, practical answers before you book — and help from our team whenever you want it.</p>
+          </div>
+          <div className={s.planGrid}>
+            {PLANNING.map(p => (
+              <Link key={p.href} href={p.href} className={s.planCard}>
+                <h3>{p.title}</h3>
+                <p>{p.text}</p>
+                <span>{p.cta} →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* About */}
       <section id="about">
         <div className={`container ${s.aboutGrid}`}>
@@ -123,6 +150,7 @@ export default function Home() {
             <span className="eyebrow">When to Travel</span>
             <h2 className="title">A destination for every season</h2>
             <p className="lead">Since 1999, we have been organizing tours and treks to the beautiful northern areas of Pakistan as well as other destinations.</p>
+            <p style={{ marginTop: 20 }}><Link className={s.seasonLink} href="/travel-guide#when">See the month-by-month guide →</Link></p>
           </div>
           <div className={s.seasonGrid}>
             <div className={s.season}>
