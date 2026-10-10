@@ -57,3 +57,18 @@
 
 .credit{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:.8rem;opacity:.85}
 .credit a{text-decoration:underline}
+
+.decide{margin-top:8px}
+.decideGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.decideGrid div{background:var(--paper);border-radius:12px;padding:18px 20px;border-left:3px solid var(--teal)}
+.decideGrid dt{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron);margin-bottom:4px}
+.decideGrid dd{font-size:.95rem;color:var(--ink)}
+.combine{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:20px;font-size:.95rem}
+.combine b{color:var(--ink);margin-right:4px}
+.combine a{padding:6px 14px;border-radius:50px;border:1.5px solid var(--line);font-weight:500;color:var(--ink);transition:.2s}
+.combine a:hover{border-color:var(--teal);color:var(--teal)}
+.compareLink{display:inline-block;margin-top:18px;font-weight:600;color:var(--teal)}
+.compareLink:hover{color:var(--saffron)}
+@media (max-width:560px){
+  .decideGrid{grid-template-columns:1fr}
+}

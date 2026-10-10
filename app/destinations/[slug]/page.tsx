@@ -6,6 +6,7 @@ import FactBar from '@/components/FactBar';
 import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
 import { PROGRAMS, findRegion, programHref } from '@/lib/data';
+import { DESTINATION_GUIDES, combinesWith, whenToGo } from '@/lib/destinationGuides';
 import { DESTINATIONS, destinationsIn, findDestination } from '@/lib/destinations';
 import s from './page.module.css';
 
@@ -35,6 +36,9 @@ export default async function DestinationPage({ params }: { params: Promise<Para
   const programs = PROGRAMS.filter(p => d.programs?.includes(p.name));
   const detailed = d.highlights?.filter(h => h.text) ?? [];
   const named = d.highlights?.filter(h => !h.text) ?? [];
+  const guide = DESTINATION_GUIDES[d.slug];
+  const combine = combinesWith(d.slug);
+  const season = whenToGo(d);
 
   return (
     <>
@@ -53,6 +57,27 @@ export default async function DestinationPage({ params }: { params: Promise<Para
           <article className={s.article}>
             <span className="eyebrow">About {d.name}</span>
             <div className={s.intro}>{d.intro.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
+
+            {guide && (
+              <div className={s.decide}>
+                <h2 className={s.h2}>Is {d.name} right for you?</h2>
+                <dl className={s.decideGrid}>
+                  <div><dt>Suggested time</dt><dd>{guide.duration}</dd></div>
+                  <div><dt>Activity level</dt><dd>{guide.activity}</dd></div>
+                  <div><dt>Best for</dt><dd>{guide.bestFor}</dd></div>
+                  {season && <div><dt>When to go</dt><dd>{season}</dd></div>}
+                </dl>
+                {combine.length > 0 && (
+                  <p className={s.combine}>
+                    <b>Combines well with</b>
+                    {combine.map(c => <Link key={c.slug} href={`/destinations/${c.slug}`}>{c.name}</Link>)}
+                  </p>
+                )}
+                <Link className={s.compareLink} href={`/compare?a=${d.slug}${combine[0] ? `&b=${combine[0].slug}` : ''}`}>
+                  Compare {d.name} with another destination →
+                </Link>
+              </div>
+            )}
 
             {detailed.length > 0 && (
               <>
