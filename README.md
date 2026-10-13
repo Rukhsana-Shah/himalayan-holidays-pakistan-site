@@ -17,7 +17,7 @@ npm start
 |---|---|
 | `lib/data.ts` | Site content — programs, regions, services, photos, contact details |
 | `lib/destinations.ts` | The 30 destination guides (Skardu, Hunza, Lahore, Quetta…) |
-| `app/` | Routes: `/`, `/why-us`, `/programs`, `/programs/[slug]`, `/destinations`, `/destinations/[slug]`, `/services`, `/about-pakistan`, `/company-profile`, `/gallery`, `/contact` |
+| `app/` | Routes: `/`, `/why-us`, `/programs`, `/programs/[slug]`, `/destinations`, `/destinations/[slug]`, `/services`, `/corporate-events`, `/about-pakistan`, `/company-profile`, `/gallery`, `/contact` |
 | `app/globals.css` | Shared styles (header, footer, buttons, cards, page hero) |
 | `*.module.css` | Page/component-specific styles |
 | `components/` | Header, Footer, PageHero, Cta and the interactive client components (region tabs, program filter, gallery lightbox, contact form) |

@@ -74,6 +74,7 @@ export default function Home() {
                   <li>Outdoor sales conferences</li>
                   <li>Outdoor shoots for advertising, film productions and documentaries</li>
                 </ul>
+                <Link className={s.serviceLink} href="/corporate-events">Corporate events →</Link>
               </div>
             </article>
             <article className={s.service}>

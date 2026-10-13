@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
-import { IMG_H, IMG_W, SERVICE_GROUPS, enquiryHref, img } from '@/lib/data';
+import { IMG_H, IMG_W, SERVICE_GROUPS, img } from '@/lib/data';
 import s from './page.module.css';
 
 export const metadata: Metadata = {
@@ -55,7 +55,7 @@ export default function Services() {
               <li>Outdoor sales conferences</li>
               <li>Outdoor shoots for advertising, film productions and documentaries</li>
             </ul>
-            <Link className="btn btn-teal" href={enquiryHref('Corporate Event')}>Plan an Event →</Link>
+            <Link className="btn btn-teal" href="/corporate-events">Corporate Events →</Link>
           </div>
         </div>
       </section>

@@ -1,0 +1,51 @@
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin:26px 0 30px}
+.facts span{display:flex;flex-direction:column;font-size:.85rem;max-width:130px}
+.facts b{font-family:var(--font-serif),serif;font-size:2rem;color:var(--saffron);line-height:1.1}
+
+.twoCol{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.twoCol h3{font-size:1.3rem;margin-bottom:16px}
+.twoCol ul{font-size:.95rem;gap:8px}
+.cols{grid-template-columns:1fr 1fr;column-gap:24px}
+.note{margin-top:18px;font-size:.95rem}
+
+.goals{margin:18px 0 26px}
+.activities{display:grid;gap:18px}
+.activities h3{font-size:1.05rem;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span,.chips a{padding:8px 16px;border-radius:50px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;font-weight:500}
+.chips a{color:var(--teal);font-weight:600}
+.chips a:hover{border-color:var(--teal)}
+
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:48px 0}
+.faq dt{font-weight:700;color:var(--ink);margin-bottom:6px}
+.faq dd{font-size:.95rem}
+
+.lessons{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px}
+.lessons h3{font-size:1.15rem;margin:12px 0 8px}
+.lessons p{font-size:.95rem}
+.num{font-family:var(--font-serif),serif;font-size:2.2rem;color:var(--saffron);line-height:1}
+
+.steps{margin:20px 0 0;padding-left:22px;display:grid;gap:10px}
+.steps li::marker{color:var(--saffron);font-weight:700}
+
+.clients{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:44px auto 0;max-width:960px}
+.clients li{padding:10px 20px;border-radius:50px;border:1px solid rgba(255,255,255,.2);color:#fff;font-size:.92rem}
+
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:44px 0 28px}
+.photos a{display:block;border-radius:var(--radius);overflow:hidden}
+.photos img{width:100%;height:220px;object-fit:cover;transition:transform .4s}
+.photos a:hover img{transform:scale(1.05)}
+.more{font-weight:600;color:var(--teal)}
+.more:hover{color:var(--saffron)}
+
+@media (max-width:1024px){
+  .lessons{grid-template-columns:1fr 1fr}
+  .faq{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .twoCol,.faq{grid-template-columns:1fr}
+  .photos{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .lessons,.cols{grid-template-columns:1fr}
+}
