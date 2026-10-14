@@ -44,11 +44,16 @@ const CARE = [
 const REACH = ['China', 'Uzbekistan', 'Turkmenistan', 'Iran', 'Afghanistan', 'Sri Lanka', 'India', 'Nepal', 'Maldives', 'Dubai', 'South Africa', 'Kenya', 'Botswana', 'Tanzania', 'Mozambique'];
 
 const TRACK_RECORD = [
-  { years: '1989 – 91', title: 'German Trango Tower Expedition', text: 'Logistics and ground support in the Karakoram.' },
-  { years: '1993', title: 'National Geographic — Karakoram Range', text: 'Support for the exploration of the Karakoram range.' },
-  { years: '1996 – 98', title: 'Off-road rallies & cricket tours', text: 'Logistics for off-road rallies and visiting cricket teams.' },
-  { years: '2000', title: 'Nanga Parbat with Reinhold Messner', text: 'Expedition support for the legendary mountaineer.' },
-  { years: '2001 – 02', title: 'Afghanistan documentaries', text: 'Ground support for documentary film crews.' },
+  { years: '1989 – 91', title: 'German Trango Tower Expedition', text: 'Liaison and logistics for the expedition to Trango Tower in the Karakoram.' },
+  { years: '1989 – 91', title: 'Korean Nanga Parbat Expedition', text: 'Liaison and logistical support on Nanga Parbat.' },
+  { years: '1992 – 99', title: 'Himalaya & Karakoram expeditions', text: 'Four to six expeditions a year on average.' },
+  { years: '1993', title: 'Takla Makan Desert Expedition, China', text: 'Liaison and logistical services in the Takla Makan desert.' },
+  { years: '1993', title: 'National Geographic — Karakoram Range', text: 'Exploring the Batura, Baltoro, Hispar and Biafo glaciers.' },
+  { years: '1996', title: 'Cricket World Cup', text: 'Liaison and logistics for the Pakistan cricket team during the World Cup in India and Pakistan.' },
+  { years: '1998', title: 'Mongolia to Karachi off-road rally', text: 'Logistics for an off-road car rally led by a two-time Paris–Dakar winner.' },
+  { years: '1998', title: 'South African cricket tour', text: 'Liaison and logistics for the South African team’s tour of Pakistan — and for the Pakistan team on its tour of Australia.' },
+  { years: '2000', title: 'Nanga Parbat with Reinhold Messner', text: 'Liaison and logistics for the legendary mountaineer’s expedition.' },
+  { years: '2001 – 02', title: 'Afghanistan coverage', text: 'Guidance and logistics for Italian and German television crews and journalists covering Afghanistan after September 11th.' },
 ];
 
 export default function WhyUs() {
