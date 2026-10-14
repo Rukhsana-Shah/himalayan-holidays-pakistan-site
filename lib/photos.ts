@@ -24,7 +24,6 @@ const COMMONS: Record<string, PhotoCredit> = {
   'prog-harappa.jpg': { caption: 'Granary and Great Hall, Harappa', author: 'Muhammad Bin Naveed', license: 'CC BY-SA 3.0', source: 'https://commons.wikimedia.org/wiki/File:View_of_Granary_and_Great_Hall_on_Mound_F_-_Archaeological_site_of_Harappa.jpg' },
   'prog-bhir.jpg': { caption: 'Bhir Mound excavations, Taxila', author: 'Ministry of Culture', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Bhir_Mound_excavations_(looking_east).jpg' },
   'prog-leopard.jpg': { caption: 'Snow leopard', author: 'Irbis1983', license: 'Public domain', source: 'https://commons.wikimedia.org/wiki/File:Irbis4.JPG' },
-  'prog-markhor.jpg': { caption: 'Markhor', author: 'Kestrel', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Capra_falconeri_Yumemigasaki_Zoo_P6269554.jpg' },
   'prog-bear.jpg': { caption: 'Himalayan brown bear', author: 'Zoo Hluboka', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Medv%C4%9Bd_plav%C3%BD_(Ursus_arctos_isabellinus).jpg' },
   'prog-mtb.jpg': { caption: 'Mountain biking', author: 'Pdemille', license: 'CC0', source: 'https://commons.wikimedia.org/wiki/File:Free-ride.jpg' },
   'prog-birds.jpg': { caption: 'Haleji Lake', author: 'Iqran Rasheed', license: 'CC BY-SA 4.0', source: 'https://commons.wikimedia.org/wiki/File:Halaji_Lake.jpg' },

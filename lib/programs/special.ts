@@ -127,7 +127,7 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
   'endangered-species': {
     eyebrow: 'Special Interest',
     intro: 'Why rare plants and animals matter — and how protecting their habitat keeps them alive.',
-    hero: 'prog-markhor.jpg',
+    hero: 'hh-markhor.jpg',
     facts: [
       { value: 'Habitat loss', label: 'Biggest threat' },
       { value: 'Habitat protection', label: 'Key to survival' },

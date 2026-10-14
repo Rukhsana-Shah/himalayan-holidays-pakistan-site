@@ -111,7 +111,7 @@ export const PROGRAMS: Program[] = [
   { name: 'Indus Harappa Civilization', image: 'prog-harappa.jpg', category: 'special', slug: 'harappa', livePage: 'Indus_Harrapa_Civilization.html' },
   { name: 'Bhir Mound Taxila', image: 'prog-bhir.jpg', category: 'special', slug: 'bhir-mound-taxila', livePage: 'Bhir_Mound_Taxila.html' },
   { name: 'Snow Leopard Photo Safari', image: 'prog-leopard.jpg', category: 'special', slug: 'snow-leopard-photo-safari', livePage: 'snowleopardphotosafari.html' },
-  { name: 'Endangered Species', image: 'prog-markhor.jpg', category: 'special', slug: 'endangered-species', livePage: 'EndangeredSpecies.html' },
+  { name: 'Endangered Species', image: 'hh-markhor.jpg', category: 'special', slug: 'endangered-species', livePage: 'EndangeredSpecies.html' },
   { name: 'Wildlife Photo Hunting', image: 'prog-bear.jpg', category: 'special', slug: 'wildlife-photography', livePage: 'WildlifePhotoHunting.html' },
   { name: 'Mountain Biking', image: 'prog-mtb.jpg', category: 'special' },
   { name: 'Bird Watching', image: 'prog-birds.jpg', category: 'special' },
