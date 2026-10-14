@@ -356,6 +356,15 @@ export const PHOTOS: { file: string; alt: string; category: PhotoCategory }[] = 
   { file: 'hh-002.jpg', alt: 'Luxury event tents set in the hills', category: 'events' },
   { file: 'hh-019.jpg', alt: 'Dining setup inside an event tent', category: 'events' },
   { file: 'hh-025.jpg', alt: 'Live band performing at an evening event', category: 'adventure' },
+  { file: 'hh-tents-snow-peaks.jpg', alt: 'Trekkers resting by their tents on a meadow below snow peaks', category: 'camps' },
+  { file: 'hh-fairy-meadows-lake.jpg', alt: 'Nanga Parbat reflected in a pool at Fairy Meadows', category: 'adventure' },
+  { file: 'hh-forest-camp.jpg', alt: 'Trekking camp in a pine forest beside a mountain river', category: 'camps' },
+  { file: 'hh-markhor.jpg', alt: 'Markhor on a rocky ridge', category: 'adventure' },
+  { file: 'hh-forest-mess-tent.jpg', alt: 'Mess tent and tea table at a riverside camp', category: 'camps' },
+  { file: 'hh-deosai-lake.jpg', alt: 'A high lake on the Deosai plateau', category: 'adventure' },
+  { file: 'hh-trek-ice-wall.jpg', alt: 'Trekkers on a ridge facing a glaciated mountain wall', category: 'adventure' },
+  { file: 'hh-meadow-tents.jpg', alt: 'Camp tents on a grassy terrace in the mountains', category: 'camps' },
+  { file: 'hh-spring-flowers.jpg', alt: 'A trekker resting in a meadow of yellow spring flowers', category: 'adventure' },
 ];
 
 /* -------------------------------------------------------------------- Misc */
