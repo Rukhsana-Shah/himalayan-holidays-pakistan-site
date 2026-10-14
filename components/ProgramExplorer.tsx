@@ -1,8 +1,8 @@
 'use client';
 
-import Link from 'next/link';
 import { useState } from 'react';
-import { PROGRAMS, PROGRAM_CATEGORIES, img, programHref, type ProgramCategory } from '@/lib/data';
+import ProgramCards from './ProgramCards';
+import { PROGRAMS, PROGRAM_CATEGORIES, type ProgramCategory } from '@/lib/data';
 import s from './ProgramExplorer.module.css';
 
 type Filter = 'all' | ProgramCategory;
@@ -21,23 +21,7 @@ export default function ProgramExplorer() {
           </button>
         ))}
       </div>
-      <div className={s.grid}>
-        {shown.map(p => {
-          const { href, external, cta } = programHref(p);
-          const body = (
-            <>
-              <span className={s.cat}>{PROGRAM_CATEGORIES[p.category]}</span>
-              <h3>{p.name}</h3>
-              {p.meta && <span className={s.meta}>{p.meta}</span>}
-              <span className={s.more}>{cta} →</span>
-            </>
-          );
-          const style = { '--bg': `url('${img(p.image)}')` } as React.CSSProperties;
-          return external
-            ? <a key={p.name} className={s.card} style={style} href={href} target="_blank" rel="noopener">{body}</a>
-            : <Link key={p.name} className={s.card} style={style} href={href}>{body}</Link>;
-        })}
-      </div>
+      <ProgramCards programs={shown} />
     </>
   );
 }

@@ -6,7 +6,7 @@ import type { ProgramDetail } from '../data';
 const eyebrow = 'Mountaineering Expedition';
 
 /** The two ways we support a climb, shown as cards on every expedition page */
-const SERVICE_LEVELS: NonNullable<ProgramDetail['formats']> = [
+export const SERVICE_LEVELS: NonNullable<ProgramDetail['formats']> = [
   {
     name: 'Base camp service',
     length: 'For self-sufficient teams',
@@ -33,7 +33,7 @@ const CLOSING: ProgramDetail['closing'] = {
   ],
 };
 
-const SERVICES = [
+export const EXPEDITION_SERVICES = [
   'Expedition permit & liaison officer',
   'Ministry of Tourism briefing & paperwork',
   'Domestic flights or road transport',
@@ -43,7 +43,7 @@ const SERVICES = [
   'Satellite phone & helicopter rescue arrangements',
 ];
 
-const shared = { formatsTitle: 'Levels of service', formats: SERVICE_LEVELS, closing: CLOSING, noun: 'expedition', servicesTitle: 'Every expedition includes', services: SERVICES };
+const shared = { formatsTitle: 'Levels of service', formats: SERVICE_LEVELS, closing: CLOSING, noun: 'expedition', servicesTitle: 'Every expedition includes', services: EXPEDITION_SERVICES };
 
 export const EXPEDITION_DETAILS: Record<string, ProgramDetail> = {
   'k2-expedition': {

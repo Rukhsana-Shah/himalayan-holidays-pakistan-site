@@ -4,7 +4,7 @@ import type { ProgramDetail } from '../data';
 
 const eyebrow = 'Tour';
 
-const TOUR_SERVICES = [
+export const TOUR_SERVICES = [
   'Meet & assist at the airport',
   'Hotels throughout, twin share',
   'Private car, van or jeep with driver',

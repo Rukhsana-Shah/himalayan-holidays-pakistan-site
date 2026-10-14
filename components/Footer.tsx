@@ -18,6 +18,8 @@ export default function Footer() {
               <li><Link href="/founder">Our Founder</Link></li>
               <li><Link href="/why-us">Why Us</Link></li>
               <li><Link href="/programs">Programs</Link></li>
+              <li><Link href="/tours">Tours</Link></li>
+              <li><Link href="/expeditions">Expeditions</Link></li>
               <li><Link href="/services">Services</Link></li>
               <li><Link href="/corporate-events">Corporate Events</Link></li>
               <li><Link href="/contact">Contact Us</Link></li>

@@ -6,7 +6,7 @@ import FactBar from '@/components/FactBar';
 import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
 import PhotoCredits from '@/components/PhotoCredits';
-import { PROGRAMS, PROGRAM_DETAILS, enquiryHref } from '@/lib/data';
+import { PROGRAMS, PROGRAM_DETAILS, enquiryHref, type ProgramCategory } from '@/lib/data';
 import s from './page.module.css';
 
 type Params = { slug: string };
@@ -17,6 +17,12 @@ export const dynamicParams = false;
 export function generateStaticParams(): Params[] {
   return Object.keys(PROGRAM_DETAILS).map(slug => ({ slug }));
 }
+
+/** Tours and expeditions have their own landing pages; other programs go back to /programs */
+const CATEGORY_CRUMBS: Partial<Record<ProgramCategory, { label: string; href: string }>> = {
+  tour: { label: 'Tours', href: '/tours' },
+  expedition: { label: 'Expeditions', href: '/expeditions' },
+};
 
 const lookup = (slug: string) => {
   const detail = PROGRAM_DETAILS[slug];
@@ -42,7 +48,7 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
         eyebrow={detail.eyebrow}
         title={program.name}
         intro={detail.intro}
-        crumbs={[{ label: 'Programs', href: '/programs' }, { label: program.name }]}
+        crumbs={[CATEGORY_CRUMBS[program.category] ?? { label: 'Programs', href: '/programs' }, { label: program.name }]}
       />
 
       <FactBar facts={detail.facts} />

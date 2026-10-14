@@ -17,13 +17,14 @@ export const CONTACT = {
   altEmail: 'holidays@apollo.net.pk',
 };
 
-// About Pakistan, Services, Compare and FAQ are linked from the footer and the travel guide
+// Founder, About Pakistan, Services, Compare and FAQ are linked from the footer and the travel guide
 export const NAV: { href: string; label: string }[] = [
   { href: '/destinations', label: 'Destinations' },
+  { href: '/tours', label: 'Tours' },
+  { href: '/expeditions', label: 'Expeditions' },
   { href: '/programs', label: 'Programs' },
   { href: '/travel-guide', label: 'Travel Guide' },
   { href: '/why-us', label: 'Why Us' },
-  { href: '/founder', label: 'Founder' },
   { href: '/gallery', label: 'Gallery' },
   { href: '/contact', label: 'Contact' },
 ];
