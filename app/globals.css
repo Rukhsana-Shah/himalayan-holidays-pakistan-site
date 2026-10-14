@@ -115,7 +115,7 @@ footer .logo{color:#fff;margin-bottom:16px}
 .copyright{border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding-top:24px;text-align:center;font-size:.85rem}
 
 /* Responsive */
-/* Eight nav links plus the Plan Your Trip button need ~1260px on one line; below that, use the slide-out menu */
+/* Seven nav links plus the Plan Your Trip button need ~1260px on one line; below that, use the slide-out menu */
 @media (max-width:1260px){
   .hamburger{display:flex;position:relative;z-index:101}
   .nav-links{position:fixed;top:0;right:0;width:78%;max-width:320px;height:100vh;background:#fff;flex-direction:column;padding:96px 32px;gap:22px;box-shadow:var(--shadow-lg);transition:transform .3s,visibility .3s;transform:translateX(100%);visibility:hidden}

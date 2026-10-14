@@ -35,8 +35,6 @@
 .photos a{display:block;border-radius:var(--radius);overflow:hidden}
 .photos img{width:100%;height:220px;object-fit:cover;transition:transform .4s}
 .photos a:hover img{transform:scale(1.05)}
-.more{font-weight:600;color:var(--teal)}
-.more:hover{color:var(--saffron)}
 
 @media (max-width:1024px){
   .lessons{grid-template-columns:1fr 1fr}

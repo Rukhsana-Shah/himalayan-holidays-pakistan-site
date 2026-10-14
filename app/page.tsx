@@ -176,7 +176,6 @@ export default function Home() {
             <h2 className="title">Moments from our camps &amp; events</h2>
           </div>
           <PhotoGrid photos={HOME_PHOTOS} className={s.galleryGrid} />
-          <p className="center" style={{ marginTop: 36 }}><Link className="btn btn-teal" href="/gallery">View Full Gallery →</Link></p>
         </div>
       </section>
 

@@ -271,9 +271,6 @@ export default function CorporateEvents() {
             <h2 className="title">From our event camps</h2>
           </div>
           <PhotoGrid photos={EVENT_PHOTOS} className={s.photos} sizes="(max-width: 900px) 50vw, 25vw" />
-          <div className="center">
-            <Link className={s.more} href="/gallery">See the full gallery →</Link>
-          </div>
         </div>
       </section>
 

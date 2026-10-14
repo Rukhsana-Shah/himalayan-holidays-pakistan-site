@@ -25,7 +25,6 @@ export const NAV: { href: string; label: string }[] = [
   { href: '/programs', label: 'Programs' },
   { href: '/travel-guide', label: 'Travel Guide' },
   { href: '/why-us', label: 'Why Us' },
-  { href: '/gallery', label: 'Gallery' },
   { href: '/contact', label: 'Contact' },
 ];
 
