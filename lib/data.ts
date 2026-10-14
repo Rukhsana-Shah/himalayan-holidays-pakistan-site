@@ -5,6 +5,7 @@ import { TREK_DETAILS } from './programs/treks';
 import { FAMILY_DETAILS } from './programs/family';
 import { SPECIAL_DETAILS } from './programs/special';
 import { EXPEDITION_DETAILS } from './programs/expeditions';
+import { TOUR_DETAILS } from './programs/tours';
 
 export const LIVE_SITE = 'https://www.himalayanholidays.com.pk/';
 
@@ -62,9 +63,10 @@ export const findRegion = (key: RegionKey) => REGIONS.find(r => r.key === key)!;
 
 /* ----------------------------------------------------------------- Programs */
 
-export type ProgramCategory = 'trek' | 'expedition' | 'family' | 'special' | 'logistics';
+export type ProgramCategory = 'tour' | 'trek' | 'expedition' | 'family' | 'special' | 'logistics';
 
 export const PROGRAM_CATEGORIES: Record<ProgramCategory, string> = {
+  tour: 'Tours',
   trek: 'Trekking',
   expedition: 'Mountaineering Expeditions',
   family: 'Family Holidays',
@@ -114,6 +116,14 @@ export const PROGRAMS: Program[] = [
   { name: 'Pastore Peak & K-2 Base Camp', image: 'hh-boulder-valley.jpg', category: 'expedition', slug: 'pastore-peak-expedition', meta: '6,209 m · c. 24 days' },
   { name: 'Trango Towers Big-Wall Expedition', image: 'hh-mountain-valley.jpg', category: 'expedition', slug: 'trango-towers-expedition', meta: '6,286 m · 35 – 45 days' },
 
+  { name: 'Hunza Blossom & Autumn Colours Tour', image: 'hh-green-valley.jpg', category: 'tour', slug: 'hunza-blossom-autumn', meta: '10 days · April & late October' },
+  { name: 'Skardu & Baltistan Tour', image: 'hh-cold-desert-jeep.jpg', category: 'tour', slug: 'skardu-baltistan', meta: '10 days · Easy' },
+  { name: 'Northern Pakistan Grand Tour', image: 'hh-river-town.jpg', category: 'tour', slug: 'northern-pakistan-grand-tour', meta: '17 days · Chitral to Skardu' },
+  { name: 'Kalash Valleys Festival Tour', image: 'hh-pine-valley-trail.jpg', category: 'tour', slug: 'kalash-festivals', meta: '9 days · May, August, December' },
+  { name: 'Shandur Polo Festival', image: 'hh-meadow-camp.jpg', category: 'tour', slug: 'shandur-polo-festival', meta: '10 days · Early July' },
+  { name: 'Gandhara Buddhist Trail', image: 'hh-rock-carvings.jpg', category: 'tour', slug: 'gandhara-buddhist-trail', meta: '10 days · Taxila to Chilas' },
+  { name: 'Sikh Heritage Tour', image: 'dest-lahore.jpg', category: 'tour', slug: 'sikh-heritage-tour', meta: '7 days · Year round' },
+  { name: 'Southern Pakistan Heritage Tour', image: 'dest-moenjodaro.jpg', category: 'tour', slug: 'southern-pakistan-heritage', meta: '13 days · Lahore to Karachi' },
 
   { name: 'Children Outdoor Education', image: 'hh-004.jpg', category: 'family', slug: 'children-outdoor-education', livePage: 'ChildrenOutdoorEducation.html' },
   { name: 'Bushfire Awareness', image: 'hh-022.jpg', category: 'family', slug: 'bushfire-awareness', livePage: 'BushfireAwareness.html' },
@@ -132,7 +142,7 @@ export const PROGRAMS: Program[] = [
   { name: 'Snow Leopard Photo Safari', image: 'prog-leopard.jpg', category: 'special', slug: 'snow-leopard-photo-safari', livePage: 'snowleopardphotosafari.html' },
   { name: 'Endangered Species', image: 'hh-markhor.jpg', category: 'special', slug: 'endangered-species', livePage: 'EndangeredSpecies.html' },
   { name: 'Wildlife Photo Hunting', image: 'prog-bear.jpg', category: 'special', slug: 'wildlife-photography', livePage: 'WildlifePhotoHunting.html' },
-  { name: 'Mountain Biking', image: 'prog-mtb.jpg', category: 'special' },
+  { name: 'Karakoram Highway by Bike', image: 'prog-mtb.jpg', category: 'special', slug: 'karakoram-highway-cycling', meta: '13 days · Support jeep' },
   { name: 'Bird Watching', image: 'prog-birds.jpg', category: 'special' },
   { name: 'Winter Ski Tours', image: 'prog-ski.jpg', category: 'special' },
 
@@ -273,7 +283,7 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
   },
 };
 
-Object.assign(PROGRAM_DETAILS, TREK_DETAILS, EXPEDITION_DETAILS, FAMILY_DETAILS, SPECIAL_DETAILS);
+Object.assign(PROGRAM_DETAILS, TREK_DETAILS, EXPEDITION_DETAILS, TOUR_DETAILS, FAMILY_DETAILS, SPECIAL_DETAILS);
 
 /* ----------------------------------------------------------------- Services */
 

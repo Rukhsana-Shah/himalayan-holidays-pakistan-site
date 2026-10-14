@@ -97,6 +97,14 @@ export const CANDIDATES: Candidate[] = [
   { name: 'Patundas Meadows Trek', interests: ['trekking', 'mountains', 'family'], days: 12, daysLabel: '12 days', months: SUMMER, season: 'May – October', pace: 'balanced', grade: 'Moderate' },
   { name: 'Nangma Valley Trek', interests: ['trekking', 'mountains'], days: 12, daysLabel: '12 days', months: [6, 7, 8, 9], season: 'June – September', pace: 'balanced', grade: 'Easy – moderate' },
   { name: 'Tirich Mir Base Camp Trek', interests: ['trekking'], days: 16, daysLabel: '16 days', months: [7, 8, 9], season: 'July – September', pace: 'active', grade: 'Moderate – strenuous' },
+  { name: 'Hunza Blossom & Autumn Colours Tour', interests: ['mountains', 'family'], days: 10, daysLabel: '10 days', months: [4, 10, 11], season: 'April or late October', pace: 'relaxed', grade: 'Sightseeing by road' },
+  { name: 'Skardu & Baltistan Tour', interests: ['mountains', 'heritage'], days: 10, daysLabel: '10 days', months: SUMMER, season: 'May – October', pace: 'relaxed', grade: 'Sightseeing, short walks' },
+  { name: 'Northern Pakistan Grand Tour', interests: ['mountains', 'heritage'], days: 17, daysLabel: '17 days', months: [6, 7, 8, 9], season: 'June – September', pace: 'relaxed', grade: 'Sightseeing by road' },
+  { name: 'Kalash Valleys Festival Tour', interests: ['heritage', 'mountains'], days: 9, daysLabel: '9 days', months: [5, 8, 12], season: 'May, August & December festivals', pace: 'relaxed', grade: 'Sightseeing' },
+  { name: 'Shandur Polo Festival', interests: ['heritage', 'mountains'], days: 10, daysLabel: '10 days', months: [7], season: 'Early July', pace: 'relaxed', grade: 'Sightseeing & camping' },
+  { name: 'Gandhara Buddhist Trail', interests: ['heritage'], days: 10, daysLabel: '10 days', months: [3, 4, 5, 9, 10, 11], season: 'Spring & autumn', pace: 'relaxed', grade: 'Sightseeing' },
+  { name: 'Sikh Heritage Tour', interests: ['heritage'], days: 7, daysLabel: '7 days', season: 'Year round', pace: 'relaxed', grade: 'Sightseeing' },
+  { name: 'Southern Pakistan Heritage Tour', interests: ['heritage', 'desert'], days: 13, daysLabel: '13 days', months: [11, 12, 1, 2, 3], season: 'November – March', pace: 'relaxed', grade: 'Sightseeing by road' },
   { name: 'White Water Rafting', interests: ['family'], days: 1, daysLabel: 'Half day', season: 'Depends on the river', pace: 'active', grade: 'Family to grade 5' },
 ];
 
