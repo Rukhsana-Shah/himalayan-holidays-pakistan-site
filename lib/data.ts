@@ -4,6 +4,7 @@ import type { RegionKey } from './destinations';
 import { TREK_DETAILS } from './programs/treks';
 import { FAMILY_DETAILS } from './programs/family';
 import { SPECIAL_DETAILS } from './programs/special';
+import { EXPEDITION_DETAILS } from './programs/expeditions';
 
 export const LIVE_SITE = 'https://www.himalayanholidays.com.pk/';
 
@@ -61,10 +62,11 @@ export const findRegion = (key: RegionKey) => REGIONS.find(r => r.key === key)!;
 
 /* ----------------------------------------------------------------- Programs */
 
-export type ProgramCategory = 'trek' | 'family' | 'special' | 'logistics';
+export type ProgramCategory = 'trek' | 'expedition' | 'family' | 'special' | 'logistics';
 
 export const PROGRAM_CATEGORIES: Record<ProgramCategory, string> = {
   trek: 'Trekking',
+  expedition: 'Mountaineering Expeditions',
   family: 'Family Holidays',
   special: 'Special Interest',
   logistics: 'Trip Organization',
@@ -102,6 +104,15 @@ export const PROGRAMS: Program[] = [
   { name: 'Patundas Meadows Trek', image: 'hh-trek-hunza-group.jpg', category: 'trek', slug: 'patundas-meadows', meta: '12 days · Moderate' },
   { name: 'Nangma Valley Trek', image: 'hh-glacial-river.jpg', category: 'trek', slug: 'nangma-valley', meta: '12 days · Easy – moderate' },
   { name: 'Tirich Mir Base Camp Trek', image: 'hh-high-valley-trail.jpg', category: 'trek', slug: 'tirich-mir-base-camp', meta: '16 days · Moderate – strenuous' },
+
+  { name: 'K-2 Expedition', image: 'hh-range-first-light.jpg', category: 'expedition', slug: 'k2-expedition', meta: '8,611 m · c. 60 days' },
+  { name: 'Broad Peak Expedition', image: 'hh-moraine-valley.jpg', category: 'expedition', slug: 'broad-peak-expedition', meta: '8,051 m · c. 45 days' },
+  { name: 'Gasherbrum I & II Expedition', image: 'hh-high-camp-dawn.jpg', category: 'expedition', slug: 'gasherbrum-expedition', meta: '8,080 m & 8,035 m · 45 – 55 days' },
+  { name: 'Nanga Parbat Expedition', image: 'hh-peaks-dawn.jpg', category: 'expedition', slug: 'nanga-parbat-expedition', meta: '8,126 m · c. 45 days' },
+  { name: 'Spantik Expedition', image: 'hh-glaciated-ridge.jpg', category: 'expedition', slug: 'spantik-expedition', meta: '7,027 m · c. 30 days' },
+  { name: 'Laila Peak Expedition', image: 'hh-trek-snow-group.jpg', category: 'expedition', slug: 'laila-peak-expedition', meta: '6,096 m · c. 23 days' },
+  { name: 'Pastore Peak & K-2 Base Camp', image: 'hh-boulder-valley.jpg', category: 'expedition', slug: 'pastore-peak-expedition', meta: '6,209 m · c. 24 days' },
+  { name: 'Trango Towers Big-Wall Expedition', image: 'hh-mountain-valley.jpg', category: 'expedition', slug: 'trango-towers-expedition', meta: '6,286 m · 35 – 45 days' },
 
 
   { name: 'Children Outdoor Education', image: 'hh-004.jpg', category: 'family', slug: 'children-outdoor-education', livePage: 'ChildrenOutdoorEducation.html' },
@@ -262,7 +273,7 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
   },
 };
 
-Object.assign(PROGRAM_DETAILS, TREK_DETAILS, FAMILY_DETAILS, SPECIAL_DETAILS);
+Object.assign(PROGRAM_DETAILS, TREK_DETAILS, EXPEDITION_DETAILS, FAMILY_DETAILS, SPECIAL_DETAILS);
 
 /* ----------------------------------------------------------------- Services */
 
