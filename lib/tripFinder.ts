@@ -90,6 +90,13 @@ export const CANDIDATES: Candidate[] = [
   { name: 'Indus River Boat Safari', interests: ['desert', 'wildlife'], days: 5, daysLabel: '5 days', months: COOL, season: 'Winter, best for birds', pace: 'relaxed', grade: 'Boats & camps' },
   { name: 'Soon and Sakesar', interests: ['family', 'mountains'], days: 3, daysLabel: '3 days', season: 'On request', pace: 'relaxed', grade: 'Easy' },
   { name: 'Day Trip to Khewra Salt Mines', interests: ['family', 'heritage'], days: 1, daysLabel: '1 day', season: 'Year round', pace: 'relaxed', grade: 'Easy' },
+  { name: 'K-2 Base Camp & Gondogoro La Trek', interests: ['trekking'], days: 21, daysLabel: '21 days', months: [6, 7, 8], season: 'Mid-June – August', pace: 'active', grade: 'Strenuous, glacier pass' },
+  { name: 'Snow Lake & Hispar La Trek', interests: ['trekking'], days: 22, daysLabel: '22 days', months: [6, 7, 8], season: 'June – August', pace: 'active', grade: 'Strenuous, roped glacier travel' },
+  { name: 'Fairy Meadows & Nanga Parbat Base Camp', interests: ['trekking', 'mountains'], days: 9, daysLabel: '9 days', months: [5, 6, 7, 8, 9, 10], season: 'May – October', pace: 'balanced', grade: 'Easy – moderate' },
+  { name: 'Rash Lake Trek', interests: ['trekking', 'mountains'], days: 14, daysLabel: '14 days', months: [6, 7, 8, 9], season: 'June – September', pace: 'active', grade: 'Moderate, steep climb' },
+  { name: 'Patundas Meadows Trek', interests: ['trekking', 'mountains', 'family'], days: 12, daysLabel: '12 days', months: SUMMER, season: 'May – October', pace: 'balanced', grade: 'Moderate' },
+  { name: 'Nangma Valley Trek', interests: ['trekking', 'mountains'], days: 12, daysLabel: '12 days', months: [6, 7, 8, 9], season: 'June – September', pace: 'balanced', grade: 'Easy – moderate' },
+  { name: 'Tirich Mir Base Camp Trek', interests: ['trekking'], days: 16, daysLabel: '16 days', months: [7, 8, 9], season: 'July – September', pace: 'active', grade: 'Moderate – strenuous' },
   { name: 'White Water Rafting', interests: ['family'], days: 1, daysLabel: 'Half day', season: 'Depends on the river', pace: 'active', grade: 'Family to grade 5' },
 ];
 

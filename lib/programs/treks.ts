@@ -3,7 +3,7 @@
 
 import type { ProgramDetail } from '../data';
 
-const eyebrow = 'Expedition / Trekking';
+const eyebrow = 'Trekking';
 
 export const TREK_DETAILS: Record<string, ProgramDetail> = {
   'karakoram-highway': {
@@ -412,6 +412,267 @@ export const TREK_DETAILS: Record<string, ProgramDetail> = {
       'Ponies to carry all equipment & luggage',
       'Cook & camp crew — all meals on trek',
       'Two-person tents, kitchen, mess & toilet tents',
+    ],
+  },
+
+  /* ------------------------------------------------------ Further trekking routes */
+
+  'k2-gondogoro-la': {
+    eyebrow,
+    intro: 'Up the Baltoro to Concordia and K-2 Base Camp, then out over the Gondogoro La into the Hushe valley instead of retracing your steps.',
+    hero: 'hh-glacier-break.jpg',
+    facts: [
+      { value: '21 days', label: 'Duration' },
+      { value: 'Strenuous', label: 'Grade' },
+      { value: 'c. 5,600 m', label: 'Gondogoro La' },
+      { value: 'Mid-June – August', label: 'Pass season' },
+    ],
+    overviewTitle: 'The Baltoro circuit',
+    overview: [
+      'The classic way to K-2 is an out-and-back walk along the Baltoro glacier. This route turns it into a loop. After Concordia and K-2 Base Camp we head up the Vigne glacier to Ali Camp and cross the Gondogoro La, a high glaciated pass with one of the finest viewpoints in the Karakoram: K-2, Broad Peak and the Gasherbrums in a single sweep.',
+      'The crossing starts in the small hours, when the snow is firm, and uses fixed ropes on the steep descent. Our guides fix the lines and rope the group where needed. You need to be fit and comfortable on crampons; previous experience on snow is a real advantage.',
+      'The descent through Khuspang and Saicho brings you down to Hushe, the last village below Masherbrum, and a road back to Skardu.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad & Skardu', text: 'Arrive in Islamabad for briefings and permits, fly to Skardu, and spend a day there while the crew packs supplies.' },
+      { day: 'Day 4', title: 'Jeep to Askole', text: 'A long jeep ride up the Braldu gorge to Askole, the last village, and on to the first camp.' },
+      { day: 'Days 5 – 7', title: 'Jhola, Paiju & Khoburtse', text: 'Along the Braldu to Paiju, below the Trango and Cathedral towers, then onto the Baltoro glacier itself.' },
+      { day: 'Days 8 – 9', title: 'Urdukas', text: 'A grassy camp above the ice and a rest day for acclimatization, with Masherbrum and Paiju Peak in view.' },
+      { day: 'Days 10 – 11', title: 'Goro & Concordia', text: 'Up the glacier past Gasherbrum IV to Concordia, where the Baltoro and Godwin-Austen glaciers meet.' },
+      { day: 'Day 12', title: 'K-2 Base Camp', text: 'A long day to K-2 Base Camp and the Gilkey Memorial, then back to camp.' },
+      { day: 'Days 13 – 14', title: 'Ali Camp', text: 'Up the Vigne glacier to Ali Camp, the high camp below the pass.' },
+      { day: 'Days 15 – 16', title: 'Over the Gondogoro La', text: 'An early start over the pass and down fixed ropes to Khuspang. A spare day is held here for bad weather.' },
+      { day: 'Days 17 – 18', title: 'Saicho & Hushe', text: 'Down the Gondogoro valley through meadows and willow groves to Hushe, then by road to Skardu.' },
+      { day: 'Days 19 – 21', title: 'Islamabad & departure', text: 'Fly to Islamabad, with a contingency day for weather, then onward travel.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Flights between Islamabad & Skardu',
+      'Hotels in Islamabad & Skardu',
+      'Trekking permits & national park fees',
+      'Licensed guide, cook, porters & camp crew',
+      'Rope fixing on the Gondogoro La',
+      'Tents, kitchen & camping equipment',
+      'Satellite phone & emergency evacuation arrangements',
+    ],
+  },
+
+  'snow-lake-hispar-la': {
+    eyebrow,
+    intro: 'The Biafo and Hispar glaciers — together the longest ice corridor outside the polar regions — joined at Snow Lake and the Hispar La.',
+    hero: 'hh-glacier-moraine.jpg',
+    facts: [
+      { value: '22 days', label: 'Duration' },
+      { value: 'Strenuous', label: 'Grade' },
+      { value: '5,151 m', label: 'Hispar La' },
+      { value: 'June – August', label: 'Best season' },
+    ],
+    overviewTitle: 'From Baltistan to Nagar over the ice',
+    overview: [
+      'This is one of the great wilderness journeys of the Karakoram. We walk the full length of the Biafo glacier from Askole, past the granite spires around Baintha, to Snow Lake — a vast basin of snow ringed by peaks. From there we climb to the Hispar La and descend the Hispar glacier into the Nagar valley, coming out close to Hunza.',
+      'Above Baintha the route is on snow-covered glacier, where the whole party travels roped together. It suits fit, experienced trekkers who are happy with long days and several nights camped on the ice. There are no villages for almost two weeks, so the crew carries everything.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad & Skardu', text: 'Arrival, permits and the flight to Skardu, with a day to prepare.' },
+      { day: 'Day 4', title: 'Askole', text: 'By jeep up the Shigar and Braldu valleys to Askole.' },
+      { day: 'Days 5 – 8', title: 'The lower Biafo', text: 'Onto the Biafo glacier via Namla and Mango to Baintha, a meadow camp with a rest day for acclimatization.' },
+      { day: 'Days 9 – 11', title: 'To Snow Lake', text: 'Roped travel on the upper glacier through Marpogoro and Karpogoro into the Snow Lake basin.' },
+      { day: 'Days 12 – 13', title: 'Over the Hispar La', text: 'Up to camp on the pass, then down to Kani Basa on the Hispar side.' },
+      { day: 'Days 14 – 17', title: 'The Hispar glacier', text: 'Down the long Hispar glacier past summer pastures to Hispar village.' },
+      { day: 'Days 18 – 19', title: 'Hunza', text: 'Jeep to Karimabad for a well-earned rest, with time for Baltit and Altit forts.' },
+      { day: 'Days 20 – 22', title: 'Islamabad & departure', text: 'Back to Islamabad by air from Gilgit or by road, with a contingency day.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Flight to Skardu & road return from Hunza',
+      'Hotels in Islamabad, Skardu & Karimabad',
+      'Trekking permits',
+      'Licensed guide, cook, porters & camp crew',
+      'Ropes & glacier safety equipment',
+      'Tents, kitchen & camping equipment',
+      'Satellite phone & emergency evacuation arrangements',
+    ],
+  },
+
+  'fairy-meadows-base-camp': {
+    eyebrow,
+    intro: 'A short, easy trek to the meadows and forests beneath the north face of Nanga Parbat, the ninth-highest mountain on earth.',
+    hero: 'hh-fairy-meadows-lake.jpg',
+    facts: [
+      { value: '9 days', label: 'Duration' },
+      { value: 'Easy – moderate', label: 'Grade' },
+      { value: '3,300 m', label: 'Fairy Meadows' },
+      { value: 'May – October', label: 'Best season' },
+    ],
+    overviewTitle: 'The Rakhiot face',
+    overview: [
+      'Fairy Meadows is a grassy clearing in pine forest at about 3,300 m, looking straight up at the Rakhiot face of Nanga Parbat. Getting there is half the fun: a jeep track climbs out of the Indus gorge from Raikot Bridge to Tato, and a two- to three-hour walk leads up to the meadows.',
+      'From there an easy day hike follows the edge of the Rakhiot glacier past Beyal to the viewpoint at the old base camp. It is a good first trek in Pakistan, and a fine add-on to a Hunza or Karakoram Highway tour. We stay in log cabins at the meadows or camp, as you prefer.',
+    ],
+    itinerary: [
+      { day: 'Day 1', title: 'Islamabad', text: 'Arrive and transfer to the hotel; afternoon sightseeing if you wish.' },
+      { day: 'Day 2', title: 'To Chilas', text: 'By road up the Karakoram Highway (or over the Babusar Pass in summer) to Chilas.' },
+      { day: 'Day 3', title: 'Fairy Meadows', text: 'Drive to Raikot Bridge, jeep to Tato, and walk up through the forest to Fairy Meadows.' },
+      { day: 'Day 4', title: 'Beyal & the base camp viewpoint', text: 'A gentle hike past Beyal to the moraine viewpoint below Nanga Parbat, and back.' },
+      { day: 'Day 5', title: 'A free day', text: 'Explore the forest, photograph the dawn on the face, or walk up toward the Rakhiot glacier.' },
+      { day: 'Day 6', title: 'Down to Naran or Chilas', text: 'Walk down to Tato, jeep to the highway, and drive on.' },
+      { day: 'Days 7 – 9', title: 'Islamabad & departure', text: 'Return to Islamabad, with a spare day in hand for the mountain roads.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Meet & assist at Islamabad airport',
+      'Hotels & log cabins at Fairy Meadows',
+      'Transport, including jeeps to Tato',
+      'Local guide & porters',
+      'All meals on the trek',
+      'Emergency evacuation arrangements',
+    ],
+  },
+
+  'rash-lake': {
+    eyebrow,
+    intro: 'A short, steep trek from Hopar in Nagar to one of the highest lakes in Pakistan, facing Spantik, Malubiting and the peaks above the Barpu glacier.',
+    hero: 'hh-trek-ice-wall.jpg',
+    facts: [
+      { value: '14 days', label: 'Duration' },
+      { value: 'Moderate', label: 'Grade' },
+      { value: 'c. 4,700 m', label: 'Rash Lake' },
+      { value: 'June – September', label: 'Best season' },
+    ],
+    overviewTitle: 'Above the Barpu glacier',
+    overview: [
+      'Rash Lake sits on a ridge high above the Barpu glacier, on the Nagar side of the Hunza valley. The trek starts at Hopar, crosses the glacier to shepherds’ summer settlements, and then climbs a steep, sustained path to the lake. On a clear morning the view runs from Spantik and Malubiting to the distant Hunza peaks.',
+      'It is a compact trek — four nights out — but the climb to the lake is real work, so we take it slowly and allow a free day at the top. Fit trekkers can walk up the ridge above the lake for a still wider view. The trip also leaves time for Karimabad and the villages of upper Hunza.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad to Hunza', text: 'Two days north by road via Chilas, arriving in Karimabad.' },
+      { day: 'Day 4', title: 'Hopar & the Barpu glacier', text: 'Jeep to Hopar, cross the glacier and walk up to the first pasture camp.' },
+      { day: 'Day 5', title: 'Chidin Harai', text: 'A steep climb to the high camp below the lake.' },
+      { day: 'Days 6 – 7', title: 'Rash Lake', text: 'Up to the lake, with a free day for the ridge walk and photographs.' },
+      { day: 'Days 8 – 9', title: 'Down to Hopar', text: 'Descend through the pastures and recross the glacier to Hopar, then back to Karimabad.' },
+      { day: 'Days 10 – 11', title: 'Hunza', text: 'Baltit and Altit forts, Attabad Lake, Passu and the Hussaini suspension bridge.' },
+      { day: 'Days 12 – 14', title: 'Islamabad & departure', text: 'Drive south via Naran and Taxila, then onward travel.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Hotels in Islamabad, Chilas & Karimabad',
+      'Private transport & jeeps',
+      'Licensed guide, cook & porters',
+      'Tents, kitchen & camping equipment',
+      'All meals on the trek',
+      'Emergency evacuation arrangements',
+    ],
+  },
+
+  'patundas-meadows': {
+    eyebrow,
+    intro: 'Across the Passu glacier to a high grazing plateau between the Passu and Batura glaciers, with the Passu Cones across the valley.',
+    hero: 'hh-trek-hunza-group.jpg',
+    facts: [
+      { value: '12 days', label: 'Duration' },
+      { value: 'Moderate', label: 'Grade' },
+      { value: 'c. 4,100 m', label: 'Patundas camp' },
+      { value: 'May – October', label: 'Best season' },
+    ],
+    overviewTitle: 'Upper Hunza from above',
+    overview: [
+      'Patundas is a broad pasture above the village of Passu, wedged between two great glaciers. From the top you look down on both, across to the jagged Passu Cones and up to Passu Sar, Shishpar and the Batura peaks.',
+      'The walk is short and mostly easy. The one testing section is the crossing of the Passu glacier, where our guide picks a route through the ice and uses a rope on the steeper banks. It is a good choice for active families and first-time trekkers who want a real glacier day.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad to Hunza', text: 'North by road via Chilas into the Hunza valley.' },
+      { day: 'Day 4', title: 'Borith Lake & Passu', text: 'Up the valley to Borith Lake and a first camp above the Passu glacier.' },
+      { day: 'Day 5', title: 'Across the Passu glacier', text: 'A guided glacier crossing to a camp on the far bank.' },
+      { day: 'Days 6 – 7', title: 'Patundas', text: 'A steep climb onto the plateau, with a free day to walk to the viewpoints.' },
+      { day: 'Day 8', title: 'Down to Passu', text: 'Descend to Passu village and a hotel.' },
+      { day: 'Day 9', title: 'Karimabad', text: 'Baltit and Altit forts and the old village lanes.' },
+      { day: 'Days 10 – 12', title: 'Islamabad & departure', text: 'South via Naran and Taxila, then onward travel.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Hotels in Islamabad, Passu & Karimabad',
+      'Private transport throughout',
+      'Licensed guide, cook & porters',
+      'Ropes for the glacier crossing',
+      'Tents, kitchen & camping equipment',
+      'All meals on the trek',
+    ],
+  },
+
+  'nangma-valley': {
+    eyebrow,
+    intro: 'A short trek from Kanday near Khaplu into a valley of huge granite walls, often called the Yosemite of Pakistan.',
+    hero: 'hh-glacial-river.jpg',
+    facts: [
+      { value: '12 days', label: 'Duration' },
+      { value: 'Easy – moderate', label: 'Grade' },
+      { value: 'c. 4,400 m', label: 'Highest point' },
+      { value: 'June – September', label: 'Best season' },
+    ],
+    overviewTitle: 'Granite walls above Khaplu',
+    overview: [
+      'Nangma is a side valley of the Hushe, reached from the village of Kanday. Its meadows are hemmed in by smooth granite towers — Amin Brakk, Shingu Charpa and their neighbours — that draw big-wall climbers from around the world.',
+      'Trekkers come for the scenery and the quiet: summer pastures, shepherds’ huts and long days without other groups. The walking is short and the gradients gentle, with a longer day hike toward the foot of Amin Brakk for those who want it. Khaplu, with its restored palace and old mosque, makes a fine base either side of the trek.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad & Skardu', text: 'Fly to Skardu and spend a day on the town, Kharpocho fort and Satpara Lake.' },
+      { day: 'Day 4', title: 'Khaplu', text: 'Along the Shyok river to Khaplu, its palace and the Chaqchan mosque.' },
+      { day: 'Day 5', title: 'Kanday & Mingulu Broq', text: 'Drive to Kanday and walk up into the valley to the first pasture camp.' },
+      { day: 'Days 6 – 7', title: 'Nangma meadows', text: 'On to the meadow camp below the granite walls, with a day hike toward Amin Brakk.' },
+      { day: 'Day 8', title: 'Back to Kanday', text: 'Walk down to the village.' },
+      { day: 'Day 9', title: 'Skardu', text: 'Back to Skardu by road.' },
+      { day: 'Days 10 – 12', title: 'Islamabad & departure', text: 'Fly to Islamabad, with a contingency day for the weather.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Flights between Islamabad & Skardu',
+      'Hotels in Skardu & Khaplu',
+      'Trekking permits',
+      'Licensed guide, cook & porters',
+      'Tents, kitchen & camping equipment',
+      'All meals on the trek',
+    ],
+  },
+
+  'tirich-mir-base-camp': {
+    eyebrow,
+    intro: 'Through the remote Tirich valley in Chitral to the base camp of Tirich Mir, at 7,708 m the highest peak of the Hindukush.',
+    hero: 'hh-high-valley-trail.jpg',
+    facts: [
+      { value: '16 days', label: 'Duration' },
+      { value: 'Moderate – strenuous', label: 'Grade' },
+      { value: 'c. 4,700 m', label: 'Base camp' },
+      { value: 'July – September', label: 'Best season' },
+    ],
+    overviewTitle: 'The king of the Hindukush',
+    overview: [
+      'Tirich Mir towers over Chitral town, yet few visitors ever reach its foot. This trek crosses the Zani Pass for a classic view of the mountain, drops into the Tirich valley, and follows it up past summer villages and pastures to the base camp beside the Tirich glacier.',
+      'Chitral is a different world from the Karakoram — greener, quieter and very little trekked. We begin with a day in the Kalash valleys, and travel north through the Swat valley and the Lowari tunnel, or fly to Chitral when the weather allows.',
+    ],
+    itinerary: [
+      { day: 'Days 1 – 3', title: 'Islamabad to Chitral', text: 'By road via Takht-i-Bahi and Swat, through the Lowari tunnel to Chitral.' },
+      { day: 'Day 4', title: 'The Kalash valleys', text: 'A day among the Kalash people of Bumburet or Rumbur.' },
+      { day: 'Day 5', title: 'Over the Zani Pass', text: 'Drive north and walk up to the Zani Pass for the first full view of Tirich Mir.' },
+      { day: 'Days 6 – 8', title: 'The Tirich valley', text: 'Down to Shagrom and on up the valley through pastures to the moraine camps.' },
+      { day: 'Days 9 – 10', title: 'Tirich Mir Base Camp', text: 'Up to base camp beside the glacier, with a day to explore.' },
+      { day: 'Days 11 – 13', title: 'Return to Chitral', text: 'Back down the valley to the road head and Chitral.' },
+      { day: 'Days 14 – 16', title: 'Islamabad & departure', text: 'By air when the weather allows, otherwise by road via Swat.' },
+    ],
+    noun: 'trek',
+    servicesTitle: 'Services on this trek',
+    services: [
+      'Hotels in Islamabad, Swat & Chitral',
+      'Private transport & jeeps',
+      'Trekking permits',
+      'Licensed guide, cook, porters & camp crew',
+      'Tents, kitchen & camping equipment',
+      'Emergency evacuation arrangements',
     ],
   },
 };

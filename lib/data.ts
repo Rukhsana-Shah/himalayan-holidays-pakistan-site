@@ -64,7 +64,7 @@ export const findRegion = (key: RegionKey) => REGIONS.find(r => r.key === key)!;
 export type ProgramCategory = 'trek' | 'family' | 'special' | 'logistics';
 
 export const PROGRAM_CATEGORIES: Record<ProgramCategory, string> = {
-  trek: 'Expedition / Trekking',
+  trek: 'Trekking',
   family: 'Family Holidays',
   special: 'Special Interest',
   logistics: 'Trip Organization',
@@ -95,6 +95,14 @@ export const PROGRAMS: Program[] = [
   { name: 'Nanga Parbat Rupal Face Trek', image: 'prog-rupal.jpg', category: 'trek', slug: 'nanga-parbat-rupal-face', livePage: 'NangaParbatRupalFaceTrek.html' },
   { name: 'The Ancient Wakhan Corridor', image: 'prog-wakhan.jpg', category: 'trek', slug: 'wakhan-corridor', livePage: 'ancient_wakhan_corridor.html' },
   { name: 'Pony Trek on the Gujar Trails', image: 'prog-gujar.jpg', category: 'trek', slug: 'gujar-trails-pony-trek', livePage: 'ponytrek_gujar_trail.html' },
+  { name: 'K-2 Base Camp & Gondogoro La Trek', image: 'hh-glacier-break.jpg', category: 'trek', slug: 'k2-gondogoro-la', meta: '21 days · Strenuous' },
+  { name: 'Snow Lake & Hispar La Trek', image: 'hh-glacier-moraine.jpg', category: 'trek', slug: 'snow-lake-hispar-la', meta: '22 days · Strenuous' },
+  { name: 'Fairy Meadows & Nanga Parbat Base Camp', image: 'hh-fairy-meadows-lake.jpg', category: 'trek', slug: 'fairy-meadows-base-camp', meta: '9 days · Easy – moderate' },
+  { name: 'Rash Lake Trek', image: 'hh-trek-ice-wall.jpg', category: 'trek', slug: 'rash-lake', meta: '14 days · Moderate' },
+  { name: 'Patundas Meadows Trek', image: 'hh-trek-hunza-group.jpg', category: 'trek', slug: 'patundas-meadows', meta: '12 days · Moderate' },
+  { name: 'Nangma Valley Trek', image: 'hh-glacial-river.jpg', category: 'trek', slug: 'nangma-valley', meta: '12 days · Easy – moderate' },
+  { name: 'Tirich Mir Base Camp Trek', image: 'hh-high-valley-trail.jpg', category: 'trek', slug: 'tirich-mir-base-camp', meta: '16 days · Moderate – strenuous' },
+
 
   { name: 'Children Outdoor Education', image: 'hh-004.jpg', category: 'family', slug: 'children-outdoor-education', livePage: 'ChildrenOutdoorEducation.html' },
   { name: 'Bushfire Awareness', image: 'hh-022.jpg', category: 'family', slug: 'bushfire-awareness', livePage: 'BushfireAwareness.html' },
@@ -155,7 +163,7 @@ export type ProgramDetail = {
 
 export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
   'k2-base-camp': {
-    eyebrow: 'Expedition / Trekking',
+    eyebrow: 'Trekking',
     intro: 'Through the Karakoram range to the foot of K-2 — across the most heavily glaciated region of the world outside the polar regions.',
     hero: 'hh-007.jpg',
     facts: [
