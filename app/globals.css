@@ -39,7 +39,7 @@ header{position:fixed;inset:0 0 auto;z-index:100;padding:18px 0;transition:.3s}
 header.scrolled{background:rgba(255,255,255,.97);box-shadow:var(--shadow);padding:10px 0}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;flex:none}
-.logo svg{width:40px;height:40px;flex:none}
+.logo svg{width:46px;height:46px;flex:none}
 .logo strong{display:block;font-family:var(--font-serif),serif;font-size:1.25rem;line-height:1.05}
 .logo small{display:block;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
 header.scrolled .logo{color:var(--teal)}

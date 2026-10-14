@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { LogoMark } from './Logo';
+import Logo from './Logo';
 import { CONTACT, REGIONS } from '@/lib/data';
 
 export default function Footer() {
@@ -8,10 +8,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <Link href="/" className="logo">
-              <LogoMark />
-              <span><strong>Himalayan Holidays</strong><small>Pakistan</small></span>
-            </Link>
+            <Logo />
             <p>Tours, treks, mountaineering expeditions and corporate outdoor events in unique locations across Pakistan since 1999.</p>
           </div>
           <div>
