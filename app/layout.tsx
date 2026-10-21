@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import { Fraunces, Inter } from 'next/font/google';
+import { Dancing_Script, Open_Sans } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import './globals.css';
 
-const serif = Fraunces({ subsets: ['latin'], weight: ['500', '700'], style: ['normal', 'italic'], variable: '--font-serif' });
-const sans = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-sans' });
+const sans = Open_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], variable: '--font-sans' });
+const script = Dancing_Script({ subsets: ['latin'], weight: ['500', '700'], variable: '--font-script' });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.himalayanholidays.com.pk'),
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
+    <html lang="en" className={`${sans.variable} ${script.variable}`}>
       <body>
         <Header />
         <main>{children}</main>

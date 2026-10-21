@@ -1,7 +1,7 @@
 .layout{display:grid;grid-template-columns:1.7fr 1fr;gap:56px;align-items:start}
 
 .intro p{font-size:1.05rem}
-.intro p:first-child::first-letter{float:left;font-family:var(--font-serif),serif;font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;color:var(--teal)}
+.intro p:first-child::first-letter{float:left;font-family:var(--font-sans),sans-serif;font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;color:var(--teal)}
 .intro p+p{margin-top:16px}
 
 .h2{font-size:clamp(1.5rem,2.6vw,1.9rem);margin:56px 0 22px}
@@ -10,7 +10,7 @@
 .highlight{background:var(--paper);border-radius:12px;padding:24px 24px 22px}
 .highlight h3{font-size:1.15rem;margin:6px 0 6px}
 .highlight p{font-size:.93rem}
-.num{font-family:var(--font-serif),serif;font-size:.95rem;color:var(--saffron);font-weight:700}
+.num{font-family:var(--font-sans),sans-serif;font-size:.95rem;color:var(--saffron);font-weight:700}
 
 .named{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 .named li{padding:10px 18px;border-radius:50px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-weight:500;font-size:.95rem}
@@ -39,7 +39,7 @@
 .pager a{display:grid;gap:2px;color:var(--ink)}
 .pager a:hover b{color:var(--teal)}
 .pager small{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
-.pager b{font-family:var(--font-serif),serif;font-size:1.25rem;transition:.2s}
+.pager b{font-family:var(--font-sans),sans-serif;font-size:1.25rem;transition:.2s}
 .next{text-align:right}
 .pager .all{font-weight:600;font-size:.92rem;padding:10px 20px;border:1.5px solid var(--line);border-radius:50px;background:#fff}
 .pager .all:hover{border-color:var(--teal);color:var(--teal)}

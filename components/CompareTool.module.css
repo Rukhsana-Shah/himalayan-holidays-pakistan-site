@@ -13,7 +13,7 @@
 .table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.94rem}
 .table th,.table td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .table tr:last-child th,.table tr:last-child td{border-bottom:none}
-.table thead th{font-family:var(--font-serif),serif;font-size:1.25rem;color:var(--ink);background:var(--paper)}
+.table thead th{font-family:var(--font-sans),sans-serif;font-size:1.25rem;color:var(--ink);background:var(--paper)}
 .table thead th a:hover{color:var(--teal)}
 .table thead td{background:var(--paper);width:180px}
 .table tbody th{width:180px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}

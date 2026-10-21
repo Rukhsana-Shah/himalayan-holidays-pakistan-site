@@ -11,7 +11,7 @@
 .statsGrid{display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{padding:34px 24px;border-right:1px solid rgba(255,255,255,.12)}
 .stat:last-child{border-right:none}
-.stat strong{display:block;font-family:var(--font-serif),serif;font-size:2.2rem;color:var(--saffron);line-height:1.1}
+.stat strong{display:block;font-family:var(--font-sans),sans-serif;font-size:2.2rem;color:var(--saffron);line-height:1.1}
 .stat span{font-size:.9rem;opacity:.85}
 
 /* Services */

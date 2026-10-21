@@ -2,7 +2,7 @@
 .grid{display:grid;grid-template-columns:repeat(var(--cols),1fr)}
 .grid > div{padding:28px 24px;border-right:1px solid rgba(255,255,255,.12)}
 .grid > div:last-child{border-right:none}
-.grid strong{display:block;font-family:var(--font-serif),serif;font-size:1.6rem;color:var(--saffron);line-height:1.2}
+.grid strong{display:block;font-family:var(--font-sans),sans-serif;font-size:1.6rem;color:var(--saffron);line-height:1.2}
 .grid span{font-size:.88rem;opacity:.85}
 
 @media (max-width:900px){

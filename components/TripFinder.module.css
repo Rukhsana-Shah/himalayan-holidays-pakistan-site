@@ -2,7 +2,7 @@
 
 .form{display:grid;gap:30px}
 .q{border:none;display:grid;gap:12px;padding-bottom:26px;border-bottom:1px solid var(--line)}
-.q legend{font-family:var(--font-serif),serif;font-size:1.2rem;font-weight:700;color:var(--ink);margin-bottom:12px}
+.q legend{font-family:var(--font-sans),sans-serif;font-size:1.2rem;font-weight:700;color:var(--ink);margin-bottom:12px}
 .options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .options label{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;font-size:.95rem;color:var(--ink);transition:.2s}
 .options label:hover{border-color:var(--teal)}

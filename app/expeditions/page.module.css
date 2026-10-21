@@ -1,13 +1,13 @@
 .facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:26px}
 .facts span{display:flex;flex-direction:column;font-size:.85rem;max-width:140px}
-.facts b{font-family:var(--font-serif),serif;font-size:2rem;color:var(--saffron);line-height:1.1}
+.facts b{font-family:var(--font-sans),sans-serif;font-size:2rem;color:var(--saffron);line-height:1.1}
 .cards{margin-top:48px}
 
 /* Peaks ranked by height, each bar scaled against K-2 */
 .peaks{list-style:none;max-width:900px;margin:48px auto 0;display:grid;gap:4px}
 .peaks a{display:grid;grid-template-columns:220px 1fr auto;grid-template-areas:"name bar height" ". meta meta";align-items:center;column-gap:20px;padding:14px 18px;border-radius:10px;transition:background .2s}
 .peaks a:hover{background:rgba(255,255,255,.06)}
-.peakName{grid-area:name;font-family:var(--font-serif),serif;font-size:1.1rem;color:#fff}
+.peakName{grid-area:name;font-family:var(--font-sans),sans-serif;font-size:1.1rem;color:#fff}
 .peaks a:hover .peakName{color:var(--saffron)}
 .bar{grid-area:bar;height:8px;border-radius:8px;background:rgba(255,255,255,.08);overflow:hidden}
 .bar span{display:block;height:100%;width:var(--w);border-radius:8px;background:linear-gradient(90deg,var(--sky),var(--saffron))}
@@ -25,7 +25,7 @@
 .steps li{position:relative;padding-top:18px;border-top:2px solid var(--saffron)}
 .steps h3{font-size:1.15rem;margin:8px 0 6px}
 .steps p{font-size:.93rem}
-.num{font-family:var(--font-serif),serif;font-size:2rem;color:var(--saffron);line-height:1}
+.num{font-family:var(--font-sans),sans-serif;font-size:2rem;color:var(--saffron);line-height:1}
 .more{text-align:center;margin-top:28px}
 .more a{color:var(--teal);font-weight:600}
 .more a:hover{color:var(--saffron)}
