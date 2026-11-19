@@ -1,4 +1,5 @@
 import type { ProgramDetail } from '../data';
+import { ATTABAD, KHUNJERAB, SAIFUL_MULUK } from '../tripPhotos';
 
 // Family Holidays programs. Copy comes from the original himalayanholidays.com.pk pages, lightly edited;
 // passages lifted from foreign organisations (fire services, curriculum bodies) are rewritten generically.
@@ -375,6 +376,7 @@ export const FAMILY_DETAILS: Record<string, ProgramDetail> = {
       'Jeep excursions to Deosai & Khunjerab',
       'Sightseeing at Baltit & Altit forts',
     ],
+    gallery: [KHUNJERAB[0], KHUNJERAB[2], ATTABAD[0], SAIFUL_MULUK[0], SAIFUL_MULUK[1], SAIFUL_MULUK[2]],
   },
 
   'kaghan-naran-week': {
@@ -415,5 +417,6 @@ export const FAMILY_DETAILS: Record<string, ProgramDetail> = {
       'Hotels in Shogran & Naran',
       'Lunch on excursion days',
     ],
+    gallery: SAIFUL_MULUK.slice(0, 3),
   },
 };

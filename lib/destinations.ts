@@ -2,6 +2,9 @@
 // Copy started from the original himalayanholidays.com.pk region pages (lightly edited) and was
 // expanded with general guidebook background; practical details are worth re-checking before travel.
 
+import type { TripPhoto } from './tripPhotos';
+import { ATTABAD, KHUNJERAB, KKH_RIDE, SAIFUL_MULUK } from './tripPhotos';
+
 export type RegionKey = 'northern' | 'nwfp' | 'punjab' | 'sindh' | 'baluchistan';
 
 export type Destination = {
@@ -24,6 +27,8 @@ export type Destination = {
   info?: { title: string; text: string }[];
   /** Names of related entries in PROGRAMS */
   programs?: string[];
+  /** Our own photos from trips here, shown as "From our trips" */
+  gallery?: TripPhoto[];
 };
 
 export const DESTINATIONS: Destination[] = [
@@ -131,6 +136,7 @@ export const DESTINATIONS: Destination[] = [
       { title: 'Mountaineering & hiking', text: 'Hunza is ideal for mountaineering, trekking and hiking. Special permits are required for mountaineering.' },
     ],
     programs: ['Upper Hunza Trek', 'Rakaposhi Hunza Base Camp', 'Karakoram Highway', 'Shimshal, Chapchingol Pass Trek & Sonia Peak', 'Gilgit Baltistan Naran Tour'],
+    gallery: [...ATTABAD, ...KHUNJERAB.slice(0, 3)],
   },
   {
     slug: 'karakoram-highway', region: 'northern', name: 'Karakoram Highway', legacyPage: 'northern_karakorumh.html',
@@ -164,6 +170,7 @@ export const DESTINATIONS: Destination[] = [
       { title: 'When to go', text: 'The highway is open all year as far as Hunza, but the Khunjerab Pass is closed to travellers in winter. Spring and autumn are the most comfortable seasons in the hot lower gorges.' },
     ],
     programs: ['Karakoram Highway', 'Rakaposhi Hunza Base Camp', 'Upper Hunza Trek', 'Circling The Nangaparbat', 'Gilgit Baltistan Naran Tour'],
+    gallery: [...KHUNJERAB, KKH_RIDE[0], ATTABAD[0]],
   },
   {
     slug: 'indus-karakoram-highway', region: 'northern', name: 'Indus & Karakoram Highway', legacyPage: 'northern_IndusKarakorumHighway.html',
@@ -229,6 +236,7 @@ export const DESTINATIONS: Destination[] = [
       { title: 'Where to stay', text: 'There are hotels at Balakot, Shogran and Naran, and plenty of good camping in the upper valley.' },
     ],
     programs: ['Kaghan-Naran Valley One Week Tour', 'Gilgit Baltistan Naran Tour', 'Pony Trek on the Gujar Trails', 'White Water Rafting'],
+    gallery: SAIFUL_MULUK.slice(0, 3),
   },
 
   /* ---------------------------------------------------------------------- NWFP */

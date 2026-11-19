@@ -5,6 +5,7 @@ import Cta from '@/components/Cta';
 import FactBar from '@/components/FactBar';
 import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
+import TripPhotos from '@/components/TripPhotos';
 import { PROGRAMS, findRegion, programHref } from '@/lib/data';
 import { DESTINATION_GUIDES, combinesWith, whenToGo } from '@/lib/destinationGuides';
 import { DESTINATIONS, destinationsIn, findDestination } from '@/lib/destinations';
@@ -107,6 +108,13 @@ export default async function DestinationPage({ params }: { params: Promise<Para
                 <dl className={s.info}>
                   {d.info.map(x => <div key={x.title}><dt>{x.title}</dt><dd>{x.text}</dd></div>)}
                 </dl>
+              </>
+            )}
+
+            {d.gallery && (
+              <>
+                <h2 className={s.h2}>From our trips</h2>
+                <TripPhotos photos={d.gallery} />
               </>
             )}
 

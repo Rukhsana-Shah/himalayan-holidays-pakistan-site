@@ -3,7 +3,9 @@ import Image from 'next/image';
 import AwardSection from '@/components/AwardSection';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
+import TripPhotos from '@/components/TripPhotos';
 import { EXPOS, IMG_H, IMG_W, img } from '@/lib/data';
+import { ATTABAD, KKH_RIDE, TEAM } from '@/lib/tripPhotos';
 import s from './page.module.css';
 
 export const metadata: Metadata = {
@@ -62,6 +64,17 @@ export default function CompanyProfile() {
       </section>
 
       <section>
+        <div className="container">
+          <div className="center">
+            <span className="eyebrow">On the Road</span>
+            <h2 className="title">Our team and guests</h2>
+            <p className="lead">Our guides and guests on the Karakoram Highway, at the Khunjerab Pass and Attabad Lake, and in the Kaghan valley.</p>
+          </div>
+          <TripPhotos photos={[...TEAM, KKH_RIDE[2], ATTABAD[0]]} />
+        </div>
+      </section>
+
+      <section className="tint">
         <div className="container center">
           <span className="eyebrow">International Tourist Expos</span>
           <h2 className="title">A worldwide network</h2>

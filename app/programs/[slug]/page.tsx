@@ -6,7 +6,7 @@ import FactBar from '@/components/FactBar';
 import MobileEnquireBar from '@/components/MobileEnquireBar';
 import PageHero from '@/components/PageHero';
 import PhotoCredits from '@/components/PhotoCredits';
-import PhotoGrid from '@/components/PhotoGrid';
+import TripPhotos from '@/components/TripPhotos';
 import { PROGRAMS, PROGRAM_DETAILS, enquiryHref, type ProgramCategory } from '@/lib/data';
 import s from './page.module.css';
 
@@ -97,22 +97,18 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
               </div>
             )}
 
-            {detail.gallery && (
-              <div className={s.block}>
-                <h2 className="title">{detail.gallery.title ?? 'Photo gallery'}</h2>
-                <PhotoGrid
-                  photos={detail.gallery.photos.map((p, i) => ({ ...p, className: i === 0 ? s.galleryWide : undefined }))}
-                  className={s.gallery}
-                  sizes="(max-width: 900px) 50vw, 30vw"
-                />
-              </div>
-            )}
-
             {detail.closing && (
               <div className={s.block}>
                 <h2 className="title">{detail.closing.title}</h2>
                 <div className={s.prose}>{detail.closing.text.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
                 {detail.closing.quote && <blockquote className="quote">“{detail.closing.quote}”</blockquote>}
+              </div>
+            )}
+
+            {detail.gallery && (
+              <div className={s.block}>
+                <h2 className="title">From our trips</h2>
+                <TripPhotos photos={detail.gallery} />
               </div>
             )}
 

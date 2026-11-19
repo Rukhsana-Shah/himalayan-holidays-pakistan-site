@@ -1,4 +1,5 @@
 import type { ProgramDetail } from '../data';
+import { WILDLIFE } from '../tripPhotos';
 
 // Special Interest and Trip Organization program pages.
 // Copy comes from the original himalayanholidays.com.pk pages, lightly edited; prices, fees
@@ -126,16 +127,7 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
       { day: 'Day 10', title: 'Hosidass – Skardu', text: 'Return to Skardu on the Jaglot–Skardu Road through Astak Nala, Dambudas and Kachura, with wide views of the mountains and valleys. Dinner and overnight at a hotel in Skardu.' },
       { day: 'Day 11 · 30 Dec', title: 'Skardu – Islamabad', text: 'Transfer to Skardu Airport for the flight back to Islamabad. End of the expedition.' },
     ],
-    gallery: {
-      title: 'From our wildlife trips',
-      photos: [
-        { file: 'wild-snow-leopard-cubs.jpg', alt: 'Two snow leopard cubs at an ibex kill' },
-        { file: 'wild-snow-leopard-portrait.jpg', alt: 'Snow leopard portrait' },
-        { file: 'wild-ibex-snow-slope.jpg', alt: 'Himalayan ibex herd on a snowy slope' },
-        { file: 'wild-ibex-boulders.jpg', alt: 'Ibex moving through boulders' },
-        { file: 'wild-ibex-thicket.jpg', alt: 'Ibex males at the edge of a winter thicket' },
-      ],
-    },
+    gallery: WILDLIFE,
     closing: {
       title: 'Wildlife disclaimer',
       text: [
@@ -177,14 +169,7 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
       { day: 'Day 5', title: 'Back to Ramghat & Gilgit', text: 'Trek down to Ramghat, where the jeeps wait for the drive to a hotel in Gilgit.' },
       { day: 'Final day', title: 'Fly to Islamabad', text: 'Transfer to Gilgit airport for the flight back to Islamabad.' },
     ],
-    gallery: {
-      title: 'From our wildlife trips',
-      photos: [
-        { file: 'wild-snow-leopard-cubs.jpg', alt: 'Two snow leopard cubs at an ibex kill' },
-        { file: 'wild-snow-leopard-portrait.jpg', alt: 'Snow leopard portrait' },
-        { file: 'wild-ibex-snow-slope.jpg', alt: 'Himalayan ibex herd on a snowy slope' },
-      ],
-    },
+    gallery: WILDLIFE.slice(0, 3),
     noun: 'safari',
     servicesTitle: 'Included on this safari',
     services: [

@@ -2,6 +2,7 @@
 
 import { asset } from './basePath';
 import type { RegionKey } from './destinations';
+import type { TripPhoto } from './tripPhotos';
 import { TREK_DETAILS } from './programs/treks';
 import { FAMILY_DETAILS } from './programs/family';
 import { SPECIAL_DETAILS } from './programs/special';
@@ -178,8 +179,8 @@ export type ProgramDetail = {
   itinerary?: { day: string; title: string; text: string }[];
   /** Closing section, e.g. safety, with an optional pull quote */
   closing?: { title: string; text: string[]; quote?: string };
-  /** Photo gallery after the itinerary; files in public/images/himalayan */
-  gallery?: { title?: string; photos: { file: string; alt: string }[] };
+  /** Our own photos from this trip, shown as "From our trips" */
+  gallery?: TripPhoto[];
   /** What the program is called in the sidebar — "trek", "program"… */
   noun: string;
   servicesTitle: string;

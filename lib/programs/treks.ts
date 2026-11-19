@@ -2,6 +2,7 @@
 // Copy comes from the original himalayanholidays.com.pk program pages (lightly edited).
 
 import type { ProgramDetail } from '../data';
+import { ATTABAD, KHUNJERAB, KKH_RIDE } from '../tripPhotos';
 
 const eyebrow = 'Trekking';
 
@@ -54,6 +55,7 @@ export const TREK_DETAILS: Record<string, ProgramDetail> = {
       'Permits and border paperwork',
       'Emergency evacuation arrangements',
     ],
+    gallery: [...KKH_RIDE.slice(0, 4), ...KHUNJERAB, ...ATTABAD.slice(0, 2), KKH_RIDE[4], KKH_RIDE[5]],
   },
 
   'circling-nanga-parbat': {
