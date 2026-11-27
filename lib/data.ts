@@ -1,5 +1,6 @@
 // Site content. Pages and components read from here — edit copy in one place.
 
+import { asset } from './basePath';
 import type { RegionKey } from './destinations';
 import { TREK_DETAILS } from './programs/treks';
 import { FAMILY_DETAILS } from './programs/family';
@@ -374,7 +375,7 @@ export const PHOTOS: { file: string; alt: string; category: PhotoCategory }[] = 
 
 export const EXPOS = ['ITB Berlin', 'WTM London', 'Spain', 'France', 'Thailand', 'New Zealand', 'Hong Kong', 'Dubai', 'South Africa', 'Sri Lanka', 'China'];
 
-export const img = (file: string) => `/images/himalayan/${file}`;
+export const img = (file: string) => asset(`/images/himalayan/${file}`);
 /** All site photos share these source dimensions */
 export const IMG_W = 716;
 export const IMG_H = 476;

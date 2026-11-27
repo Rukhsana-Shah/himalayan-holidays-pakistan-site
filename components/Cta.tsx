@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import type { CSSProperties } from 'react';
+import { img } from '@/lib/data';
 
 export default function Cta({ id }: { id?: string }) {
   return (
-    <section className="cta" id={id}>
+    <section className="cta" id={id} style={{ '--cta-img': `url('${img('hh-003.jpg')}')` } as CSSProperties}>
       <div className="container">
         <span className="eyebrow">Plan Your Trip</span>
         <h2 className="title">Let’s build your package together</h2>

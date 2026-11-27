@@ -6,6 +6,7 @@ import AwardSection from '@/components/AwardSection';
 import PhotoCredits from '@/components/PhotoCredits';
 import RegionTabs from '@/components/RegionTabs';
 import { EXPOS, IMG_H, IMG_W, REGIONS, img } from '@/lib/data';
+import type { CSSProperties } from 'react';
 import s from './home.module.css';
 
 const HOME_PHOTOS = [
@@ -33,7 +34,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className={s.hero} id="home">
+      <section className={s.hero} id="home" style={{ '--hero-img': `url('${img('hh-004.jpg')}')` } as CSSProperties}>
         <div className="container">
           <span className="eyebrow">Tours · Treks · Expeditions · Corporate Events</span>
           <h1>Discover Pakistan, from the <em>Karakoram</em> to the Cholistan desert</h1>

@@ -5,6 +5,7 @@ import BusinessCard from '@/components/BusinessCard';
 import Cta from '@/components/Cta';
 import PageHero from '@/components/PageHero';
 import PhotoCredits from '@/components/PhotoCredits';
+import { asset } from '@/lib/basePath';
 import { CONTACT } from '@/lib/data';
 import s from './page.module.css';
 
@@ -36,7 +37,7 @@ export default function Founder() {
         <div className="container">
           <BusinessCard />
           <div className={s.actions}>
-            <a className="btn btn-gold" href="/founder/najeeb-ahmed-khan.vcf" download>Save Contact</a>
+            <a className="btn btn-gold" href={asset("/founder/najeeb-ahmed-khan.vcf")} download>Save Contact</a>
             <a className={`btn ${s.whatsapp}`} href={WHATSAPP.url} target="_blank" rel="noopener">WhatsApp {WHATSAPP.label}</a>
             <a className="btn btn-teal" href={`mailto:${CONTACT.email}`}>Email Najeeb →</a>
           </div>
@@ -63,8 +64,8 @@ export default function Founder() {
                 <p className={s.url}>{PAGE_URL.replace('https://', '')}</p>
                 <div className={s.downloads}>
                   <span>Download</span>
-                  <a href="/founder/founder-qr.png" download="najeeb-ahmed-khan-qr.png">PNG</a>
-                  <a href="/founder/founder-qr.svg" download="najeeb-ahmed-khan-qr.svg">SVG</a>
+                  <a href={asset("/founder/founder-qr.png")} download="najeeb-ahmed-khan-qr.png">PNG</a>
+                  <a href={asset("/founder/founder-qr.svg")} download="najeeb-ahmed-khan-qr.svg">SVG</a>
                 </div>
               </aside>
             )}
@@ -75,8 +76,8 @@ export default function Founder() {
               <p className={s.url}>{WHATSAPP.label}</p>
               <div className={s.downloads}>
                 <span>Download</span>
-                <a href="/founder/whatsapp-qr.png" download="najeeb-ahmed-khan-whatsapp-qr.png">PNG</a>
-                <a href="/founder/whatsapp-qr.svg" download="najeeb-ahmed-khan-whatsapp-qr.svg">SVG</a>
+                <a href={asset("/founder/whatsapp-qr.png")} download="najeeb-ahmed-khan-whatsapp-qr.png">PNG</a>
+                <a href={asset("/founder/whatsapp-qr.svg")} download="najeeb-ahmed-khan-whatsapp-qr.svg">SVG</a>
               </div>
             </aside>
           </div>
