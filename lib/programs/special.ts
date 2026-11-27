@@ -89,6 +89,70 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
     ],
   },
 
+  'wildlife-watching-expedition': {
+    eyebrow: 'Special Interest · Wildlife',
+    intro: 'Eleven winter days across Gilgit-Baltistan, from Khunjerab Pass to the slopes below Nanga Parbat, looking for snow leopard, Astore markhor, Ladakh urial and Himalayan ibex.',
+    hero: 'wild-ibex-snow-slope.jpg',
+    facts: [
+      { value: '11 days', label: 'Duration' },
+      { value: '20 – 30 Dec 2027', label: 'Departure' },
+      { value: '4,693 m', label: 'Khunjerab Pass' },
+      { value: 'Hotels & camping', label: 'Style' },
+    ],
+    overviewTitle: 'Winter in Gilgit-Baltistan',
+    overview: [
+      'The route runs Skardu – Hunza – Sost – Khunjerab Pass – Bunji – Ramghat – Sarkond. December is a good time for wildlife here. During the winter rut, many mountain species come down to lower slopes, where they can be easier to find.',
+      'The expedition begins in Upper Hunza and Khunjerab National Park, where ibex and snow leopard live, then moves to Bunji, where the Karakoram, Himalaya and Hindu Kush meet. There, nights are spent camping at Ramghat and Hosidass, close to Astore markhor and Ladakh urial.',
+    ],
+    sections: [
+      {
+        title: 'Wildlife we look for',
+        text: [
+          'Snow leopard · Astore markhor · Ladakh urial · Himalayan ibex · Himalayan lynx · Himalayan grey wolf · Golden eagle and other Himalayan birdlife.',
+          'Our wildlife guides work with local conservation communities and wildlife trackers in the villages along the route to learn about recent tracks and sightings.',
+        ],
+      },
+    ],
+    itinerary: [
+      { day: 'Day 1 · 20 Dec', title: 'Islamabad – Skardu – Karimabad (Hunza)', text: 'Take an early morning flight (PK 451) to Skardu. National Geographic has called it one of the most beautiful mountain flights in the world. The 45-minute flight crosses the Himalaya, Karakoram and Hindu Kush and passes Nanga Parbat. On a clear day you can see K2, Broad Peak and the Gasherbrums. From Skardu, drive through Astak Nala to join the Karakoram Highway at Alam Bridge. Stop at Partab Pul, where the three ranges meet, then bypass Gilgit and continue into Hunza. Break at the Rakaposhi viewpoint (7,788 m) before reaching the hotel in Karimabad.' },
+      { day: 'Day 2', title: 'Karimabad – Sost', text: 'Drive through Upper Hunza past Attabad Lake, Gulmit and Passu. There are excellent chances to see Himalayan ibex along the Karakoram Highway, especially around Khyber and Morkhun villages in Upper Gojal. Dinner and overnight in Sost.' },
+      { day: 'Day 3', title: 'Sost – Khunjerab Pass – Sost', text: 'Spend a full day in Khunjerab National Park and at Khunjerab Pass, one of the highest international border crossings in the world. Scan the mountain slopes for the elusive snow leopard, guided by local trackers and conservation communities. Return to Sost.' },
+      { day: 'Day 4', title: 'Sost – Gilgit', text: 'Visit Borith Lake and the scenery around Passu, then stop at the Rakaposhi viewpoint for photography. Dinner and overnight at the Gilgit Serena.' },
+      { day: 'Day 5', title: 'Gilgit – Bunji – Ramghat', text: 'Stop at the viewpoint over the junction of the Karakoram, Himalaya and Hindu Kush, and at the historic Partab Bridge, built in 1890. Have lunch in Bunji, then set up camp at Ramghat and watch the sun set over Nanga Parbat. Bunji is home to Astore markhor, Ladakh urial, ibex, snow leopard, lynx, grey wolf and golden eagle.' },
+      { day: 'Day 6', title: 'Ramghat – full-day wildlife tracking', text: 'Start early to see sunrise on Nanga Parbat, then spend the day tracking along the slopes and water channels around Ramghat. The focus is Astore markhor and Ladakh urial, which come down lower in winter. Guides point out tracks, feeding areas and good places to watch from. Overnight camping.' },
+      { day: 'Day 7', title: 'Ramghat – Nilidar – Ramghat', text: 'A day hike towards Nilidar, mainly looking for Ladakh urial. There is also a chance of snow leopard signs and tracks, and good mountain photography along the way. Return to camp at Ramghat.' },
+      { day: 'Day 8', title: 'Ramghat – Hosidass', text: 'Drive to Hosidass, looking for wildlife along the way, and set up camp in a quiet mountain setting.' },
+      { day: 'Day 9', title: 'Hosidass – Sarkond – Hosidass', text: 'Hike to Sarkond, near the mountain bend PIA pilots call the “Zolu Bend”. A small lake and the surrounding habitat offer birdwatching, wildlife watching and landscape photography. Overnight in tents at Hosidass or Sarkond, depending on the weather.' },
+      { day: 'Day 10', title: 'Hosidass – Skardu', text: 'Return to Skardu on the Jaglot–Skardu Road through Astak Nala, Dambudas and Kachura, with wide views of the mountains and valleys. Dinner and overnight at a hotel in Skardu.' },
+      { day: 'Day 11 · 30 Dec', title: 'Skardu – Islamabad', text: 'Transfer to Skardu Airport for the flight back to Islamabad. End of the expedition.' },
+    ],
+    gallery: {
+      title: 'From our wildlife trips',
+      photos: [
+        { file: 'wild-snow-leopard-cubs.jpg', alt: 'Two snow leopard cubs at an ibex kill' },
+        { file: 'wild-snow-leopard-portrait.jpg', alt: 'Snow leopard portrait' },
+        { file: 'wild-ibex-snow-slope.jpg', alt: 'Himalayan ibex herd on a snowy slope' },
+        { file: 'wild-ibex-boulders.jpg', alt: 'Ibex moving through boulders' },
+        { file: 'wild-ibex-thicket.jpg', alt: 'Ibex males at the edge of a winter thicket' },
+      ],
+    },
+    closing: {
+      title: 'Wildlife disclaimer',
+      text: [
+        'Wildlife sightings are never guaranteed. These locations are chosen because the species live there, but whether you see them depends on the weather, animal movements, habitat conditions and the latest information from local trackers.',
+      ],
+    },
+    noun: 'expedition',
+    servicesTitle: 'Expedition at a glance',
+    services: [
+      'Flights Islamabad – Skardu – Islamabad',
+      'Hotel nights in Karimabad, Sost, Gilgit & Skardu',
+      'Five nights camping at Ramghat & Hosidass',
+      'Wildlife guides & local trackers',
+      'Khunjerab National Park & Khunjerab Pass',
+    ],
+  },
+
   'snow-leopard-photo-safari': {
     eyebrow: 'Special Interest',
     intro: 'A camping trek above the Indus near Gilgit, in the home of the snow leopard and Astore markhor, facing Nanga Parbat.',
@@ -113,6 +177,14 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
       { day: 'Day 5', title: 'Back to Ramghat & Gilgit', text: 'Trek down to Ramghat, where the jeeps wait for the drive to a hotel in Gilgit.' },
       { day: 'Final day', title: 'Fly to Islamabad', text: 'Transfer to Gilgit airport for the flight back to Islamabad.' },
     ],
+    gallery: {
+      title: 'From our wildlife trips',
+      photos: [
+        { file: 'wild-snow-leopard-cubs.jpg', alt: 'Two snow leopard cubs at an ibex kill' },
+        { file: 'wild-snow-leopard-portrait.jpg', alt: 'Snow leopard portrait' },
+        { file: 'wild-ibex-snow-slope.jpg', alt: 'Himalayan ibex herd on a snowy slope' },
+      ],
+    },
     noun: 'safari',
     servicesTitle: 'Included on this safari',
     services: [

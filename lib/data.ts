@@ -139,6 +139,7 @@ export const PROGRAMS: Program[] = [
 
   { name: 'Indus Harappa Civilization', image: 'prog-harappa.jpg', category: 'special', slug: 'harappa', livePage: 'Indus_Harrapa_Civilization.html' },
   { name: 'Bhir Mound Taxila', image: 'prog-bhir.jpg', category: 'special', slug: 'bhir-mound-taxila', livePage: 'Bhir_Mound_Taxila.html' },
+  { name: '11-Day Wildlife Watching Expedition', image: 'wild-ibex-snow-slope.jpg', category: 'special', slug: 'wildlife-watching-expedition', meta: '11 days · December' },
   { name: 'Snow Leopard Photo Safari', image: 'prog-leopard.jpg', category: 'special', slug: 'snow-leopard-photo-safari', livePage: 'snowleopardphotosafari.html' },
   { name: 'Endangered Species', image: 'hh-markhor.jpg', category: 'special', slug: 'endangered-species', livePage: 'EndangeredSpecies.html' },
   { name: 'Wildlife Photo Hunting', image: 'prog-bear.jpg', category: 'special', slug: 'wildlife-photography', livePage: 'WildlifePhotoHunting.html' },
@@ -176,6 +177,8 @@ export type ProgramDetail = {
   itinerary?: { day: string; title: string; text: string }[];
   /** Closing section, e.g. safety, with an optional pull quote */
   closing?: { title: string; text: string[]; quote?: string };
+  /** Photo gallery after the itinerary; files in public/images/himalayan */
+  gallery?: { title?: string; photos: { file: string; alt: string }[] };
   /** What the program is called in the sidebar — "trek", "program"… */
   noun: string;
   servicesTitle: string;
