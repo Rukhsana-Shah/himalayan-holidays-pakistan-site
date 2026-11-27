@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Cta from '@/components/Cta';
 import PhotoGrid from '@/components/PhotoGrid';
 import AwardSection from '@/components/AwardSection';
+import Testimonials from '@/components/Testimonials';
 import PhotoCredits from '@/components/PhotoCredits';
 import RegionTabs from '@/components/RegionTabs';
 import { EXPOS, IMG_H, IMG_W, REGIONS, img } from '@/lib/data';
@@ -182,6 +183,9 @@ export default function Home() {
 
       {/* Award */}
       <AwardSection more />
+
+      {/* Client reviews */}
+      <Testimonials />
 
       {/* Expos */}
       <section className={`tint ${s.expos}`}>
