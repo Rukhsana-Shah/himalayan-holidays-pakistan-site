@@ -16,7 +16,7 @@ export const CONTACT = {
   phone: { label: '+92-51-2202886', tel: '+92512202886' },
   mobile: { label: '+92-300-8509816', tel: '+923008509816' },
   email: 'najeeb@himalayanholidays.com.pk',
-  altEmail: 'holidays@apollo.net.pk',
+  altEmail: 'najeekhan@gmail.com',
 };
 
 // Founder, About Pakistan, Services, Compare and FAQ are linked from the footer and the travel guide
