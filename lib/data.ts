@@ -170,6 +170,8 @@ export type ProgramDetail = {
   facts: { value: string; label: string }[];
   overviewTitle: string;
   overview: string[];
+  /** Highlighted notice above the overview, e.g. a change to flights, with an optional link */
+  notice?: { title: string; text: string; link?: { href: string; label: string } };
   /** Extra prose sections after the overview */
   sections?: { title: string; text: string[] }[];
   /** Heading for `formats` (default "Course formats") */

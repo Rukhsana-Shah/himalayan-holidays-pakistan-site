@@ -59,6 +59,13 @@ export default async function ProgramPage({ params }: { params: Promise<Params> 
           <div>
             <span className="eyebrow">Overview</span>
             <h2 className="title">{detail.overviewTitle}</h2>
+            {detail.notice && (
+              <aside className={s.notice}>
+                <h3>{detail.notice.title}</h3>
+                <p>{detail.notice.text}</p>
+                {detail.notice.link && <Link href={detail.notice.link.href}>{detail.notice.link.label} →</Link>}
+              </aside>
+            )}
             <div className={s.prose}>{detail.overview.map(p => <p key={p.slice(0, 40)}>{p}</p>)}</div>
 
             {detail.sections?.map(sec => (

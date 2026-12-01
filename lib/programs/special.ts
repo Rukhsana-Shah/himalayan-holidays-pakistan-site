@@ -156,6 +156,11 @@ export const SPECIAL_DETAILS: Record<string, ProgramDetail> = {
       { value: 'Full-board camping', label: 'Style' },
     ],
     overviewTitle: 'Wildlife of the high valleys',
+    notice: {
+      title: 'Flights to Gilgit are now limited',
+      text: 'This itinerary was planned around the old flight schedule, when there were three flights a day from Islamabad to Gilgit. Since 2022 there have been only three flights a week, on Friday, Saturday and Sunday, and they are often cancelled. For a more reliable trip we now fly to and from Skardu, which has more regular flights. The route drives to Gilgit and Hunza, goes on to Bunji for snow leopard tracking, then returns via Alam Bridge to Skardu. It covers the same key areas but takes longer.',
+      link: { href: '/programs/wildlife-watching-expedition', label: 'See the Skardu itinerary: 11-Day Wildlife Watching Expedition' },
+    },
     overview: [
       'Snow leopards live between 3,000 and 5,400 meters, where the climate is cold and dry and the slopes are sparsely covered with grasses and shrubs. They prefer steep, broken terrain — cliffs, rocky outcrops and ravines — that gives them cover and clear views of their prey, and often travel along ridgelines and cliff bases.',
       'The valleys that branch off the Indus around Gilgit, Skardu and Astore are also home to the Astore markhor — a flare-horned markhor with wider horn curves than the Kashmir markhor — as well as blue sheep and wolves.',
