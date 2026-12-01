@@ -191,7 +191,7 @@ export const PROGRAM_DETAILS: Record<string, ProgramDetail> = {
   'k2-base-camp': {
     eyebrow: 'Trekking',
     intro: 'Through the Karakoram range to the foot of K-2 — across the most heavily glaciated region of the world outside the polar regions.',
-    hero: 'hh-007.jpg',
+    hero: 'hh-hero-glacier-camp.jpg',
     facts: [
       { value: '22 days', label: 'Duration' },
       { value: 'Strenuous', label: 'Grade' },
