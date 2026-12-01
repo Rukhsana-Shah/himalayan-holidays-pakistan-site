@@ -35,7 +35,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className={s.hero} id="home" style={{ '--hero-img': `url('${img('hh-004.jpg')}')` } as CSSProperties}>
+      <section className={s.hero} id="home" style={{ '--hero-img': `url('${img('hh-hero-glacier-camp.jpg')}')` } as CSSProperties}>
         <div className="container">
           <span className="eyebrow">Tours · Treks · Expeditions · Corporate Events</span>
           <h1>Discover Pakistan, from the <em>Karakoram</em> to the Cholistan desert</h1>
