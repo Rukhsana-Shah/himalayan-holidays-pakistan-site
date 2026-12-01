@@ -46,7 +46,7 @@ export default function Footer() {
           <div>
             <h4>Get in Touch</h4>
             <ul>
-              <li>203, Musawat Building, Zero Point, Islamabad</li>
+              <li>04 Hassan Plaza, Saidpur Market, Sector G-7/1, Zero Point, Islamabad 44000</li>
               <li><a href={`tel:${CONTACT.phone.tel}`}>{CONTACT.phone.label}</a></li>
               <li><a href={`tel:${CONTACT.mobile.tel}`}>{CONTACT.mobile.label}</a></li>
               <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>

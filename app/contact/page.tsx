@@ -7,7 +7,7 @@ import s from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Contact Himalayan Holidays Pakistan — 203 Musawat Building, Zero Point, Islamabad. Phone +92-51-2202886, mobile +92-300-8509816.',
+  description: 'Contact Himalayan Holidays Pakistan — 04 Hassan Plaza, Saidpur Market, Sector G-7/1, Zero Point, Islamabad 44000. Phone +92-51-2202886, mobile +92-300-8509816.',
 };
 
 export default function Contact() {
@@ -33,10 +33,10 @@ export default function Contact() {
             </div>
             <iframe
               className={s.map}
-              title="Map of Zero Point, Islamabad"
+              title="Map of Saidpur Market, Sector G-7/1, Islamabad"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              src="https://www.google.com/maps?q=Zero+Point,+Islamabad,+Pakistan&output=embed"
+              src="https://www.google.com/maps?q=Hassan+Plaza,+Saidpur+Market,+G-7/1,+Islamabad+44000,+Pakistan&output=embed"
             />
           </div>
 

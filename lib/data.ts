@@ -12,7 +12,7 @@ import { TOUR_DETAILS } from './programs/tours';
 export const LIVE_SITE = 'https://www.himalayanholidays.com.pk/';
 
 export const CONTACT = {
-  address: ['203, Musawat Building, Zero Point', 'G.P.O. Box No. 3067, Islamabad, Pakistan'],
+  address: ['04 Hassan Plaza, Saidpur Market, Sector G-7/1', 'Zero Point, Islamabad 44000, Pakistan'],
   phone: { label: '+92-51-2202886', tel: '+92512202886' },
   mobile: { label: '+92-300-8509816', tel: '+923008509816' },
   email: 'najeeb@himalayanholidays.com.pk',
